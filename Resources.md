@@ -11,6 +11,12 @@
 * [Allison's notes for Creative Coding](http://creative-coding.decontextualize.com/) from 2015 ("Creative Coding" is ICM's equivalent class at [IDM](http://engineering.nyu.edu/academics/programs/integrated-digital-media-ms))
 * [Dan YouTube Video Tutorials](https://www.youtube.com/user/shiffman/playlists?view=50&shelf_id=14&sort=dd): The videos on YouTube often display ads. If you would like downloadable, non-ad versions of the videos, please contact Dan.
 
+### Accompanying Example Code
+- [Getting Started with p5.js code](https://github.com/lmccart/gswp5.js-code)
+- [Learning Processing code ported to p5.js](https://github.com/shiffman/LearningProcessing-p5.js)
+- [Video lesson accompanying code](https://github.com/CodingRainbow/Rainbow-Code/tree/master/p5.js)
+
+
 ### JavaScript Resources
 * [Codecademy: JavaScript](http://www.codecademy.com/tracks/javascript)
 * [How to learn JavaScript properly](http://javascriptissexy.com/how-to-learn-javascript-properly/)
