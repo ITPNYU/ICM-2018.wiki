@@ -1,14 +1,17 @@
-### p5.js Resources
+### Official p5 Resources
 * [p5.js reference](http://p5js.org/reference)
 * [p5.js forum](http://forum.processing.org/two/)
 * [p5.js tutorials](http://p5js.org/tutorials/)
 * [p5.js on GitHub](https://github.com/lmccart/p5.js)
 * [p5.js CDN](http://cdnjs.com/libraries/p5.js)
+
+### p5 Videos, Books and Tutorials 
 * [Getting Started with p5.js](http://www.amazon.com/Make-Interactive-Graphics-JavaScript-Processing/dp/1457186772) - O'Reilly book
 * [Intro to Visual Programming with p5.js](https://www.kadenze.com/courses/introduction-to-programming-for-the-visual-arts-with-p5-js) - online video tutorials (free with signup)
 * [Allison's notes for Creative Coding](http://creative-coding.decontextualize.com/) from 2015 ("Creative Coding" is ICM's equivalent class at [IDM](http://engineering.nyu.edu/academics/programs/integrated-digital-media-ms))
+* [Dan YouTube Video Tutorials](https://www.youtube.com/user/shiffman/playlists?view=50&shelf_id=14&sort=dd): The videos on YouTube often display ads. If you would like downloadable, non-ad versions of the videos, please contact Dan.
 
-### JS Resources
+### JavaScript Resources
 * [Codecademy: JavaScript](http://www.codecademy.com/tracks/javascript)
 * [How to learn JavaScript properly](http://javascriptissexy.com/how-to-learn-javascript-properly/)
 * [JavaScript the right way](http://www.jstherightway.org/)
