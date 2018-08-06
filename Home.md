@@ -5,7 +5,7 @@
 * [[Homework-Allison]]
 * [[Homework-Cassie]]
 * [[Homework-Dano]]
-* [[Homework-Lusia]]
+* [[Homework-Luisa]]
 * [[Homework-Mimi]]
 * [[Homework-Shawn]]
 
