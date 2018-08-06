@@ -9,8 +9,9 @@ Figuring out how to ask questions in a technical class can be a learning process
 * What does "function" mean?
 * I keep seeing `Unexpected identifier` in error messages. What is it?
 * What is the plus for here?
-```
-println("Position: " + x);
+
+```javascript
+print("Position: " + x);
 ```
 
 ### Whys and Whatfors?
@@ -25,4 +26,7 @@ println("Position: " + x);
 * What are some other mouse effects?
 
 ### What do the 8 numbers in a quad line of code mean?
+
+```javascript
 quad(138, 131, 186, 120, 169, 263, 230, 276);
+```
