@@ -1,4 +1,4 @@
-## Week 1 Assignment
+## [Week 1 Assignment](https://github.com/shiffman/ICM-2018/blob/master/weeks/01_intro/README.md#assignment)
 
 ### Questions | [Examples](Example-Questions)
 * your question, your name
