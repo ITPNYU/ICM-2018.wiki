@@ -6,25 +6,6 @@
 * dan.osullivan@nyu.edu
 * [Office Hours](https://calendar.google.com/calendar/selfsched?sstoken=UVBlTFZhOVNCTmF0fGRlZmF1bHR8MmU2NTM4NjJmOTJiNTUwM2M0YTBmMzcyZDM4NjRkNmQ)
   - Email: dan.osullivan@nyu.edu
-* [Homework Wiki](https://github.com/shiffman/ICM-2018/wiki/Homework-Dano)
-
-## Dates
-
-1. September 5
- 2. September 12
- 3. September 19
- 4. September 26
- 5. October 3
- 6. October 10
- 7. October 17
- 8. October 24
- 9. October 31
-10. November 7
-11. November 14
-12. November 28
-13. December 5
-14. December 12
-
 
 ### Guidelines
 A big part of learning at ITP is learning from each other. So share your work and in exchange you'll get to see everyone else's!
