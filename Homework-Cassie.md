@@ -24,3 +24,10 @@ A big part of learning at ITP is learning from each other. So share your work an
    - If you prefer books, Chapters 1-3 of [Getting Started with p5.js](http://amzn.to/2ckixCW) cover the same material. If you are logged into the NYU network [you can read it for free](https://ebookcentral.proquest.com/lib/nyulibrary-ebooks/detail.action?docID=4333728).
 
 * ASK QUESTIONS: Contribute at least 1 question below.
+
+### Questions | [Examples](Example-Questions)
+* your question, your name
+
+### Add Your Homework
+* Daniel Shiffman -- [blog post](url to blog), [zoog](http://alpha.editor.p5js.org/projects/Hywk0Ews) -- any other comments
+* NAME -- [my blog](http://blank), [my sketch](http://blank)
