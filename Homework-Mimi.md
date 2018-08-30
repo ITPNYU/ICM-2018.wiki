@@ -6,6 +6,13 @@ A big part of learning at ITP is learning from each other. So share your work an
 3. Post documentation in the form of a blog post.  Ideally something visual, some written thoughts, and code.  If you are struggling with your sketch and can't get things to work, you should feel free to put your energy into writing about what didn't work (and vent any frustrations!).
 
 ## Week 1
+* RESOURCES FROM CLASS:
+   - [History of Programming Languages](http://www.pfnp.me/wp-content/uploads/2012/11/programming-language-history2.png)
+   - [Influence Map of Programing Languages](https://www.google.com/search?q=influence+map+of+programming+languages&source=lnms&tbm=isch&sa=X&ved=0ahUKEwjWzoju_5TdAhVyhuAKHeuiAQMQ_AUICigB&biw=1468&bih=960#imgrc=t_LPqMzom08u_M:)
+   - [Popular Languages Today](https://www.computerscience.org/resources/computer-programming-languages/)
+   - [Josef Albers Example](https://editor.p5js.org/projects/H1vt4-oi)
+   - [The Brilliance of Dward Fortress](https://www.nytimes.com/2011/07/24/magazine/the-brilliance-of-dwarf-fortress.html?_r=0)
+   - [Introduction to the p5 Editor](https://www.youtube.com/watch?v=x1rJJRVTpAI&feature=youtu.be)
 
 * SET UP:
    - Sign up for [a p5.js web editor account](http://alpha.editor.p5js.org)
