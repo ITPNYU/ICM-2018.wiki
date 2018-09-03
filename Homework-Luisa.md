@@ -6,14 +6,21 @@ A big part of learning at ITP is learning from each other. So share your work an
 3. Post documentation in the form of a blog post.  Ideally something visual, some written thoughts, and code.  If you are struggling with your sketch and can't get things to work, you should feel free to put your energy into writing about what didn't work (and vent any frustrations!).
 
 ## Week 1
+* RESOURCES FROM CLASS:
+   - [History of Programming Languages](http://www.pfnp.me/wp-content/uploads/2012/11/programming-language-history2.png)
+   - [Influence Map of Programing Languages](https://www.google.com/search?q=influence+map+of+programming+languages&source=lnms&tbm=isch&sa=X&ved=0ahUKEwjWzoju_5TdAhVyhuAKHeuiAQMQ_AUICigB&biw=1468&bih=960#imgrc=t_LPqMzom08u_M:)
+   - [Popular Languages Today](https://www.computerscience.org/resources/computer-programming-languages/)
+   - [Josef Albers Example](https://editor.p5js.org/projects/H1vt4-oi)
+   - [The Brilliance of Dward Fortress](https://www.nytimes.com/2011/07/24/magazine/the-brilliance-of-dwarf-fortress.html?_r=0)
+   - [Introduction to the p5 Editor](https://www.youtube.com/watch?v=x1rJJRVTpAI&feature=youtu.be)
 
 * SET UP:
-   - Sign up for [a p5.js web editor account](https://editor.p5js.org/)
+   - Sign up for [a p5.js web editor account](http://alpha.editor.p5js.org)
    - Sign up for the [ITP ICM Google Group](https://groups.google.com/a/itp.nyu.edu/group/icm)
    - Sign up for a [Github Account](http://github.com).  You need it to edit this wiki page.
 
 * DO:
-   - Here is an optional ["take-home" quiz to test your knowledge](https://itpnyu.github.io/ICM-Quizzes/week1-drawing/). We'll discuss answers next week in class.  
+   - [Complete this quiz](https://docs.google.com/document/d/1F6PVyxNx2sRPI8GI4rvksNGhoJ_aEyADzaTKOs-uN8s/edit?usp=sharing). Our weekly quizzes become the basis for the next class. You must be logged in with your NYU account to access the quiz.
    - Create your own screen drawing: self-portrait, alien, monster, etc. Use 2D primitive shapes – `arc()`, `curve()`, `ellipse()`, `line()`, `point()`, `quad()`, `rect()`, `triangle()` – and basic color functions – `background()`, `colorMode()`, `fill()`, `noFill()`, `noStroke()`, `stroke()`. Remember to use `createCanvas()` to specify the dimensions of your window and wrap all of your code inside a `setup()` function. Here's a sample example: [Zoog](http://alpha.editor.p5js.org/projects/Hywk0Ews)
    - Write a blog post about how computation applies to *your* interests.  This could be a subject you've studied, a job you've worked, a personal hobby, or a cause you care about.  What projects do you imagine making this term?  What projects do you love? (Review and contribute to the [ICM Inspiration Wiki page](https://github.com/ITPNYU/ICM-2017/wiki/Inspiration)). In the same post (or a new one), document the process of creating your sketch. What pitfalls did you run into? What could you not figure out how to do? How was the experience of using the web editor?  Did you post any issues to github?
 
@@ -29,5 +36,5 @@ A big part of learning at ITP is learning from each other. So share your work an
 * your question, your name
 
 ### Add Your Homework
-* Daniel Shiffman -- [blog post](url to blog), [zoog](http://alpha.editor.p5js.org/projects/Hywk0Ews) -- any other comments
+* Boaty McBoatface -- [blog post](url to blog), [zoog](http://alpha.editor.p5js.org/projects/Hywk0Ews) -- any other comments
 * NAME -- [my blog](http://blank), [my sketch](http://blank)
