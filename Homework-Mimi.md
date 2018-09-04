@@ -28,7 +28,6 @@ A big part of learning at ITP is learning from each other. So share your work an
 * READ AND WATCH:
    - [Videos 1 - 7](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA) -- note these were a couple years ago and reference a different desktop editor which we are no longer using.
    - (After Homework) Watch 2.1 - 2.3 to preview next week's discussion.
-   - (Extra-credit) Watch 2.4 - 2.5 for explanations of 2 very handy functions: map() and random()
    - If the YouTube ads / format bother you, please contact Daniel Shiffman for a link to a shared google drive folder.
    - If you prefer books, Chapters 1-3 of [Getting Started with p5.js](http://amzn.to/2ckixCW) cover the same material. If you are logged into the NYU network [you can read it for free](https://ebookcentral.proquest.com/lib/nyulibrary-ebooks/detail.action?docID=4333728).
 
