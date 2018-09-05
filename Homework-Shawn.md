@@ -1,0 +1,50 @@
+## Info
+
+* Shawn Van Every
+* Tuesday, 12:10pm to 2:40pm
+* Room TBD
+* [Office Hours](https://calendar.google.com/calendar/selfsched?sstoken=UURiM21GUFRTUjFLfGRlZmF1bHR8NTJhYjQ3M2JmODJhNDVjMTY3YTQ3MTMzMjA0MzI4N2Y)
+* Email: Shawn.Van.Every@nyu.edu
+
+### Guidelines
+A big part of learning at ITP is learning from each other. So share your work and in exchange you'll get to see everyone else's!
+
+1. Do the assignment.
+2. Contribute a question.
+3. Post documentation in the form of a blog post.  Ideally something visual, some written thoughts, and code.  If you are struggling with your sketch and can't get things to work, you should feel free to put your energy into writing about what didn't work (and vent any frustrations!).
+
+## Week 1
+* RESOURCES FROM CLASS:
+   - [Class 1 Notes](https://github.com/ITPNYU/ICM-2018/blob/master/weeks/01_intro.md)
+   - [History of Programming Languages](http://www.pfnp.me/wp-content/uploads/2012/11/programming-language-history2.png)
+   - [Influence Map of Programing Languages](https://www.google.com/search?q=influence+map+of+programming+languages&source=lnms&tbm=isch&sa=X&ved=0ahUKEwjWzoju_5TdAhVyhuAKHeuiAQMQ_AUICigB&biw=1468&bih=960#imgrc=t_LPqMzom08u_M:)
+   - [Popular Languages Today](https://www.computerscience.org/resources/computer-programming-languages/)
+   - [Josef Albers Example](https://editor.p5js.org/projects/H1vt4-oi)
+   - [The Brilliance of Dward Fortress](https://www.nytimes.com/2011/07/24/magazine/the-brilliance-of-dwarf-fortress.html?_r=0)
+   - [Introduction to the p5 Editor](https://www.youtube.com/watch?v=x1rJJRVTpAI&feature=youtu.be)
+
+* SET UP:
+   - Sign up for [a p5.js web editor account](http://alpha.editor.p5js.org)
+   - Sign up for the [ITP ICM Google Group](https://groups.google.com/a/itp.nyu.edu/group/icm)
+   - Sign up for a [Github Account](http://github.com).  You need it to edit this wiki page.
+
+* DO:
+   - [Complete this quiz](https://docs.google.com/document/d/1F6PVyxNx2sRPI8GI4rvksNGhoJ_aEyADzaTKOs-uN8s/edit?usp=sharing). Our weekly quizzes become the basis for the next class. You must be logged in with your NYU account to access the quiz.
+   - Create your own self-portrait. Use the p5.js DOM to create a content with `createP()`, `createDiv()`, `createA()` OR use 2D primitive shapes such `arc()`, `curve()`, `ellipse()`, `line()`, `point()`, `quad()`, `rect()`, `triangle()` – and basic color functions – `background()`, `colorMode()`, `fill()`, `noFill()`, `noStroke()`, `stroke()`. Remember to use `createCanvas()` to specify the dimensions of your window and wrap all of your code inside a `setup()` function. Here's a DOM example: [Divs and Divs](http://alpha.editor.p5js.org/projects/Hywk0Ews) and here's a drawing example [Zoog](http://alpha.editor.p5js.org/projects/Hywk0Ews)
+
+   - Write a blog post about how computation applies to *your* interests.  This could be a subject you've studied, a job you've worked, a personal hobby, or a cause you care about.  What projects do you imagine making this term?  What projects do you love? (Review and contribute to the [ICM Inspiration Wiki page](https://github.com/ITPNYU/ICM-2018/wiki/Inspiration)). In the same post (or a new one), document the process of creating your sketch. What pitfalls did you run into? What could you not figure out how to do? How was the experience of using the web editor?  Did you post any issues to github?
+
+* READ AND WATCH:
+   - *Watch before homework:* [Videos 1 - 7](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA) | *Watch after homework:* [Videos 2.1 - 2.3](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA) 
+      - If YouTube bothers you, ask Daniel Shiffman for a link to videos on Google Drive.
+   - If you prefer books, Chapters 1-3 of [Getting Started with p5.js](http://amzn.to/2ckixCW) cover the same material. Log into the NYU network [to read it for free](https://ebookcentral.proquest.com/lib/nyulibrary-ebooks/detail.action?docID=4333728).
+
+* ASK QUESTIONS: Contribute at least 1 question below.
+
+### Questions | [Examples](Example-Questions)
+* your question, your name
+
+### Add Your Homework
+* Boaty McBoatface -- [blog post](url to blog), [zoog](http://alpha.editor.p5js.org/projects/Hywk0Ews) -- any other comments
+* NAME -- [my blog](http://blank), [my sketch](http://blank)
+Edit message
