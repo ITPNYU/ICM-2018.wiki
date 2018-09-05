@@ -5,6 +5,12 @@ A big part of learning at ITP is learning from each other. So share your work an
 2. Contribute a question.
 3. Post documentation in the form of a blog post.  Ideally something visual, some written thoughts, and code.  If you are struggling with your sketch and can't get things to work, you should feel free to put your energy into writing about what didn't work (and vent any frustrations!).
 
+### How to turn in your homework assignments
+
+[Use this form](https://docs.google.com/forms/d/e/1FAIpQLSfDMZquDZYMyxoSj2vv9ZTrx1-PVeX_1GQTNC9L26iE9YQwqw/viewform) to turn in your homework assignments.
+
+Assignments are due _before class_ each week. Even if you don't think it's finished or it's not working, turn it in! I won't count it if it's late. 
+
 ## Week 1
 * RESOURCES FROM CLASS:
    - [Class 1 Notes](https://github.com/ITPNYU/ICM-2018/blob/master/weeks/01_intro.md)
