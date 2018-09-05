@@ -43,6 +43,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 
 ### Questions | [Examples](Example-Questions)
 * your question, your name
+* What do computers call their father? , Deter O'Mossbreath
 
 ### Add Your Homework
 * Noody Schooodleheimer -- [blog post](url to blog), [zoog](url to sketch) -- comments
