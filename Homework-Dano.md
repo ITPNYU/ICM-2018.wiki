@@ -48,6 +48,19 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Boaty McBoatface -- [blog post](url to blog), [zoog](http://alpha.editor.p5js.org/projects/Hywk0Ews) -- any other comments
 * NAME -- [my blog](http://blank), [my sketch](http://blank)
 Edit message
+* Alizarin Waissberg [my blog](http://blank), [my sketch](http://blank)
+* Daniel Otero
+* Joseph Baker
+* MaryAnn Talavera
+* Qiming Chen
+* Stefan Skripak
+* Tanic Nakpresha
+* Tianyi Xie
+* Tsimafei Lobiak
+* Tushar Goyal
+* William Bennett
+* Xingyu Ou
+* Yuanyuan Wang
 
 Write a small message here explaining this change. (Optional)
 © 2018 GitHub, Inc.
