@@ -39,4 +39,4 @@ A big part of learning at ITP is learning from each other. So share your work an
 ### Add Your Homework
 * Boaty McBoatface -- [blog post](url to blog), [zoog](http://alpha.editor.p5js.org/projects/Hywk0Ews) -- any other comments
 * NAME -- [my blog](http://blank), [my sketch](http://blank)
-* Eva Philips -- 
+* Eva Philips -- [my blog](https://www.evaphilips.com/intro-to-computational-media/2018/9/5/week-1-how-computation-applies-to-my-interests), [my blog](https://www.evaphilips.com/intro-to-computational-media/2018/9/5/week-1-elephant-drawing), [my sketch](https://editor.p5js.org/evapphilips/sketches/SkbhCBhvm)
