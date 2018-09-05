@@ -45,7 +45,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * your question, your name
 
 ### Add Your Homework
-* Noody Schooodleheimer -- [blog post](url to blog), [zoog](url to sketch) -- any other comments
+* Noody Schooodleheimer -- [blog post](url to blog), [zoog](url to sketch) -- comments
 * NAME -- [my blog](http://blank), [my sketch](http://alpha.editor.p5js.org/projects/Hywk0Ews)
 * Alizarin Waissberg [my blog](http://blank), [my sketch](http://blank)
 * Daniel Otero [my blog](http://blank), [my sketch](http://blank)
