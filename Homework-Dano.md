@@ -45,22 +45,21 @@ A big part of learning at ITP is learning from each other. So share your work an
 * your question, your name
 
 ### Add Your Homework
-* Boaty McBoatface -- [blog post](url to blog), [zoog](http://alpha.editor.p5js.org/projects/Hywk0Ews) -- any other comments
-* NAME -- [my blog](http://blank), [my sketch](http://blank)
-Edit message
+* Noody Schooodleheimer -- [blog post](url to blog), [zoog](url to sketch) -- any other comments
+* NAME -- [my blog](http://blank), [my sketch](http://alpha.editor.p5js.org/projects/Hywk0Ews)
 * Alizarin Waissberg [my blog](http://blank), [my sketch](http://blank)
-* Daniel Otero
-* Joseph Baker
-* MaryAnn Talavera
-* Qiming Chen
-* Stefan Skripak
-* Tanic Nakpresha
-* Tianyi Xie
-* Tsimafei Lobiak
-* Tushar Goyal
-* William Bennett
-* Xingyu Ou
-* Yuanyuan Wang
+* Daniel Otero [my blog](http://blank), [my sketch](http://blank)
+* Joseph Baker [my blog](http://blank), [my sketch](http://blank)
+* MaryAnn Talavera [my blog](http://blank), [my sketch](http://blank)
+* Qiming Chen [my blog](http://blank), [my sketch](http://blank)
+* Stefan Skripak [my blog](http://blank), [my sketch](http://blank)
+* Tanic Nakpresha [my blog](http://blank), [my sketch](http://blank)
+* Tianyi Xie [my blog](http://blank), [my sketch](http://blank)
+* Tsimafei Lobiak [my blog](http://blank), [my sketch](http://blank)
+* Tushar Goyal [my blog](http://blank), [my sketch](http://blank)
+* William Bennett [my blog](http://blank), [my sketch](http://blank)
+* Xingyu Ou [my blog](http://blank), [my sketch](http://blank)
+* Yuanyuan Wang [my blog](http://blank), [my sketch](http://blank)
 
 Write a small message here explaining this change. (Optional)
 © 2018 GitHub, Inc.
