@@ -30,7 +30,6 @@ A big part of learning at ITP is learning from each other. So share your work an
    - Sign up for a [Github Account](http://github.com).  You need it to edit this wiki page.
 
 * DO:
-   - [Complete this quiz](https://docs.google.com/document/d/1F6PVyxNx2sRPI8GI4rvksNGhoJ_aEyADzaTKOs-uN8s/edit?usp=sharing). Our weekly quizzes become the basis for the next class. You must be logged in with your NYU account to access the quiz.
    - Create your own screen drawing: self-portrait, alien, monster, etc. Use 2D primitive shapes – `arc()`, `curve()`, `ellipse()`, `line()`, `point()`, `quad()`, `rect()`, `triangle()` – and basic color functions – `background()`, `colorMode()`, `fill()`, `noFill()`, `noStroke()`, `stroke()`. Remember to use `createCanvas()` to specify the dimensions of your window and wrap all of your code inside a `setup()` function. Here's a sample example: [Zoog](http://alpha.editor.p5js.org/projects/Hywk0Ews)
    - Write a blog post about how computation applies to *your* interests.  This could be a subject you've studied, a job you've worked, a personal hobby, or a cause you care about.  What projects do you imagine making this term?  What projects do you love? (Review and contribute to the [ICM Inspiration Wiki page](https://github.com/ITPNYU/ICM-2017/wiki/Inspiration)). In the same post (or a new one), document the process of creating your sketch. What pitfalls did you run into? What could you not figure out how to do? How was the experience of using the web editor?  Did you post any issues to github?
 
