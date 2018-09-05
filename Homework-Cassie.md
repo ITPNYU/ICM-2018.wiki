@@ -14,6 +14,7 @@ Assignments are due _before class_ each week. Even if you don't think it's finis
 ## Week 1
 * RESOURCES FROM CLASS:
    - [Class 1 Notes](https://github.com/ITPNYU/ICM-2018/blob/master/weeks/01_intro.md)
+   - [Class 1 Slides](https://docs.google.com/presentation/d/1Af4G6-qS5bY5t39Y5ZE-2JefYhdvAaMEq7uWxdxG64k/edit?usp=sharing)
    - [History of Programming Languages](http://www.pfnp.me/wp-content/uploads/2012/11/programming-language-history2.png)
    - [Influence Map of Programing Languages](https://www.google.com/search?q=influence+map+of+programming+languages&source=lnms&tbm=isch&sa=X&ved=0ahUKEwjWzoju_5TdAhVyhuAKHeuiAQMQ_AUICigB&biw=1468&bih=960#imgrc=t_LPqMzom08u_M:)
    - [Popular Languages Today](https://www.computerscience.org/resources/computer-programming-languages/)
