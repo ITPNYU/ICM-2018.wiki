@@ -35,6 +35,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 ### Questions | [Examples](Example-Questions)
 * your question, your name
 * Are there references or guides to help you work in the RGB color system?, Eva Philips
+* Is there a quick way to superimpose a grid on your canvas to get a sense of what the x,y coordinates of an area are when you're drawing?, Lillian Ritchie
 
 ### Add Your Homework
 * Boaty McBoatface -- [blog post](url to blog), [zoog](http://alpha.editor.p5js.org/projects/Hywk0Ews) -- any other comments
