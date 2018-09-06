@@ -38,7 +38,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Is there a quick way to superimpose a grid on your canvas to get a sense of what the x,y coordinates of an area are when you're drawing?, Lillian Ritchie
 
 ### Add Your Homework
-#### Week 0
-* NAME -- [my blog](http://blank)
-* Boaty McBoatface -- [blog post](url to blog)
-
+* Boaty McBoatface -- [blog post](url to blog), [zoog](http://alpha.editor.p5js.org/projects/Hywk0Ews) -- any other comments
+* NAME -- [my blog](http://blank), [my sketch](http://blank)
+* Eva Philips -- [my blog](https://www.evaphilips.com/intro-to-computational-media/2018/9/5/week-1-how-computation-applies-to-my-interests), [my blog](https://www.evaphilips.com/intro-to-computational-media/2018/9/5/week-1-elephant-drawing), [my sketch](https://editor.p5js.org/evapphilips/sketches/SkbhCBhvm)
+* Lillian Ritchie -- [my blog (reflection)](https://wp.nyu.edu/lillianritchie/2018/09/06/icm-week-1-reflection-how-icm-applies-to-my-interests/?ncsu_a11y=true), [my blog (self portrait documentation)](https://wp.nyu.edu/lillianritchie/2018/09/06/icm-week-1-self-portrait-documentation/), [self portrait](https://editor.p5js.org/lillianr/sketches/S1GPNbCPX)
