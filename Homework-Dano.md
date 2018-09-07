@@ -56,7 +56,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Stefan Skripak [my blog](http://blank), [my sketch](http://blank)
 * Tanic Nakpresha [my blog](http://blank), [my sketch](http://blank)
 * Tianyi Xie [my blog](http://blank), [my sketch](http://blank)
-* Tsimafei Lobiak [my blog](http://blank), [my sketch](http://blank)
+* Tsimafei Lobiak [my blog](https://wp.nyu.edu/tlobiak/2018/09/07/where-computation-meets-art/), [my sketch](https://editor.p5js.org/Luxone/sketches/r1d5htyOX)
 * Tushar Goyal [my blog](http://blank), [my sketch](http://blank)
 * Billy Bennett [my blog](https://billybennett.tv/icm), [my sketch](https://editor.p5js.org/billythemusical/sketches/BJZnxzJOQ)
 * Xingyu Ou [my blog](http://blank), [my sketch](http://blank)
