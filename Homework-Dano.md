@@ -43,7 +43,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 ### Questions | [Examples](Example-Questions)
 * your question, your name
 * How do I get values to oscillate between set points, as opposed to generating random numbers in a set via random(); ?, Billy Bennett
-* Are yellow error messages indicating a problem, as they don't seem to prevent the code from running as expected?, Tsimafei Lobiak
+* Do yellow error messages indicate performance problems, as they don't seem to prevent the code from running as expected?, Tsimafei Lobiak
 
 ### Add Your Homework
 * Noody Schooodleheimer -- [blog post](url to blog), [zoog](url to sketch) -- comments
