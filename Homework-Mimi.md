@@ -37,4 +37,4 @@ A big part of learning at ITP is learning from each other. So share your work an
 
 ### Add Your Homework
 * Boaty McBoatface -- [blog post](url to blog), [zoog](http://alpha.editor.p5js.org/projects/Hywk0Ews) -- any other comments
-* NAME -- [my blog](http://blank), [my sketch](http://blank)
+* NAME Chenyu Sun -- [my blog](http://www.ChenyuSun.com/ICM), [my sketch](http://blank)
