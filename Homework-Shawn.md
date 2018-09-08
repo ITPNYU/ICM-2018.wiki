@@ -45,7 +45,8 @@ A big part of learning at ITP is learning from each other. So share your work an
 * your question, your name
 * How to make an arched ellipse. Julia
 
-How to make rounded corner quad shape? S.J.
+* How to make rounded corner quad shape? S.J.
+* How to be more accurate then QUARTER_PI when defining an arc? S.J.
 
 ### Add Your Homework
 * Boaty McBoatface -- [blog post](url to blog), [zoog](http://alpha.editor.p5js.org/projects/Hywk0Ews) -- any other comments
