@@ -43,6 +43,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 
 ### Questions | [Examples](Example-Questions)
 * your question, your name
+* How to make an arched ellipse. Julia
 
 How to make rounded corner quad shape? S.J.
 
