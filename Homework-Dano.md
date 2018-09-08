@@ -44,7 +44,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * your question, your name
 * How do I get values to oscillate between set points, as opposed to generating random numbers in a set via random(); ?  [code example here](https://editor.p5js.org/billythemusical/sketches/S1j66HluX) - Billy Bennett
 * Do yellow error messages indicate performance problems, as they don't seem to prevent the code from running as expected?, Tsimafei Lobiak
-* Orders affect overlays, is it possible to have certain codes set on specific task that has its own "end" instead of affecting all the later codes.(for example: rotating one shape instead of rotating all the shapes that is after the rotate command), Elvin Ou
+* Orders affect overlays, is it possible to have certain codes set on specific task that has its own "end" instead of affecting all the later codes?(for example: rotating one shape instead of rotating all the shapes that is after the rotate command), Elvin Ou
 
 ### Add Your Homework
 * Noody Schooodleheimer -- [blog post](url to blog), [zoog](url to sketch) -- comments
