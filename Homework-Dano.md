@@ -60,7 +60,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Tsimafei Lobiak [my blog](https://wp.nyu.edu/tlobiak/2018/09/07/where-computation-meets-art/), [my sketch](https://editor.p5js.org/Luxone/sketches/r1d5htyOX)
 * Tushar Goyal [my blog](http://blank), [my sketch](http://blank)
 * Billy Bennett [my blog](https://billybennett.tv/icm), [my sketch](https://editor.p5js.org/billythemusical/sketches/BJZnxzJOQ)
-* Xingyu Ou [my blog](http://blank), [my sketch](http://blank)
+* Elvin Xingyu Ou [my blog](http://blank), [my sketch](https://editor.p5js.org/elvinou/sketches/rJF8Fub_X)
 * Yuanyuan Wang [my blog](http://blank), [my sketch](http://blank)
 
 Write a small message here explaining this change. (Optional)
