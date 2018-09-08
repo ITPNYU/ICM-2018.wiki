@@ -50,4 +50,6 @@ How to make rounded corner quad shape? S.J.
 ### Add Your Homework
 * Boaty McBoatface -- [blog post](url to blog), [zoog](http://alpha.editor.p5js.org/projects/Hywk0Ews) -- any other comments
 * NAME -- [my blog](http://blank), [my sketch](http://blank)
+* CASEY CONCHINHA -- [my blog](https://wp.nyu.edu/cconch/2018/09/08/computational-self-portrait/), [my sketch](https://editor.p5js.org/full/BkNmJsawQ)
+
 Edit message
