@@ -40,6 +40,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Is there a way to generate a pattern within a mask/shape? Emily Lin
 * What are the practical differences between p5.js and Processing? Are there any significant differences in the syntax? Marcela
 * I was trying to create grids on the canvas. How to generate the text of the value of x & y that can increase by a certain value (e.g.: 50) automatically? (https://editor.p5js.org/Wenjingliu/sketches/Sk35e_lum) - Jing
+* Is there a way to export the final project? How do I put that inside the webpage? Marcela
 
 ### Add Your Homework
 * Boaty McBoatface -- [blog post](url to blog), [zoog](http://alpha.editor.p5js.org/projects/Hywk0Ews) -- any other comments
