@@ -51,3 +51,4 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Ada Jiang -- [my blog(reflection)](https://wp.nyu.edu/qj252/2018/09/06/week-1-how-computation-applies/), [my blog(documentation)](https://wp.nyu.edu/qj252/2018/09/06/week-1-sketches/), [my sketch1](https://editor.p5js.org/ada10086/sketches/r1T4ugkdQ), [my sketch2](https://editor.p5js.org/ada10086/sketches/SJmVM1yu7)
 * Anna Gudnason --[my blog(reflection)](https://wp.nyu.edu/annagudnason/2018/09/08/itp-class-blog-intro-to-computational-media/), [my blog(documentation)](https://wp.nyu.edu/annagudnason/2018/09/08/icm-screen-drawing-week-1/), [my sketch](https://editor.p5js.org/ag3439/sketches/BkssmwlOX)
 * Topher Blair --[My Sketch](https://editor.p5js.org/topherbb/sketches/rkXvMm2DX)
+* Hannah Tardie – [My Blog](https://www.hannahtardie.com/itp/icmblog/2018/9/6/icm-blog), [My Sketch](https://editor.p5js.org/hannahtardie/sketches/S1y_wml_X)
