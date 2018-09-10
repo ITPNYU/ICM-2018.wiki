@@ -59,4 +59,4 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Winnie Yoe -- [My Blog](https://www.winnieyoe.com/icm), [My Sketch](https://editor.p5js.org/wwy203@nyu.edu/sketches/H1WQRNQ_7)
 * Sid Chou -- [My Blog](https://sidchoublog.wordpress.com/2018/09/10/icm-week-1-blog/), [my blog(sketch)](https://sidchoublog.wordpress.com/2018/09/10/icm-09-05-2018/), [My Sketch1](https://editor.p5js.org/sidchou/sketches/SJoqJ83Pm)
 * Lydia Jessup -- [my blog (reflection)](https://lydiapjessup.tumblr.com/post/177943161765/icm-week-1-hw-reflection), [my blog (sketch)](https://lydiapjessup.tumblr.com/post/177939971575/icm-week-1-hw-self-portrait-as-an-alien), [my sketch](https://editor.p5js.org/lpj234@nyu.edu/sketches/B1AYCvTP7)
-* Carol Jingjie Chen -- [My Blog](https://#), [My Sketch](https://editor.p5js.org/chenj232/sketches/rJvjQXjh-)
+* Carol Jingjie Chen -- [My Blog](https://wp.nyu.edu/jingjiechen/2018/09/10/week-1/), [My Sketch](https://editor.p5js.org/chenj232/sketches/rJvjQXjh-)
