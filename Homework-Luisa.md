@@ -42,6 +42,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * I was trying to create grids on the canvas. How to generate the text of the value of x & y that can increase by a certain value (e.g.: 50) automatically? (https://editor.p5js.org/Wenjingliu/sketches/Sk35e_lum) - Jing
 * Is there a way to export the final project? How do I put that inside the webpage? Marcela
 * How can i create a automatic change/increasment/etc.. in a specific parameter of a shape? - Dana Elkis
+* Why is that when I use noLoop(), it still affects the second item that I input afterwards? I was only able to resolve it using push() and pop(). - Winnie Yoe
 
 
 ### Add Your Homework
@@ -55,3 +56,4 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Topher Blair --[My Sketch](https://editor.p5js.org/topherbb/sketches/rkXvMm2DX)
 * Hannah Tardie – [My Blog](https://www.hannahtardie.com/itp/icmblog/2018/9/6/icm-blog), [My Sketch](https://editor.p5js.org/hannahtardie/sketches/S1y_wml_X)
 * Dana Elkis -- [My Sketch](https://editor.p5js.org/danaelkis/sketches/BygCEyQuQ), [My Blog (reflection)](https://pinkeey9.wixsite.com/danaelkisblog/blog/class-001), [My Blog (Documentation)](https://pinkeey9.wixsite.com/danaelkisblog/blog/001-drawing-a-monster), 
+* Winnie Yoe -- [My Blog] (https://www.winnieyoe.com/icm), [My Sketch](https://editor.p5js.org/wwy203@nyu.edu/sketches/H1WQRNQ_7)
