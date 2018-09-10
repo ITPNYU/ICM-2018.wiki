@@ -43,13 +43,10 @@ A big part of learning at ITP is learning from each other. So share your work an
 ### Questions | [Examples](Example-Questions)
 * your question, your name
 * How do I get values to oscillate between set points, as opposed to generating random numbers in a set via random(); ?  [code example here](https://editor.p5js.org/billythemusical/sketches/S1j66HluX) - Billy Bennett  **Maybe try sin or cos instead of random.  Might need more variable for that.**
-* Do yellow error messages indicate performance problems, as they don't seem to prevent the code from running as expected?, Tsimafei Lobiak
-**Life is too short to worry about the yellow.**
+* Do yellow error messages indicate performance problems, as they don't seem to prevent the code from running as expected?, Tsimafei Lobiak **Life is too short to worry about the yellow.**
 * Orders affect overlays, is it possible to have certain codes set on specific task that has its own "end" instead of affecting all the later codes?(for example: rotating one shape instead of rotating all the shapes that is after the rotate command), Elvin Ou **Look into the push and pop commands**
-* What would be a short way to code a simple flower? How to duplicate an object consisting of several shapes? What's the simplest way to translate a vector drawing into a javasctipt we can edit?, Alizarin
-**Bad news is that there is no simple answer here.  Good news the long answer is the syllabus of this course. You could check to see if Illustrator has an export to JSON option.  You might be able to get some cheap effect with the latter with translate and rotate. **
-* Do you have to re-define things such as stroke and color for every object?  I find that I'm constantly overriding objects that don't have a value for stroke or color with the proceeding object's setting.  Redundant commands hurt my eyeballs. -JB
-This assignment should hurt all over.  All the color commands are like policies that are true until further notice.  You could look into the push and pop commands that remember the old settings push() and reset things pop().   
+* What would be a short way to code a simple flower? How to duplicate an object consisting of several shapes? What's the simplest way to translate a vector drawing into a javasctipt we can edit?, Alizarin **Bad news is that there is no simple answer here.  Good news the long answer is the syllabus of this course. You could check to see if Illustrator has an export to JSON option.  You might be able to get some cheap effect with the latter with translate and rotate. **
+* Do you have to re-define things such as stroke and color for every object?  I find that I'm constantly overriding objects that don't have a value for stroke or color with the proceeding object's setting.  Redundant commands hurt my eyeballs. -JB **This assignment should hurt all over.  All the color commands are like policies that are true until further notice.  You could look into the push and pop commands that remember the old settings push() and reset things pop().   **
 
 ### Add Your Homework
 * Noody Schooodleheimer -- [blog post](url to blog), [zoog](url to sketch) -- comments
