@@ -43,7 +43,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Is there a way to export the final project? How do I put that inside the webpage? Marcela
 * How can i create a automatic change/increasment/etc.. in a specific parameter of a shape? - Dana Elkis
 * Why is that when I use noLoop(), it still affects the second item that I input afterwards? I was only able to resolve it using push() and pop(). - Winnie Yoe
-
+* What methods do people use to keep track of the location of parts of the drawing and make calculations for where new ones should go? I was drawing out some of the coordinates, but I'd love to know of other methods or standards that people find helpful. - Lydia Jessup
 
 ### Add Your Homework
 * Boaty McBoatface -- [blog post](url to blog), [zoog](http://alpha.editor.p5js.org/projects/Hywk0Ews) -- any other comments
@@ -58,4 +58,4 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Dana Elkis -- [My Sketch](https://editor.p5js.org/danaelkis/sketches/BygCEyQuQ), [My Blog (reflection)](https://pinkeey9.wixsite.com/danaelkisblog/blog/class-001), [My Blog (Documentation)](https://pinkeey9.wixsite.com/danaelkisblog/blog/001-drawing-a-monster), 
 * Winnie Yoe -- [My Blog](https://www.winnieyoe.com/icm), [My Sketch](https://editor.p5js.org/wwy203@nyu.edu/sketches/H1WQRNQ_7)
 * Sid Chou -- [My Blog](https://sidchoublog.wordpress.com/2018/09/10/icm-week-1-blog/), [my blog(sketch)](https://sidchoublog.wordpress.com/2018/09/10/icm-09-05-2018/), [My Sketch1](https://editor.p5js.org/sidchou/sketches/SJoqJ83Pm)
-* Lydia Jessup -- [my blog (reflection)](https://lydiapjessup.tumblr.com/post/177943161765/icm-week-1-hw-reflection), [my blog (sketch)](https://lydiapjessup.tumblr.com/post/177939971575/icm-week-1-hw-self-portrait-as-an-alien),[my sketch](https://editor.p5js.org/lpj234@nyu.edu/sketches/B1AYCvTP7)
+* Lydia Jessup -- [my blog (reflection)](https://lydiapjessup.tumblr.com/post/177943161765/icm-week-1-hw-reflection), [my blog (sketch)](https://lydiapjessup.tumblr.com/post/177939971575/icm-week-1-hw-self-portrait-as-an-alien), [my sketch](https://editor.p5js.org/lpj234@nyu.edu/sketches/B1AYCvTP7)
