@@ -57,4 +57,5 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Hannah Tardie – [My Blog](https://www.hannahtardie.com/itp/icmblog/2018/9/6/icm-blog), [My Sketch](https://editor.p5js.org/hannahtardie/sketches/S1y_wml_X)
 * Dana Elkis -- [My Sketch](https://editor.p5js.org/danaelkis/sketches/BygCEyQuQ), [My Blog (reflection)](https://pinkeey9.wixsite.com/danaelkisblog/blog/class-001), [My Blog (Documentation)](https://pinkeey9.wixsite.com/danaelkisblog/blog/001-drawing-a-monster), 
 * Winnie Yoe -- [My Blog](https://www.winnieyoe.com/icm), [My Sketch](https://editor.p5js.org/wwy203@nyu.edu/sketches/H1WQRNQ_7)
-* Sid Chou -- [My Blog](https://sidchoublog.wordpress.com/category/icm/), [My Sketch](https://editor.p5js.org/sidchou/sketches/SJoqJ83Pm)
+* Sid Chou -- [My Blog](https://sidchoublog.wordpress.com/2018/09/10/icm-week-1-blog/), [my blog(sketch)](https://sidchoublog.wordpress.com/2018/09/10/icm-09-05-2018/), [My Sketch1](https://editor.p5js.org/sidchou/sketches/SJoqJ83Pm)
+
