@@ -34,7 +34,7 @@ A big part of learning at ITP is learning from each other. So share your work an
    - Write a blog post about how computation applies to *your* interests.  This could be a subject you've studied, a job you've worked, a personal hobby, or a cause you care about.  What projects do you imagine making this term?  What projects do you love? (Review and contribute to the [ICM Inspiration Wiki page](https://github.com/ITPNYU/ICM-2017/wiki/Inspiration)). In the same post (or a new one), document the process of creating your sketch. What pitfalls did you run into? What could you not figure out how to do? How was the experience of using the web editor?  Did you post any issues to github?
 
 * READ AND WATCH:
-   - *Watch before homework:* p5.js Tutorial, Wed Editor, Shapes, Colors, Errors, Comments[Videos 1 - 7](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA) | *Watch after homework:* setup(), draw(), p5 variables, Home Grown Variables [Videos 2.1 - 2.3](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA) 
+   - *Watch before homework:* [Videos 1 - 7](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA) | *Watch after homework:* [Videos 2.1 - 2.3](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA) 
       - If YouTube bothers you, ask Daniel Shiffman for a link to videos on Google Drive.
    - If you prefer books, Chapters 1-3 of [Getting Started with p5.js](http://amzn.to/2ckixCW) cover the same material. Log into the NYU network [to read it for free](https://ebookcentral.proquest.com/lib/nyulibrary-ebooks/detail.action?docID=4333728).
 
@@ -46,13 +46,14 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Do yellow error messages indicate performance problems, as they don't seem to prevent the code from running as expected?, Tsimafei Lobiak
 * Orders affect overlays, is it possible to have certain codes set on specific task that has its own "end" instead of affecting all the later codes?(for example: rotating one shape instead of rotating all the shapes that is after the rotate command), Elvin Ou
 * What would be a short way to code a simple flower? How to duplicate an object consisting of several shapes? What's the simplest way to translate a vector drawing into a javasctipt we can edit?, Alizarin
+*Do you have to re-define things such as stroke and color for every object?  I find that I'm constantly overriding objects that don't have a value for stroke or color with the proceeding object's setting.  Redundant commands hurt my eyeballs. -JB
 
 ### Add Your Homework
 * Noody Schooodleheimer -- [blog post](url to blog), [zoog](url to sketch) -- comments
 * NAME -- [my blog](http://blank), [my sketch](http://alpha.editor.p5js.org/projects/Hywk0Ews)
 * Alizarin Waissberg [my blog](http://zroob.com/en/), [my sketch](https://editor.p5js.org/full/Hk7IZhZdm)
 * Daniel Otero [my blog](http://blank), [my sketch](http://blank)
-* Joseph Baker [my blog](http://blank), [my sketch](http://blank)
+* Joseph Baker [my blog](http://blank), [my sketch](https://editor.p5js.org/jbakeroats/sketches/HyC6RfyuQ)
 * MaryAnn Talavera [my blog](http://blank), [my sketch](http://blank)
 * Qiming Chen [my blog](http://blank), [my sketch](http://blank)
 * Stefan Skripak [my blog](http://blank), [my sketch](http://blank)
