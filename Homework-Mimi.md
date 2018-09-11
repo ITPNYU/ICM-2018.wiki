@@ -13,7 +13,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 1. TEST YOURSELF: 
 [Finish the In-Class Quiz](https://docs.google.com/document/d/1A8QiEnqCDBiiTnjm81ufV8QdWro4w7Ft_lXz4Hvzj1Q/edit?usp=sharing) Post a url to your sketch on the Google Doc.
 
-2. REVIEW - If you haven't already...
+2. REVIEW
   * Variables [videos 2.1-2.3](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA) and 1st half of Chapter 4 of Getting Started with p5 (up to Example 4-5).
   * map() and random() videos [2.4 - 2.5](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA)
 
@@ -37,7 +37,7 @@ Create a sketch that includes (all of these):
 5. RUN CODE:
    * Video Examples: [3.1-4.2](https://github.com/CodingRainbow/Rainbow-Code/tree/master/p5.js)
    * Getting Started with p5 Examples: [04, 05, 06, 08](https://github.com/lmccart/gswp5.js-code).
-   * Learning Processing Examples: [chp03-06] (https://github.com/shiffman/LearningProcessing-p5.js)
+   * Learning Processing Examples: [chp03-06](https://github.com/shiffman/LearningProcessing-p5.js)
    * [Animation examples from ICM 2015](https://github.com/ITPNYU/ICM-2015/tree/master/02_animation)
 
 #### Questions ([example questions](Example-Questions))
