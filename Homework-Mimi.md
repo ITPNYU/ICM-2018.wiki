@@ -53,3 +53,4 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Bora Aydintug -- [my sketch](https://editor.p5js.org/bora.aydintug@gmail.com/sketches/rk3LqvNO7)
 * Abi Muñoz -- [my blog](https://medium.com/@abimunozr/icm-hw-1-cbebecddfcc0), [my sketch](https://editor.p5js.org/abimunoz/sketches/S1O6pcN_X)
 * Zhe Wang -- [my blog](https://wp.nyu.edu/zw2043/2018/09/10/how-computation-applies-to-your-interests/), [my sketch](https://editor.p5js.org/zw2043/sketches/SJzvYU7uQ)
+* Noah Pivnick -- [my blog](https://docs.google.com/document/d/14T6JE1K0sNNje66MEcBi0YbSND6vrsJZcSV_ywXRdug/edit?usp=sharing), [my sketch](https://editor.p5js.org/nopivnick/sketches/S1hqLOEum)
