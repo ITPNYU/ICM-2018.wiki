@@ -44,7 +44,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Why is that when I use noLoop(), it still affects the second item that I input afterwards? I was only able to resolve it using push() and pop(). - Winnie Yoe
 * What methods do people use to keep track of the location of parts of the drawing and make calculations for where new ones should go? I was drawing out some of the coordinates, but I'd love to know of other methods or standards that people find helpful. - Lydia Jessup
 * Is there a way to distort an image?  - Carol Chen
-* What is the there a way to change the the the pace of moving objects? - Joy Antwi
+* Is there a way to change the the the pace of moving objects? - Joy Antwi
 
 ### Add Your Homework
 * Boaty McBoatface -- [blog post](url to blog), [zoog](http://alpha.editor.p5js.org/projects/Hywk0Ews) -- any other comments
