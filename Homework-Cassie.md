@@ -39,7 +39,7 @@ Assignments are due _before class_ each week. Even if you don't think it's finis
       * Read Chapters 5 (Response) and 8 (Motion).
       * Read the 2nd half of Chapter 4 on Loops (starting from Example 4-5 thru 4-13).
       * If you're interested, read Chapter 6 on Translate, Rotate and Scale. 
-* RUN CODE:
+* EXAMPLE CODE:
   * [random painting](https://editor.p5js.org/projects/HJg8jfcT3)
   * [mouse controlled painting](https://editor.p5js.org/projects/r1JeQqa3)
   * [moving circle](https://editor.p5js.org/projects/Bymv7ca2)
