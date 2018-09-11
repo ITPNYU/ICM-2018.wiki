@@ -44,7 +44,8 @@ A big part of learning at ITP is learning from each other. So share your work an
 * How to decide the points when drawing a curve? Draw it ahead of time in illustrator? - Nianqi Zhang
 * Is it possible to add more control points when drawing a curver? or let curve pass through more than two points? - Yunze Shi
 * Is clipping mask possible with JavaScript? - Jenny Lin
-*How do you create a gradient of color? Or can you fill with images or patterns? - Maya Pruitt
+* How do you create a gradient of color? Or can you fill with images or patterns? - Maya Pruitt
+
 ### Add Your Homework
 * Boaty McBoatface -- [blog post](url to blog), [zoog](http://alpha.editor.p5js.org/projects/Hywk0Ews) -- any other comments
 * NAME -- [my blog](http://blank), [my sketch](http://blank)
