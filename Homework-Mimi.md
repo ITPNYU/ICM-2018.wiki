@@ -38,7 +38,7 @@ A big part of learning at ITP is learning from each other. So share your work an
    - I had this same question (how to change axis of rotation/if this is possible?) - Olivia Kung
 * _Is it totally misguided to think of an array as a kind of temporary, rudimentary database?_ - Noah Pivnick
 * Is it possible to create a circular clipping mask over a rectangular GIF? Can you draw over video/gifs in p5.js? Where can I find current documentation to upload/save files to sketch? - Abi Muñoz
-* How to make specific degree of rotating an object on non-square canvas? Is it possible let p5.js to math the degree itself (like to do the Pythagorean theorem）？ How to flip an image?  — Chenyu Sun
+* How to make specific degree of rotating an object on non-square canvas? Is it possible let p5.js to math the degree itself (like to do the Pythagorean theorem)？ How to flip an image?  — Chenyu Sun
 
 ### Add Your Homework
 * Boaty McBoatface -- [blog post](url to blog), [zoog](http://alpha.editor.p5js.org/projects/Hywk0Ews) -- any other comments
