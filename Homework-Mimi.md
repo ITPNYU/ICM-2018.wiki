@@ -91,6 +91,7 @@ Create a sketch that includes (all of these):
 * Is clipping mask possible with JavaScript? - Jenny Lin
 * How do you create a gradient of color? Can you fill with images or patterns? - Maya Pruitt
 * Is it possible to locate the shapes more intuitively rather than guessing the coordinates? - Jenny Lin
+* How to make curves into close shape? Helen Tang
 
 ### Add Your Homework
 * Boaty McBoatface -- [blog post](url to blog), [zoog](http://alpha.editor.p5js.org/projects/Hywk0Ews) -- any other comments
