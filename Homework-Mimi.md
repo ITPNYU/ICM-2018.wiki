@@ -46,3 +46,4 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Wenjing Liu -- [my blog](https://jingdezign.wordpress.com/), [my sketch](https://editor.p5js.org/Wenjingliu/sketches/H1j0CbNOX)
 * Morgan Mueller -- [my blog](https://www.morganmueller.com/itp-blog/?category=Computational+Media), [my sketch](https://editor.p5js.org/morgan.muellerb@gmail.com/sketches/ByIYcdWOm)
 * Chenyu Sun -- [my blog](http://www.chenyusun.com/icm1), [my sketch](http://editor.p5js.org/dreamysun/sketches/r1FSlJ7_m)
+* Olivia Kung -- [my blog](https://oliviakung.com/blog/icm1), [my sketch](https://editor.p5js.org/ok550@nyu.edu/sketches/SkVkQONOX)
