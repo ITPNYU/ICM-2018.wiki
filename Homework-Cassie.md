@@ -11,6 +11,8 @@ A big part of learning at ITP is learning from each other. So share your work an
 
 Assignments are due _before class_ each week. Even if you don't think it's finished or it's not working, turn it in! I won't count it if it's late.
 
+[Homework Responses](https://docs.google.com/spreadsheets/d/1-_vrmrtfE49JQFXoiYOEa2F-0zz_J8Z53fKfYICuW3M/edit?usp=sharing)
+
 ## Week 2
 
 * LINKS FROM CLASS:
