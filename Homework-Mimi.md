@@ -41,6 +41,8 @@ A big part of learning at ITP is learning from each other. So share your work an
 * How to make specific degree of rotating an object on non-square canvas? Is it possible let p5.js to math the degree itself (like to do the Pythagorean theorem)？ How to flip an image?  — Chenyu Sun
 * Google search revealed that p5.js can be used to manipulate video. What is the full extent of the manipulation? Can one have p5.js interpret video in different ways and use the interpreted data as input for generating new visuals? - Bora Aydintug
 * How to decide the points when drawing a curve? Draw it ahead of time in illustrator? - Nianqi Zhang
+* Is it possible to add more control points when drawing a curver? or let curve pass through more than two points? - Yunze Shi
+
 
 ### Add Your Homework
 * Boaty McBoatface -- [blog post](url to blog), [zoog](http://alpha.editor.p5js.org/projects/Hywk0Ews) -- any other comments
