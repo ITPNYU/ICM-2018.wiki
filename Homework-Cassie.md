@@ -23,6 +23,7 @@ Assignments are due _before class_ each week. Even if you don't think it's finis
      * [Stefanie](https://editor.p5js.org/projects/rJeiGshC)
      * [Sara](https://editor.p5js.org/projects/rkVOQTZ1e)
      * [Deborah](https://editor.p5js.org/projects/ByWsKUj0)
+     * [Rachel](https://editor.p5js.org/projects/Hk35-Meyg)
 
 * REVIEW
   * Variables [videos 2.1-2.3](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA) and 1st half of Chapter 4 of Getting Started with p5 (up to Example 4-5).
