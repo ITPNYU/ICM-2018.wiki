@@ -63,7 +63,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Tushar Goyal [my blog](http://blank), [my sketch](http://blank)
 * Billy Bennett [my blog](https://billybennett.tv/icm), [my sketch](https://editor.p5js.org/billythemusical/sketches/BJZnxzJOQ)
 * Elvin Xingyu Ou [my blog](https://ouxingyu.wixsite.com/mysite/blog/categories/computational-media), [my sketch](https://editor.p5js.org/elvinou/sketches/rJF8Fub_X)
-* Yuanyuan Wang [my blog](http://blank), [my sketch](https://editor.p5js.org/YuanyuanWang/sketches/B1_x7ux_Q)
+* Yuanyuan Wang [my blog](https://wp.nyu.edu/yuanyuanwang/2018/09/10/icm-blog/), [my sketch](https://editor.p5js.org/YuanyuanWang/sketches/B1_x7ux_Q)
 
 Write a small message here explaining this change. (Optional)
 © 2018 GitHub, Inc.
