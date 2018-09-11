@@ -46,6 +46,10 @@ Create a sketch that includes (all of these):
 #### Homework Links
    * Boaty McBoatface -- [blog post](url to blog), [zoog](http://alpha.editor.p5js.org/projects/Hywk0Ews) -- any other comments
 
+
+***
+
+
 ## Week 1
 * RESOURCES FROM CLASS:
    - [Class 1 Notes](https://github.com/ITPNYU/ICM-2018/blob/master/weeks/01_intro.md)
