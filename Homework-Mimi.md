@@ -92,6 +92,7 @@ Create a sketch that includes (all of these):
 * How do you create a gradient of color? Can you fill with images or patterns? - Maya Pruitt
 * Is it possible to locate the shapes more intuitively rather than guessing the coordinates? - Jenny Lin
 * How to make curves into close shape? Helen Tang
+* Does the auto-refresh exist in the DOM? If so, do artists use p5.js to perform live coding? Ashley Jane Lewis
 
 ### Add Your Homework
 * Boaty McBoatface -- [blog post](url to blog), [zoog](http://alpha.editor.p5js.org/projects/Hywk0Ews) -- any other comments
