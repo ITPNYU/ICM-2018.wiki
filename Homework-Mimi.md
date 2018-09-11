@@ -48,4 +48,4 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Morgan Mueller -- [my blog](https://www.morganmueller.com/itp-blog/?category=Computational+Media), [my sketch](https://editor.p5js.org/morgan.muellerb@gmail.com/sketches/ByIYcdWOm)
 * Chenyu Sun -- [my blog](http://www.chenyusun.com/icm1), [my sketch](http://editor.p5js.org/dreamysun/sketches/r1FSlJ7_m)
 * Olivia Kung -- [my blog](https://oliviakung.com/blog/icm1), [my sketch](https://editor.p5js.org/ok550@nyu.edu/sketches/SkVkQONOX)
-* Nianqi Zhang -- [my blog](https://wp.nyu.edu/nianqi/2018/09/07/w1-computational-media/), [my sketch](https://editor.p5js.org/Nianqi0802/sketches/HkODa0bOm)
+* Nianqi Zhang -- [my blog](https://wp.nyu.edu/nianqi/category/2018/computational-media-2018/), [my sketch](https://editor.p5js.org/Nianqi0802/sketches/HkODa0bOm)
