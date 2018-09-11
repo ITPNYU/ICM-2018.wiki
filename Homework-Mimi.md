@@ -52,4 +52,4 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Nianqi Zhang -- [my blog](https://wp.nyu.edu/nianqi/category/2018/computational-media-2018/), [my sketch](https://editor.p5js.org/Nianqi0802/sketches/HkODa0bOm)
 * Bora Aydintug -- [my sketch](https://editor.p5js.org/bora.aydintug@gmail.com/sketches/rk3LqvNO7)
 * Abi Muñoz -- [my blog](https://medium.com/@abimunozr/icm-hw-1-cbebecddfcc0), [my sketch](https://editor.p5js.org/abimunoz/sketches/S1O6pcN_X)
-* Zhe Wang -- [my blog](https://wp.nyu.edu/zw2043/2018/09/10/how-computation-applies-to-your-interests/), [my sketch] (https://editor.p5js.org/zw2043/sketches/SJzvYU7uQ)
+* Zhe Wang -- [my blog](https://wp.nyu.edu/zw2043/2018/09/10/how-computation-applies-to-your-interests/), [my sketch](https://editor.p5js.org/zw2043/sketches/SJzvYU7uQ)
