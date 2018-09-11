@@ -7,7 +7,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 
 ## Week 2
 1. TEST YOURSELF: 
-[Take this Quiz]() Post a url to your sketch on the Google Doc.
+[Take this Quiz](https://docs.google.com/document/d/1riGqAzbsRdd-vAjFHcxuxV_dyKjxuRD92hrdEXP5798/edit#) Post a url to your sketch on the Google Doc.
 
 2. REVIEW - If you haven't already...
   * Variables [videos 2.1-2.3](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA) and 1st half of Chapter 4 of Getting Started with p5 (up to Example 4-5).
