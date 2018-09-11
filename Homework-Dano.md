@@ -53,7 +53,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * NAME -- [my blog](http://blank), [my sketch](http://alpha.editor.p5js.org/projects/Hywk0Ews)
 * Alizarin Waissberg [my blog](http://zroob.com/en/), [my sketch](https://editor.p5js.org/full/Hk7IZhZdm)
 * Daniel Otero [my blog](http://blank), [my sketch](http://blank)
-* Joseph Baker [my blog](http://blank), [my sketch](https://editor.p5js.org/jbakeroats/sketches/HyC6RfyuQ)
+* Joseph Baker [my blog](https://joesintergalacticshoestore.blogspot.com/2018/09/computation-and-brain-farts.html), [my sketch](https://editor.p5js.org/jbakeroats/sketches/HyC6RfyuQ)
 * MaryAnn Talavera [my blog](http://blank), [my sketch](http://blank)
 * Qiming Chen [my blog](http://blank), [my sketch](http://blank)
 * Stefan Skripak [my blog](http://blank), [my sketch](http://blank)
