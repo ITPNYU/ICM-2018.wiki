@@ -37,6 +37,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * How to change the rotate mode and make the object rotate related to its own center point (instead of rotating around the origin point of the canvas)?  --- Wenjing Liu
    - I had this same question (how to change axis of rotation/if this is possible?) - Olivia Kung
 * _Is it totally misguided to think of an array as a kind of temporary, rudimentary database?_ - Noah Pivnick
+* _Is it possible to create a circular clipping mask over a rectangular GIF? Can you draw over video/gifs in p5.js? Where can I find current documentation to upload/save files to sketch?_ - Abi Muñoz
 
 ### Add Your Homework
 * Boaty McBoatface -- [blog post](url to blog), [zoog](http://alpha.editor.p5js.org/projects/Hywk0Ews) -- any other comments
