@@ -40,6 +40,12 @@ Assignments are due _before class_ each week. Even if you don't think it's finis
       * Read the 2nd half of Chapter 4 on Loops (starting from Example 4-5 thru 4-13).
       * If you're interested, read Chapter 6 on Translate, Rotate and Scale. 
 * RUN CODE:
+  * [random painting](https://editor.p5js.org/projects/HJg8jfcT3)
+  * [mouse controlled painting](https://editor.p5js.org/projects/r1JeQqa3)
+  * [moving circle](https://editor.p5js.org/projects/Bymv7ca2)
+  * [arc example](https://editor.p5js.org/projects/S1LBdmdn)
+  * [background fade](https://editor.p5js.org/projects/BJ6LF4dh)
+  * [clock](https://editor.p5js.org/icm/sketches/ryYueiWu7) -- [Clock coding challenge video](https://youtu.be/E4RyStef-gY)
    * Video Examples: [3.1-4.2](https://github.com/CodingRainbow/Rainbow-Code/tree/master/p5.js)
    * Getting Started with p5 Examples: [04, 05, 06, 08](https://github.com/lmccart/gswp5.js-code).
    * Learning Processing Examples: [chp03-06](https://github.com/shiffman/LearningProcessing-p5.js)
