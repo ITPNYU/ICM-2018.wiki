@@ -100,3 +100,4 @@ Create a sketch that includes (all of these):
 * Lydia Jessup -- [my blog (reflection)](https://lydiapjessup.tumblr.com/post/177943161765/icm-week-1-hw-reflection), [my blog (sketch)](https://lydiapjessup.tumblr.com/post/177939971575/icm-week-1-hw-self-portrait-as-an-alien), [my sketch](https://editor.p5js.org/lpj234@nyu.edu/sketches/B1AYCvTP7)
 * Carol Jingjie Chen -- [My Blog](https://wp.nyu.edu/jingjiechen/2018/09/10/week-1/), [My Sketch](https://editor.p5js.org/chenj232/sketches/rJvjQXjh-)
 * Joy Antwi - [My Sketch](https://editor.p5js.org/joyantwi/sketches/H1CHxcEuQ), [My Blog](https://joyantwi-itp.tumblr.com/ICM)
+* Marcela Mancino - [My Sketch] (https://editor.p5js.org/mardefronteira/sketches/SyCEa-Q_7), [Documentation] (https://mardefronteira.wordpress.com/2018/09/09/first-sketch-in-p5-js/), [ICM application in my work] (https://mardefronteira.wordpress.com/2018/09/09/possible-directions/)
