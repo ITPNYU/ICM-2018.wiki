@@ -9,6 +9,8 @@ A big part of learning at ITP is learning from each other. So share your work an
 
 * LINKS FROM CLASS:
    * [Week 2 Resources](https://github.com/ITPNYU/ICM-2018/blob/master/weeks/02_animation.md)
+   * [Relative Rectangle](https://editor.p5js.org/mimi/sketches/HJEFEFrdm)
+   * [Moving Ball](https://editor.p5js.org/mimi/sketches/HJyqptrum)
 
 * TEST YOURSELF: 
 [Finish the In-Class Quiz](https://docs.google.com/document/d/1A8QiEnqCDBiiTnjm81ufV8QdWro4w7Ft_lXz4Hvzj1Q/edit?usp=sharing) Post a url to your answers on the Google Doc.
