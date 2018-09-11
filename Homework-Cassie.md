@@ -29,7 +29,7 @@ Assignments are due _before class_ each week. Even if you don't think it's finis
     * e.g. Do the above but change color, alpha, and/or strokeWeight instead of position. 
     * Or do something completely different!
     * If you are struggling for an idea, take a look at this [clock assignment from Golan Levin's CMU course](http://cmuems.com/2016/60212/deliverables/deliverables-02/) as well as [this video tutorial on making a clock in p5](https://youtu.be/E4RyStef-gY).
-      * Here is an optional ["take-home" quiz to test your knowledge](https://itpnyu.github.io/ICM-Quizzes/week2-variables/).
+    * Here is an optional ["take-home" quiz to test your knowledge](https://itpnyu.github.io/ICM-Quizzes/week2-variables/).
 
 * READ AND WATCH:
    * Videos
