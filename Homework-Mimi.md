@@ -11,7 +11,7 @@ A big part of learning at ITP is learning from each other. So share your work an
    * Coming soon
 
 1. TEST YOURSELF: 
-[Finish the In-Class Quiz](https://docs.google.com/document/d/1G1meCVRtZg-uYF-tyEi6bjArw9r4AXJEBEmXEIyVZ4M/edit?usp=sharing) Post a url to your sketch on the Google Doc.
+[Finish the In-Class Quiz](https://docs.google.com/document/d/1A8QiEnqCDBiiTnjm81ufV8QdWro4w7Ft_lXz4Hvzj1Q/edit?usp=sharing) Post a url to your sketch on the Google Doc.
 
 2. REVIEW - If you haven't already...
   * Variables [videos 2.1-2.3](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA) and 1st half of Chapter 4 of Getting Started with p5 (up to Example 4-5).
