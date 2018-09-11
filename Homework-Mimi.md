@@ -111,5 +111,5 @@ Create a sketch that includes (all of these):
 * SU HE -- [my blog](https://www.su-he.me/), [my sketch](https://editor.p5js.org/sh5304@nyu.edu/sketches/HJc1l5XuX)
 * Maya Pruitt -- [my blog](https://www.mayapruitt.com/icm/), [my sketch](https://editor.p5js.org/mpruitt/sketches/SJzL_UNOQ)
 * Jenny Lin -- [my blog](https://www.jenny-lin.com/blog-1), [my sketch](https://editor.p5js.org/wcl341@nyu.edu/sketches/HkPkrpEdX)
-* Ashley Lewis -- [sketch](https://editor.p5js.org/ajl774@nyu.edu/sketches/Bkw0goVdX) | [post](https://ashleyjanelewis.com/2018/09/11/coding-is-a-super-power/)
+* Ashley Jane Lewis -- [sketch](https://editor.p5js.org/ajl774@nyu.edu/sketches/Bkw0goVdX) | [post](https://ashleyjanelewis.com/2018/09/11/coding-is-a-super-power/)
 * Tündi Heinrich -- [sketch](https://reindeer-cricket-9rgr.squarespace.com/home/2018/9/9/icm-week-1)
