@@ -90,6 +90,7 @@ Create a sketch that includes (all of these):
 * Is it possible to add more control points when drawing a curver? or let curve pass through more than two points? - Yunze Shi
 * Is clipping mask possible with JavaScript? - Jenny Lin
 * How do you create a gradient of color? Can you fill with images or patterns? - Maya Pruitt
+* Is it possible to locate the shapes more intuitively rather than guessing the coordinates? - Jenny Lin
 
 ### Add Your Homework
 * Boaty McBoatface -- [blog post](url to blog), [zoog](http://alpha.editor.p5js.org/projects/Hywk0Ews) -- any other comments
@@ -108,6 +109,6 @@ Create a sketch that includes (all of these):
 * Noah Pivnick -- [my blog](https://docs.google.com/document/d/14T6JE1K0sNNje66MEcBi0YbSND6vrsJZcSV_ywXRdug/edit?usp=sharing), [my sketch](https://editor.p5js.org/nopivnick/sketches/S1hqLOEum)
 * SU HE -- [my blog](https://www.su-he.me/), [my sketch](https://editor.p5js.org/sh5304@nyu.edu/sketches/HJc1l5XuX)
 * Maya Pruitt -- [my blog](https://www.mayapruitt.com/icm/), [my sketch](https://editor.p5js.org/mpruitt/sketches/SJzL_UNOQ)
-* Jenny Lin -- [my sketch](https://editor.p5js.org/wcl341@nyu.edu/sketches/HkPkrpEdX)
+* Jenny Lin -- [my blog] (https://www.jenny-lin.com/blog-1) | [my sketch](https://editor.p5js.org/wcl341@nyu.edu/sketches/HkPkrpEdX)
 * Ashley Lewis -- [sketch](https://editor.p5js.org/ajl774@nyu.edu/sketches/Bkw0goVdX) | [post](https://ashleyjanelewis.com/2018/09/11/coding-is-a-super-power/)
 * Tündi Heinrich -- [sketch](https://reindeer-cricket-9rgr.squarespace.com/home/2018/9/9/icm-week-1)
