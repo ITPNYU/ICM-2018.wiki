@@ -57,7 +57,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Olivia Kung -- [my blog](https://oliviakung.com/blog/icm1), [my sketch](https://editor.p5js.org/ok550@nyu.edu/sketches/SkVkQONOX)
 * Nianqi Zhang -- [my blog](https://wp.nyu.edu/nianqi/category/2018/computational-media-2018/), [my sketch](https://editor.p5js.org/Nianqi0802/sketches/HkODa0bOm)
 * Bora Aydintug -- [my sketch](https://editor.p5js.org/bora.aydintug@gmail.com/sketches/rk3LqvNO7)
-* Abi Muñoz -- [my blog](https://medium.com/@abimunozr/icm-hw-1-cbebecddfcc0), [my sketch](https://editor.p5js.org/abimunoz/sketches/S1O6pcN_X)
+* Abi Muñoz -- [my blog](https://medium.com/@abimunozr/icm-hw-1-cbebecddfcc0), [my sketch](https://editor.p5js.org/abimunoz/sketches/B1Nh0a4uQ)
 * Zhe Wang -- [my blog](https://wp.nyu.edu/zw2043/2018/09/10/how-computation-applies-to-your-interests/), [my sketch](https://editor.p5js.org/zw2043/sketches/SJzvYU7uQ)
 * Noah Pivnick -- [my blog](https://docs.google.com/document/d/14T6JE1K0sNNje66MEcBi0YbSND6vrsJZcSV_ywXRdug/edit?usp=sharing), [my sketch](https://editor.p5js.org/nopivnick/sketches/S1hqLOEum)
 * SU HE -- [my blog](https://www.su-he.me/), [my sketch](https://editor.p5js.org/sh5304@nyu.edu/sketches/HJc1l5XuX)
