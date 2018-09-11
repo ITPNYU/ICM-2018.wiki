@@ -55,5 +55,4 @@ A big part of learning at ITP is learning from each other. So share your work an
 * CASEY CONCHINHA -- [my blog](https://wp.nyu.edu/cconch/2018/09/08/computational-self-portrait/), [my sketch](https://editor.p5js.org/full/BkNmJsawQ)
 * Julia Rich -- [blog a](https://juliarichdotcom.tumblr.com/post/177880225617/icm-week-1a) // [blog b](https://juliarichdotcom.tumblr.com/post/177880494747/icm-week-1b), [sketch](https://editor.p5js.org/full/BklGJMiaPQ)
 * Kexin (Ellie) Lin -- [my blog](http://ellielin.com/blog/2018/09/08/how-computation-applies-to/), [my sketch](http://ellielin.com/blog/2018/09/07/self-portrait/)
-Kexin (Ellie) Lin -- [my blog](http://ellielin.com/blog/2018/09/08/how-computation-applies-to/), [my sketch](http://ellielin.com/blog/2018/09/07/self-portrait/)
-* Khensu-Ra Love El -- [my blog] (The Odyssey) , [S.M The Sloth Sketch]
+* Khensu-Ra Love El -- [my blog] (https://itpkloveel.wordpress.com/category/itp/icm/), [S.M The Sloth Sketch](https://editor.p5js.org/full/Byl_BpbX_m)
