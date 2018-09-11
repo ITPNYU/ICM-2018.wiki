@@ -35,7 +35,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 ### Questions | [Examples](Example-Questions)
 * your question, your name
 * How to change the rotate mode and make the object rotate related to its own center point (instead of rotating around the origin point of the canvas)?  --- Wenjing Liu
-   - I had this same question - Olivia Kung
+   - I had this same question (How to change axis of rotation/if this is possible?) - Olivia Kung
 * _Is it totally misguided to think of an array as a kind of temporary, rudimentary database?_ - Noah Pivnick
 
 ### Add Your Homework
