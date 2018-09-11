@@ -45,7 +45,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * your question, your name
 * How to make an arched ellipse. Julia
 * How to make various shapes connect seamlessly? Khensu-Ra
-
+* How would you animate a walk cycle?
 * How to make rounded corner quad shape? S.J.
 
 ### Add Your Homework
