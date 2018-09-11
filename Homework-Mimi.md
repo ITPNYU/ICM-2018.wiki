@@ -7,17 +7,17 @@ A big part of learning at ITP is learning from each other. So share your work an
 
 ## Week 2
 
-0. LINKS FROM CLASS:
-   * Coming soon
+* LINKS FROM CLASS:
+   * [Week 2 Resources](https://github.com/ITPNYU/ICM-2018/blob/master/weeks/02_animation.md)
 
-1. TEST YOURSELF: 
+* TEST YOURSELF: 
 [Finish the In-Class Quiz](https://docs.google.com/document/d/1A8QiEnqCDBiiTnjm81ufV8QdWro4w7Ft_lXz4Hvzj1Q/edit?usp=sharing) Post a url to your sketch on the Google Doc.
 
-2. REVIEW
+* REVIEW
   * Variables [videos 2.1-2.3](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA) and 1st half of Chapter 4 of Getting Started with p5 (up to Example 4-5).
   * map() and random() videos [2.4 - 2.5](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA)
 
-3. DO: 
+* DO: 
 Create a sketch that includes (all of these):
   * One element controlled by the mouse.
   * One element that changes over time, independently of the mouse.
@@ -26,7 +26,7 @@ Create a sketch that includes (all of these):
   * e.g. Do the above but change color, alpha, and/or strokeWeight instead of position. 
   * Or do something completely different!
 
-4. READ AND WATCH:
+* READ AND WATCH:
    * Videos
       * Conditionals [3.1 - 3.4](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA)
       * Loops [4.1 - 4.2](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA)
@@ -34,7 +34,7 @@ Create a sketch that includes (all of these):
       * Read Chapters 5 (Response) and 8 (Motion).
       * Read the 2nd half of Chapter 4 on Loops (starting from Example 4-5 thru 4-13).
       * If you're interested, read Chapter 6 on Translate, Rotate and Scale. 
-5. RUN CODE:
+* RUN CODE:
    * Video Examples: [3.1-4.2](https://github.com/CodingRainbow/Rainbow-Code/tree/master/p5.js)
    * Getting Started with p5 Examples: [04, 05, 06, 08](https://github.com/lmccart/gswp5.js-code).
    * Learning Processing Examples: [chp03-06](https://github.com/shiffman/LearningProcessing-p5.js)
