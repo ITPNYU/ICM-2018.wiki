@@ -34,6 +34,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 
 ### Questions | [Examples](Example-Questions)
 * your question, your name
+* How to change the rotate mode and make the object rotate related to its own center point (instead of rotating around the origin point of the canvas)?  --- Wenjing Liu
 
 ### Add Your Homework
 * Boaty McBoatface -- [blog post](url to blog), [zoog](http://alpha.editor.p5js.org/projects/Hywk0Ews) -- any other comments
