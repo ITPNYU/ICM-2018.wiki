@@ -44,7 +44,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * NAME -- [my blog](http://blank), [my sketch](http://blank)
 * Yihan Tang -- [my blog](https://wp.nyu.edu/yihantang/?p=5&preview=true), [my sketch](https://editor.p5js.org/yt1559@nyu.edu/sketches/Sy4c7wmOQ)
 * Nuntinee Tansrisakul -- [my blog](https://hellonun.blog/category/icm/), [my sketch](https://editor.p5js.org/nt1475@nyu.edu/sketches/ryUNatWdm)
-* Yunze Shi -- [my blog](https://wp.nyu.edu/yunze/), [my sketch](https://editor.p5js.org/Yunze/sketches/rkW59_XOX)
+* Yunze Shi -- [my blog](https://wp.nyu.edu/yunze/2018/09/11/icm-blog/), [my sketch](https://editor.p5js.org/Yunze/sketches/rkW59_XOX)
 * Wenjing Liu -- [my blog](https://jingdezign.wordpress.com/), [my sketch](https://editor.p5js.org/Wenjingliu/sketches/H1j0CbNOX)
 * Morgan Mueller -- [my blog](https://www.morganmueller.com/itp-blog/?category=Computational+Media), [my sketch](https://editor.p5js.org/morgan.muellerb@gmail.com/sketches/ByIYcdWOm)
 * Chenyu Sun -- [my blog](http://www.chenyusun.com/icm1), [my sketch](http://editor.p5js.org/dreamysun/sketches/r1FSlJ7_m)
