@@ -63,3 +63,4 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Noah Pivnick -- [my blog](https://docs.google.com/document/d/14T6JE1K0sNNje66MEcBi0YbSND6vrsJZcSV_ywXRdug/edit?usp=sharing), [my sketch](https://editor.p5js.org/nopivnick/sketches/S1hqLOEum)
 * SU HE -- [my blog](https://www.su-he.me/), [my sketch](https://editor.p5js.org/sh5304@nyu.edu/sketches/HJc1l5XuX)
 * Maya Pruitt -- [my blog](https://www.mayapruitt.com/icm/), [my sketch](https://editor.p5js.org/mpruitt/sketches/SJzL_UNOQ)
+* Jenny Lin -- [my sketch](https://editor.p5js.org/wcl341@nyu.edu/sketches/HkPkrpEdX)
