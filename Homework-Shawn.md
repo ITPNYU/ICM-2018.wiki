@@ -61,3 +61,4 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Bilal Sehgol -- [my blog](http://104.248.57.65/jekyll/update/2018/09/10/computational-media.html), [my sketch] (https://editor.p5js.org/full/HJSYcKxO7)
 * Yuguang Zhang -- [my blog](http://viztopia.hosting.nyu.edu/itpblog/icm/icm-week-1-how-computation-applies-to/), [my sketch](http://viztopia.hosting.nyu.edu/itpblog/icm/icm-week-1-self-portrait/)
 * Veronica Alfaro -- [my blog](https://www.veronica-alfaro.com/blog/2018/9/7/computation-for-social-and-health-impact),[my sketch](https://editor.p5js.org/veroalfaro/sketches/Sy9CvSgOQ), [my blog](https://www.veronica-alfaro.com/blog/2018/9/5/drawing-with-code-week-1-icm-process)
+* Shijie Zhang (SJ) -- [my blog](https://www.s-j-zhang.com/icm), [my sketch](https://editor.p5js.org/full/S1NwVXgOX)
