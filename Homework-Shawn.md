@@ -57,4 +57,4 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Khensu-Ra Love El -- [my blog](https://itpkloveel.wordpress.com/category/itp/icm/), [S.M The Sloth Sketch](https://editor.p5js.org/full/Byl_BpbX_m)
 * Shiyu Chen -- [my blog](https://medium.com/shiyu-chen/computation-interest-sketch-by-code-c24e5caefbfa), [my sketch](https://editor.p5js.org/shiiiiiyu_chen/sketches/r18Cthl_m)
 * Dylan Dawkins -- [my blog](https://dylandawkinsblog.wordpress.com/category/intro-to-computational-media/), [my sketch](https://editor.p5js.org/dylandawk/sketches/HymlGzx_m)
-* Bilal Sehgol -- [my blog](http://104.248.57.65/jekyll/update/2018/09/10/computational-media.html), [my sketch (https://editor.p5js.org/full/HJSYcKxO7)
+* Bilal Sehgol -- [my blog](http://104.248.57.65/jekyll/update/2018/09/10/computational-media.html), [my sketch] (https://editor.p5js.org/full/HJSYcKxO7)
