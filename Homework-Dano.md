@@ -54,7 +54,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Noody Schooodleheimer -- [blog post](url to blog), [zoog](url to sketch) -- comments
 * NAME -- [my blog](http://blank), [my sketch](http://alpha.editor.p5js.org/projects/Hywk0Ews)
 * Alizarin Waissberg [my blog](http://zroob.com/en/), [my sketch](https://editor.p5js.org/full/Hk7IZhZdm)
-* Daniel Otero [my blog](http://blank), [my sketch](https://editor.p5js.org/full/SJGcGYIOX)
+* Daniel Otero [my blog](https://wp.nyu.edu/danielsendas/2018/09/12/coding-portrait/), [my sketch](https://editor.p5js.org/full/SJGcGYIOX)
 * Joseph Baker [my blog](https://joesintergalacticshoestore.blogspot.com/2018/09/computation-and-brain-farts.html), [my sketch](https://editor.p5js.org/jbakeroats/sketches/HyC6RfyuQ)
 * MaryAnn Talavera [my blog](http://blank), [my sketch](https://editor.p5js.org/full/HyzV-sLuQ)
 * Jacky Chen [my blog](https://www.sustainabilitynexus.me/blog/2018/9/12/itp-icm), [my sketch](https://editor.p5js.org/full/B1uyIGL_X)
