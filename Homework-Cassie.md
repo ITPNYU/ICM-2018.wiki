@@ -19,6 +19,7 @@ Assignments are due _before class_ each week. Even if you don't think it's finis
    * [Week 2 Resources](https://github.com/ITPNYU/ICM-2018/blob/master/weeks/02_animation.md)
    * [Curve (Catmull-Rom) Applet](https://www.desmos.com/calculator/552cpvzfxw)
    * [Bezier Curve Applet](https://www.desmos.com/calculator/cahqdxeshd)
+   * [p5 Playground](http://yining1023.github.io/p5PlayGround/)
    * [Bees and Bombs](https://twitter.com/beesandbombs)
    * From UCLA DMA Interactivity Class
      * [Stefanie](https://editor.p5js.org/projects/rJeiGshC)
