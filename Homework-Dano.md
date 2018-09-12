@@ -67,7 +67,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Elvin Xingyu Ou [my blog](https://www.elvinou.info/blog/categories/computational-media), [my sketch](https://editor.p5js.org/elvinou/sketches/rJF8Fub_X)
 * Yuanyuan Wang [my blog](https://wp.nyu.edu/yuanyuanwang/2018/09/10/icm-blog/), [my sketch](https://editor.p5js.org/YuanyuanWang/sketches/B1_x7ux_Q)
 
-# Color Resource:
+### Design Resource:
   * [Search Color Scheme on Pinterest](https://www.pinterest.jp/search/pins/?q=color%20schemes&rs=typed&term_meta[]=color%7Ctyped&term_meta[]=schemes%7Ctyped)
   * [Google Material Design] (https://design.google/resources/)
 
