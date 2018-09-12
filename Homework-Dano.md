@@ -69,7 +69,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 
 ### Design Resource:
   * [Search Color Scheme on Pinterest](https://www.pinterest.jp/search/pins/?q=color%20schemes&rs=typed&term_meta[]=color%7Ctyped&term_meta[]=schemes%7Ctyped)
-  * [Google Material Design] (https://design.google/resources/)
+  * [Google Material Design](https://design.google/resources/)
 
 ## Week 2
 
