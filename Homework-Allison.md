@@ -53,6 +53,9 @@ Allison's notes:
 
 * [JavaScript in the console](http://creative-coding.decontextualize.com/browser-console/)
 * [First steps](http://creative-coding.decontextualize.com/first-steps/)
+* [Expressions, variables and loops](https://creative-coding.decontextualize.com/expressions-variables-and-loops/)
+* [Interaction](https://creative-coding.decontextualize.com/interaction/) (for `mouseX` and `mouseY`)
+* [Changes over time](https://creative-coding.decontextualize.com/changes-over-time/) (for "Changing variables over time")
 
 ### Assignment
 
