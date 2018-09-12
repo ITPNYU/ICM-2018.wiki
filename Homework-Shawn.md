@@ -20,8 +20,8 @@ A big part of learning at ITP is learning from each other. So share your work an
   * map() and random() videos [2.4 - 2.5](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA)
 
 * EXAMPLES FROM CLASS
-* [Ball Object](https://editor.p5js.org/shawn/sketches/rk46908_7)
-* [Random Ellipses or Text](https://editor.p5js.org/shawn/sketches/B1Eb80Ud7)
+  * [Ball Object](https://editor.p5js.org/shawn/sketches/rk46908_7)
+  * [Random Ellipses or Text](https://editor.p5js.org/shawn/sketches/B1Eb80Ud7)
 
 * DO: 
 Create a sketch that includes (all of these):
