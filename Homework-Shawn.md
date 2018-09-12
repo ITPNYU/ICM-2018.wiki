@@ -47,6 +47,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * How to make various shapes connect seamlessly? Khensu-Ra
 * How would you animate a walk cycle? Dylan
 * How to make rounded corner quad shape? S.J.
+* How can we efficiently figure out the arguments of shapes in P5 if we're trying to mimic the shapes in a given, flattened image? Yuguang
 
 ### Add Your Homework
 * Boaty McBoatface -- [blog post](url to blog), [zoog](http://alpha.editor.p5js.org/projects/Hywk0Ews) -- any other comments
@@ -58,3 +59,4 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Shiyu Chen -- [my blog](https://medium.com/shiyu-chen/computation-interest-sketch-by-code-c24e5caefbfa), [my sketch](https://editor.p5js.org/shiiiiiyu_chen/sketches/r18Cthl_m)
 * Dylan Dawkins -- [my blog](https://dylandawkinsblog.wordpress.com/category/intro-to-computational-media/), [my sketch](https://editor.p5js.org/dylandawk/sketches/HymlGzx_m)
 * Bilal Sehgol -- [my blog](http://104.248.57.65/jekyll/update/2018/09/10/computational-media.html), [my sketch] (https://editor.p5js.org/full/HJSYcKxO7)
+* Yuguang Zhang -- [my blog](http://viztopia.hosting.nyu.edu/itpblog/icm/icm-week-1-how-computation-applies-to/), [my sketch](http://viztopia.hosting.nyu.edu/itpblog/icm/icm-week-1-self-portrait/)
