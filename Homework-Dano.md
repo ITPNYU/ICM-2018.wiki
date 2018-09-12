@@ -56,7 +56,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Daniel Otero [my blog](http://blank), [my sketch](http://blank)
 * Joseph Baker [my blog](https://joesintergalacticshoestore.blogspot.com/2018/09/computation-and-brain-farts.html), [my sketch](https://editor.p5js.org/jbakeroats/sketches/HyC6RfyuQ)
 * MaryAnn Talavera [my blog](http://blank), [my sketch](http://blank)
-* Qiming Chen [my blog](http://blank), [my sketch](http://blank)
+* Jacky Chen [my blog](http://blank), [my sketch](http://blank)
 * Stefan Skripak [my blog](http://blank), [my sketch](https://editor.p5js.org/sskripak/sketches/HyFSYEJdm)
 * Tanic Nakpresha [my blog](http://blank), [my sketch](http://blank)
 * Tianyi Xie [my blog](http://tianyix.hosting.nyu.edu/blog/category/icm/), [my sketch](https://editor.p5js.org/full/rkaolLmum)
