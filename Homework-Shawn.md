@@ -95,7 +95,7 @@ Create a sketch that includes (all of these):
 * NAME -- [my blog](http://blank), [my sketch](http://blank)
 * CASEY CONCHINHA -- [my blog](https://wp.nyu.edu/cconch/2018/09/08/computational-self-portrait/), [my sketch](https://editor.p5js.org/full/BkNmJsawQ)
 * Julia Rich -- [blog a](https://juliarichdotcom.tumblr.com/post/177880225617/icm-week-1a) // [blog b](https://juliarichdotcom.tumblr.com/post/177880494747/icm-week-1b), [sketch](https://editor.p5js.org/full/BklGJMiaPQ)
-* Kexin (Ellie) Lin -- [my blog](http://ellielin.com/blog/2018/09/08/how-computation-applies-to/), [my sketch](http://ellielin.com/blog/2018/09/07/self-portrait/)
+* Kexin (Ellie) Lin -- [my blog](http://ellielin.com/blog/2018/09/08/how-computation-applies-to/), [my sketch](https://editor.p5js.org/Ellie_Lin/sketches/SJzAK9pv7)
 * Khensu-Ra Love El -- [my blog](https://itpkloveel.wordpress.com/category/itp/icm/), [S.M The Sloth Sketch](https://editor.p5js.org/full/Byl_BpbX_m)
 * Shiyu Chen -- [my blog](https://medium.com/shiyu-chen/computation-interest-sketch-by-code-c24e5caefbfa), [my sketch](https://editor.p5js.org/shiiiiiyu_chen/sketches/r18Cthl_m)
 * Dylan Dawkins -- [my blog](https://dylandawkinsblog.wordpress.com/category/intro-to-computational-media/), [my sketch](https://editor.p5js.org/dylandawk/sketches/HymlGzx_m)
