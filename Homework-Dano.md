@@ -61,7 +61,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Tanic Nakpresha [my blog](http://blank), [my sketch](http://blank)
 * Tianyi Xie [my blog](http://tianyix.hosting.nyu.edu/blog/category/icm/), [my sketch](https://editor.p5js.org/full/rkaolLmum)
 * Tsimafei Lobiak [my blog](https://wp.nyu.edu/tlobiak/2018/09/07/where-computation-meets-art/), [my sketch](https://editor.p5js.org/Luxone/sketches/r1d5htyOX)
-* Tushar Goyal [my blog](http://blank), [my sketch](http://blank)
+* Tushar Goyal [my blog](https://wp.nyu.edu/tushargoyal/), [my sketch1](https://editor.p5js.org/full/BkVCbSJOm), [my sketch2](https://editor.p5js.org/full/SJYCKHgum)
 * Billy Bennett [my blog](https://billybennett.tv/icm), [my sketch](https://editor.p5js.org/billythemusical/sketches/BJZnxzJOQ)
 * Elvin Xingyu Ou [my blog](https://www.elvinou.info/blog/categories/computational-media), [my sketch](https://editor.p5js.org/elvinou/sketches/rJF8Fub_X)
 * Yuanyuan Wang [my blog](https://wp.nyu.edu/yuanyuanwang/2018/09/10/icm-blog/), [my sketch](https://editor.p5js.org/YuanyuanWang/sketches/B1_x7ux_Q)
