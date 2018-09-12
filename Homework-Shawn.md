@@ -21,11 +21,11 @@ A big part of learning at ITP is learning from each other. So share your work an
 
 * DO: 
 Create a sketch that includes (all of these):
-  * One element controlled by the mouse.
-  * One element that changes over time, independently of the mouse.
+  * One element controlled by the mouse or the keyboard.
+  * One element that changes over time, independently of the mouse or keyboard.
   * One element that is different every time you run the sketch.
-  * e.g. Try refactoring your Week 1 HW by removing all the hard-coded numbers except for createCanvas(). Have some of the elements follow the mouse. Have some move independently. Have some move at random. 
-  * e.g. Do the above but change color, alpha, and/or strokeWeight instead of position. 
+  * e.g. Try refactoring your Week 1 HW by removing all the hard-coded numbers and strings. Have some of the elements follow the mouse or change based on the keyboard. Have some change independently. Have some change at random. 
+  * e.g. Do the above trying changing something else other than the position or content - color, alpha, and/or strokeWeight, speed. 
   * Or do something completely different!
 
 * READ AND WATCH:
