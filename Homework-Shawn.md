@@ -106,4 +106,4 @@ Create a sketch that includes (all of these):
 * Manu Jain -- [blog 1](https://wp.nyu.edu/manu/2018/09/12/interests/) / [blog 2](https://wp.nyu.edu/manu/2018/09/12/portrait/), [my sketch](https://editor.p5js.org/ManuJain/sketches/r1hT32E_X)
 * Keunjung Bae -- [my blog](http://www.keunjungbae.com/2018/09/10/icm/), [my sketch](https://editor.p5js.org/kateabae/sketches/BybIJj4um)
 * Suzanne Li -- [my blog](https://medium.com/suzanne-blog/week-1-29dcab5da740), [my sketch](https://editor.p5js.org/sl7211/sketches/r1W_JcedX)
-* Gilad Dor -- [my blog](https://www.giladdor.com/itpblog/?category=ICM), [my sketch] (https://editor.p5js.org/gdor/sketches/SkshGcxdX)
+* Gilad Dor -- [my blog](https://www.giladdor.com/itpblog/?category=ICM), [my sketch](https://editor.p5js.org/gdor/sketches/SkshGcxdX)
