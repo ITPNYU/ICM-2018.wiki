@@ -67,6 +67,54 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Elvin Xingyu Ou [my blog](https://www.elvinou.info/blog/categories/computational-media), [my sketch](https://editor.p5js.org/elvinou/sketches/rJF8Fub_X)
 * Yuanyuan Wang [my blog](https://wp.nyu.edu/yuanyuanwang/2018/09/10/icm-blog/), [my sketch](https://editor.p5js.org/YuanyuanWang/sketches/B1_x7ux_Q)
 
+
+## Week 2
+
+* LINKS FROM CLASS:
+   * [Week 2 Resources](https://github.com/ITPNYU/ICM-2018/blob/master/weeks/02_animation.md)
+   * [Relative Rectangle](https://editor.p5js.org/mimi/sketches/HJEFEFrdm)
+   * [Moving Ball](https://editor.p5js.org/mimi/sketches/HJyqptrum)
+
+* TEST YOURSELF: 
+[Finish the In-Class Quiz](https://docs.google.com/document/d/1A8QiEnqCDBiiTnjm81ufV8QdWro4w7Ft_lXz4Hvzj1Q/edit?usp=sharing) Post a url to your answers on the Google Doc.
+
+* REVIEW
+  * Variables [videos 2.1-2.3](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA) and 1st half of Chapter 4 of Getting Started with p5 (up to Example 4-5).
+  * map() and random() videos [2.4 - 2.5](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA)
+
+* DO: 
+Create a sketch that includes (all of these):
+  * One element controlled by the mouse.
+  * One element that changes over time, independently of the mouse.
+  * One element that is different every time you run the sketch.
+  * e.g. Try refactoring your Week 1 HW by removing all the hard-coded numbers except for createCanvas(). Have some of the elements follow the mouse. Have some move independently. Have some move at random. 
+  * e.g. Do the above but change color, alpha, and/or strokeWeight instead of position. 
+  * Or do something completely different!
+
+* READ AND WATCH:
+   * Videos
+      * Conditionals [3.1 - 3.4](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA)
+      * Loops [4.1 - 4.2](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA)
+   * Getting Started with p5: 
+      * Read Chapters 5 (Response) and 8 (Motion).
+      * Read the 2nd half of Chapter 4 on Loops (starting from Example 4-5 thru 4-13).
+      * If you're interested, read Chapter 6 on Translate, Rotate and Scale. 
+* RUN CODE:
+   * Video Examples: [3.1-4.2](https://github.com/CodingRainbow/Rainbow-Code/tree/master/p5.js)
+   * Getting Started with p5 Examples: [04, 05, 06, 08](https://github.com/lmccart/gswp5.js-code).
+   * Learning Processing Examples: [chp03-06](https://github.com/shiffman/LearningProcessing-p5.js)
+   * [Animation examples from ICM 2015](https://github.com/ITPNYU/ICM-2015/tree/master/02_animation)
+
+#### Questions ([example questions](Example-Questions))
+   * Your question here.
+
+#### Homework Links
+   * Boaty McBoatface -- [blog post](url to blog), [zoog](http://alpha.editor.p5js.org/projects/Hywk0Ews) -- any other comments
+
+
+***
+
+
 Write a small message here explaining this change. (Optional)
 © 2018 GitHub, Inc.
 Terms
