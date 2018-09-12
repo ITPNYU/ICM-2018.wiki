@@ -93,7 +93,7 @@ Create a sketch that includes (all of these):
 ### Add Your Homework
 * Boaty McBoatface -- [blog post](url to blog), [zoog](http://alpha.editor.p5js.org/projects/Hywk0Ews) -- any other comments
 * NAME -- [my blog](http://blank), [my sketch](http://blank)
-* CASEY CONCHINHA -- [my blog](https://wp.nyu.edu/cconch/2018/09/08/computational-self-portrait/), [my sketch](https://editor.p5js.org/full/BkNmJsawQ)
+* Casey Conchinha -- [my blog](https://wp.nyu.edu/cconch/2018/09/08/computational-self-portrait/), [my sketch](https://editor.p5js.org/kcconch/sketches/BkNmJsawQ)
 * Julia Rich -- [blog a](https://juliarichdotcom.tumblr.com/post/177880225617/icm-week-1a) // [blog b](https://juliarichdotcom.tumblr.com/post/177880494747/icm-week-1b), [sketch](https://editor.p5js.org/full/BklGJMiaPQ)
 * Kexin (Ellie) Lin -- [my blog](http://ellielin.com/blog/2018/09/08/how-computation-applies-to/), [my sketch](https://editor.p5js.org/Ellie_Lin/sketches/SJzAK9pv7)
 * Khensu-Ra Love El -- [my blog](https://itpkloveel.wordpress.com/category/itp/icm/), [S.M The Sloth Sketch](https://editor.p5js.org/full/Byl_BpbX_m)
