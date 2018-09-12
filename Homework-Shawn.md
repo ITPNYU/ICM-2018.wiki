@@ -48,6 +48,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * How would you animate a walk cycle? Dylan
 * How to make rounded corner quad shape? S.J.
 * How can we efficiently figure out the arguments of shapes in P5 if we're trying to mimic the shapes in a given, flattened image? Yuguang
+* How can we map out the precise coordinates of an image and convert the units in code? Suzanne Li
 
 ### Add Your Homework
 * Boaty McBoatface -- [blog post](url to blog), [zoog](http://alpha.editor.p5js.org/projects/Hywk0Ews) -- any other comments
