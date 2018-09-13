@@ -71,13 +71,21 @@ You can choose to build off of your week 1 design, but I might suggest starting 
 
 Video:
 
-* TK
+* Conditionals [3.1 - 3.4](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA)
+* Loops [4.1 - 4.2](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA)
+
+Example code:
+
+* Video Examples: [3.1-4.2](https://github.com/CodingRainbow/Rainbow-Code/tree/master/p5.js)
+* Getting Started with p5 Examples: [04, 05, 06, 08](https://github.com/lmccart/gswp5.js-code).
+* Learning Processing Examples: [chp03-06](https://github.com/shiffman/LearningProcessing-p5.js)
+* [Animation examples from ICM 2015](https://github.com/ITPNYU/ICM-2015/tree/master/02_animation)
 
 Getting Started with p5.js:
 
-  * Read Chapters 5 (Response) and 8 (Motion).
-  * Read the 2nd half of Chapter 4 on Loops (starting from Example 4-5 thru 4-13).
-  * If you're interested, read Chapter 6 on Translate, Rotate and Scale. 
+* Read Chapters 5 (Response) and 8 (Motion).
+* Read the 2nd half of Chapter 4 on Loops (starting from Example 4-5 thru 4-13).
+* If you're interested, read Chapter 6 on Translate, Rotate and Scale. 
 
 ## Week 3: Conditionals and loops
 
