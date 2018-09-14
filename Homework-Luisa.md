@@ -86,6 +86,9 @@ Create a sketch that includes (all of these):
 * What methods do people use to keep track of the location of parts of the drawing and make calculations for where new ones should go? I was drawing out some of the coordinates, but I'd love to know of other methods or standards that people find helpful. - Lydia Jessup
 * Is there a way to distort an image?  - Carol Chen
 * Is there a way to change the the the pace of moving objects? - Joy Antwi
+*
+*
+
 
 ### Add Your Homework
 * Boaty McBoatface -- [blog post](url to blog), [zoog](http://alpha.editor.p5js.org/projects/Hywk0Ews) -- any other comments
