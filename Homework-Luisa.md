@@ -56,7 +56,7 @@ Create a sketch that includes (all of these):
    * Lydia Jessup -- [My blog](https://lydiapjessup.tumblr.com/post/178119526625/icm-week-2-hw-moving-sketch
 ), [My sketch](https://editor.p5js.org/lpj234@nyu.edu/sketches/r1ztkVYu7)
    * Dana Elkis -- [My blog](https://pinkeey9.wixsite.com/danaelkisblog/blog/wow-that-was-hard), [My Sketch](https://editor.p5js.org/danaelkis/sketches/rkPqvkiOm)
-   * Emily Lin -- [My blog](https://wordpress.com/post/emilylinprocess.blog/193), [My Sketch](https://editor.p5js.org/elinsterz/sketches/ryIuBZj_7)
+   * Emily Lin -- [My blog](https://emilylinprocess.blog/2018/09/13/icm-wk-2/), [My Sketch](https://editor.p5js.org/elinsterz/sketches/ryIuBZj_7)
 
  
 
