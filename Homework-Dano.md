@@ -75,7 +75,7 @@ Create a sketch that includes (all of these):
 * Stefan Skripak [my blog](http://blank), [my sketch](http://alpha.editor.p5js.org/projects/Hywk0Ews)
 * Tanic Nakpresha [my blog](http://blank), [my sketch](http://alpha.editor.p5js.org/projects/Hywk0Ews)
 * Tianyi Xie [my blog](http://blank), [my sketch](http://alpha.editor.p5js.org/projects/Hywk0Ews)
-* Tsimafei Lobiak [my blog](http://blank), [my sketch](http://alpha.editor.p5js.org/projects/Hywk0Ews)
+* Tsimafei Lobiak [my blog](http://blank), [my sketch](https://editor.p5js.org/Luxone/sketches/rkiiKjcdm)
 * Tushar Goyal [my blog](http://blank), [my sketch](http://alpha.editor.p5js.org/projects/Hywk0Ews)
 * Billy Bennett [my blog](http://blank), [my sketch](http://alpha.editor.p5js.org/projects/Hywk0Ews)
 * Elvin Xingyu Ou [my blog](http://blank), [my sketch](http://alpha.editor.p5js.org/projects/Hywk0Ews)
