@@ -40,6 +40,10 @@ Create a sketch that includes (all of these):
 * Yor Name -- Your Question
 * Sid -- [Line 25](https://editor.p5js.org/sidchou/sketches/SJS98hKuQ)
 * Sid -- [Line 38](https://editor.p5js.org/sidchou/sketches/r1dIditdQ)
+* Lydia -- What are the strategies for drawing shapes that reference each other when the numbers don’t work out to 
+           nice ratios?
+* Lydia -- When I made my shapes fade, you could start to see the layers underneath. Is there a way to avoid this 
+           (so you don't see the layers)?
 
 
 #### Homework Links
@@ -49,7 +53,8 @@ Create a sketch that includes (all of these):
    * Sid Chou -- [Blog] (), [Sketch: Chaos Game](https://editor.p5js.org/sidchou/sketches/SJiL8gWmZ)
    * Ada Jiang -- [My blog](https://adajiang930018795.wordpress.com/2018/09/15/icm-w2/),[My sketch](https://editor.p5js.org/ada10086/sketches/S1y0dvB_X)
    * Carol Chen -- [My blog](https://wp.nyu.edu/jingjiechen/2018/09/15/icm-week-2/),[My sketch](https://editor.p5js.org/chenj232/sketches/BJgIDcuuQ)
-
+   * Lydia Jessup -- [My blog](https://lydiapjessup.tumblr.com/post/178119526625/icm-week-2-hw-moving-sketch
+),[My sketch](https://editor.p5js.org/lpj234@nyu.edu/sketches/r1ztkVYu7)
 
 ## Week 1
 * RESOURCES FROM CLASS:
