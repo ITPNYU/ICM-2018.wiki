@@ -54,7 +54,7 @@ Create a sketch that includes (all of these):
    * Ada Jiang -- [My blog](https://adajiang930018795.wordpress.com/2018/09/15/icm-w2/),[My sketch](https://editor.p5js.org/ada10086/sketches/S1y0dvB_X)
    * Carol Chen -- [My blog](https://wp.nyu.edu/jingjiechen/2018/09/15/icm-week-2/),[My sketch](https://editor.p5js.org/chenj232/sketches/BJgIDcuuQ)
    * Lydia Jessup -- [My blog](https://lydiapjessup.tumblr.com/post/178119526625/icm-week-2-hw-moving-sketch
-),[My sketch](https://editor.p5js.org/lpj234@nyu.edu/sketches/r1ztkVYu7)
+), [My sketch](https://editor.p5js.org/lpj234@nyu.edu/sketches/r1ztkVYu7)
 
 ## Week 1
 * RESOURCES FROM CLASS:
