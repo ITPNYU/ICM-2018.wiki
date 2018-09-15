@@ -63,6 +63,7 @@ Create a sketch that includes (all of these):
 
 #### Questions ([example questions](Example-Questions))
    * Your question here.
+   * Is it possible to create 2 layers which would act as separate canvases, one of which can have a permanent background, which is called in setup(), and other would have a dynamic background called in draw()?
 
 #### Homework Links
 
