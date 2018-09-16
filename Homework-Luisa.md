@@ -58,6 +58,7 @@ Create a sketch that includes (all of these):
 ), [My sketch](https://editor.p5js.org/lpj234@nyu.edu/sketches/r1ztkVYu7)
    * Dana Elkis -- [My blog](https://pinkeey9.wixsite.com/danaelkisblog/blog/wow-that-was-hard), [My Sketch](https://editor.p5js.org/danaelkis/sketches/rkPqvkiOm)
    * Emily Lin -- [My blog](https://emilylinprocess.blog/2018/09/13/icm-wk-2/), [My Sketch](https://editor.p5js.org/elinsterz/sketches/ryIuBZj_7)
+* Marcela Mancino -- [Blog post](https://mardefronteira.wordpress.com/2018/09/15/variables-and-movement/), [Sketch](https://editor.p5js.org/mardefronteira/sketches/BJ2Hgzsdm)
 
  
 
