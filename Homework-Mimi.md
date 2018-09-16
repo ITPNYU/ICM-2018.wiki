@@ -115,4 +115,4 @@ Create a sketch that includes (all of these):
 * Maya Pruitt -- [my blog](https://www.mayapruitt.com/icm/), [my sketch](https://editor.p5js.org/mpruitt/sketches/SJzL_UNOQ)
 * Jenny Lin -- [my blog](https://www.jenny-lin.com/blog-1/manage-your-blog-from-your-live-site), [my sketch](https://editor.p5js.org/wcl341@nyu.edu/sketches/HkPkrpEdX)
 * Ashley Jane Lewis -- [sketch](https://editor.p5js.org/ajl774@nyu.edu/sketches/Bkw0goVdX) | [post](https://ashleyjanelewis.com/2018/09/11/coding-is-a-super-power/)
-* Tündi Heinrich -- [sketch](https://reindeer-cricket-9rgr.squarespace.com/home/2018/9/9/icm-week-1)
+* Tündi Heinrich Szász -- [sketch](https://reindeer-cricket-9rgr.squarespace.com/home/2018/9/9/icm-week-1)
