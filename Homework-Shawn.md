@@ -48,7 +48,8 @@ Create a sketch that includes (all of these):
    * [Animation examples from ICM 2015](https://github.com/ITPNYU/ICM-2015/tree/master/02_animation)
 
 #### Questions ([example questions](Example-Questions))
-   * Your question here.
+   * Julia: When trying to create a variable that changes every time we reload the page, I wanted to create a global variable with random but random isn't able to be called outside of a function?
+
 
 #### Homework Links
    * Boaty McBoatface -- [blog post](url to blog), [zoog](http://alpha.editor.p5js.org/projects/Hywk0Ews) -- any other comments
