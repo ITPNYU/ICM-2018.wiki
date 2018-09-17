@@ -44,7 +44,7 @@ Create a sketch that includes (all of these):
 
 #### Questions ([example questions](Example-Questions))
    * Your question here.
-   * *is it best practice to both declare and initialize a variable at the top of your code and if so, why? (i.e., `let foo = 7;` vs. `let foo;` then assign a value when needed)?* - noah
+   * *is it best practice to both declare and initialize a variable at the top of your code (i.e., `let foo = 7;` vs. `let foo;` then assign a value when needed) and if so, why?* - noah
 
 #### Homework Links
    * Boaty McBoatface -- [blog post](url to blog), [zoog](http://alpha.editor.p5js.org/projects/Hywk0Ews) -- any other comments
