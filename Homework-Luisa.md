@@ -63,7 +63,7 @@ Create a sketch that includes (all of these):
 * Winnie Yoe -- [Sketch](http://www.winnieyoe.com/icm/icm-week-2), [Blog Post](http://www.winnieyoe.com/icm/icm-week-2)
 * Topher Blair -- [Sketch](https://editor.p5js.org/topherbb/sketches/S1ChSEhuQ), [Blog Post](https://www.topherblair.com/icm-blog/2018/9/17/week-two-documentation)
 * Lillian Ritchie -- [Sketch](https://editor.p5js.org/lillianr/sketches/H1INh4Td7), [Blog Post](https://wp.nyu.edu/lillianritchie/2018/09/17/icm-week-2-sketch-documentation/)
-* Hannah Tardie -- [Blog](https://hannahtardie.squarespace.com/itp/icmblog/2018/9/16/week-2-assignment)[Sketch](https://editor.p5js.org/full/H1TXzFHum)
+* Hannah Tardie -- [Blog](https://hannahtardie.squarespace.com/itp/icmblog/2018/9/16/week-2-assignment), [Sketch](https://editor.p5js.org/full/H1TXzFHum)
  
 
 ## Week 1
