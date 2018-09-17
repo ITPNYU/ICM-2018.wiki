@@ -60,6 +60,7 @@ Create a sketch that includes (all of these):
    * Emily Lin -- [My blog](https://emilylinprocess.blog/2018/09/13/icm-wk-2/), [My Sketch](https://editor.p5js.org/elinsterz/sketches/ryIuBZj_7)
 * Marcela Mancino -- [Blog post](https://mardefronteira.wordpress.com/2018/09/15/variables-and-movement/), [Sketch](https://editor.p5js.org/mardefronteira/sketches/BJ2Hgzsdm)
 * Winnie Yoe -- [Sketch](http://www.winnieyoe.com/icm/icm-week-2), [Blog Post](http://www.winnieyoe.com/icm/icm-week-2)
+* Topher Blair -- [Sketch](https://editor.p5js.org/topherbb/sketches/S1ChSEhuQ),
  
 
 ## Week 1
