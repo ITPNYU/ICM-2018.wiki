@@ -25,7 +25,14 @@ Assignments are due _before class_ each week. Even if you don't think it's finis
    * Try making a rollover, button, or slider from scratch.  Compare your code to the [examples on github](https://github.com/ITPNYU/ICM-2015/tree/master/03_interaction/GUI).  Later we'll look at how this compare to interface elements we'll get for free from the browser.
    * Create an algorithmic design with simple parameters.  (One example is [10PRINT](htt://10print.org/), [example code](https://gist.github.com/shiffman/e683b93f5600dbb7495f)). 
    * Tie the above two together and have an interface element control the visual design or behavior of other elements in your sketch.
-
+   * **Groups**
+     1. Shu-Ju, Aaron
+     2. Jaekook, Rachel
+     3. Xiaotong, Fenfen
+     4. Patil, Sachiko
+     5. Chenhe, Yves
+     6. Cara, Son
+     7. Madison, Arnab
 * READ / WATCH
    * [Videos 5.1-5.4](https://vimeo.com/channels/learningp5js/139587733) in the learning p5.js series.
    * Getting Started with p5.js chapters 9-10
