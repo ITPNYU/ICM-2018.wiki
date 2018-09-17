@@ -53,7 +53,7 @@ Create a sketch that includes (all of these):
 
 #### Homework Links
    * Boaty McBoatface -- [blog post](url to blog), [zoog](http://alpha.editor.p5js.org/projects/Hywk0Ews) -- any other comments
-* NAME -- [my blog](http://blank), [my sketch](http://blank)
+* Shiyu Chen -- [my blog](https://medium.com/shiyu-chen/in-this-weekly-assignment-i-challenged-myself-to-create-variables-and-apply-conditional-statements-6891d9d4f6cf), [my sketch](https://editor.p5js.org/shiiiiiyu_chen/sketches/r18Cthl_m)
 
 ***
 
