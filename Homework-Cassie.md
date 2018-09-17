@@ -12,6 +12,28 @@ A big part of learning at ITP is learning from each other. So share your work an
 Assignments are due _before class_ each week. Even if you don't think it's finished or it's not working, turn it in! I won't count it if it's late.
 
 [Homework Responses](https://docs.google.com/spreadsheets/d/1-_vrmrtfE49JQFXoiYOEa2F-0zz_J8Z53fKfYICuW3M/edit?usp=sharing)
+***
+
+## Week 3
+* RESOURCES FROM CLASS:
+
+* TEST YOURSELF: Complete [Quiz 3](https://docs.google.com/document/d/1y7vBucdZuOCMIabLZWHLbrSKCU5SuG-Es4Z9deO1h6E/edit?usp=sharing)
+
+* DO: In general this week, you should work with rule-based animation, motion, and interaction.  You can use the ideas below or invent your own assignment.  Start by working in pairs as below.  Can you divide an idea into two parts and combine those parts?  Can you swap sketches and riff of of your partner's work? You can post together or break off and complete the assignment individually.
+   * Try making a rollover, button, or slider from scratch.  Compare your code to the [examples on github](https://github.com/ITPNYU/ICM-2015/tree/master/03_interaction/GUI).  Later we'll look at how this compare to interface elements we'll get for free from the browser.
+   * Create an algorithmic design with simple parameters.  (One example is [10PRINT](htt://10print.org/), [example code](https://gist.github.com/shiffman/e683b93f5600dbb7495f)). 
+   * Tie the above two together and have an interface element control the visual design or behavior of other elements in your sketch.
+
+* READ / WATCH
+   * [Videos 5.1-5.4](https://vimeo.com/channels/learningp5js/139587733) in the learning p5.js series.
+   * Getting Started with p5.js chapters 9-10
+
+* RUN CODE
+   - [Examples for Videos 5.1-5.4](https://github.com/CodingRainbow/Rainbow-Code/tree/master/p5.js)
+   - [Getting Started with p5 Examples Chapters 9-10](https://github.com/lmccart/gswp5.js-code)
+   - [Learning Processing examples ported to p5.js Chapters 7-8](https://github.com/shiffman/LearningProcessing-p5.js)
+
+***
 
 ## Week 2
 
