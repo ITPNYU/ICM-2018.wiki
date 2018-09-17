@@ -65,7 +65,7 @@ Create a sketch that includes (all of these):
    * Your question here.
    * Is it possible to create 2 layers which would act as separate canvases, so that one of them can have a permanent background, which is called in setup(), and other would have a dynamic background called in draw()?  **Look into the createGraphics command.**
    * How to "duplicate" groups and modify small changes. if one module is made, what's the variable to duplicate the module instead of manually recreating new ones? -Elvin Ou 
-
+   * I really got hung up on question 3 of the quiz, specifically because I was focused on trying to control the speed at which the distance between the square and the mouse decreased, rather than focusing on just adjusting the X and the Y so their ratio stayed the same. Is there a way to write the same code but specifically say something like "I would like the dist() between the mouse and the square to specifically decrease 1 pixel per draw()"? - Stefan
 #### Homework Links
 
 * NAME -- [my blog](http://blank), [my sketch](http://alpha.editor.p5js.org/projects/Hywk0Ews)
