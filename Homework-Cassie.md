@@ -31,9 +31,24 @@ Assignments are due _before class_ each week. Even if you don't think it's finis
    * Getting Started with p5.js chapters 9-10
 
 * RUN CODE
-   - [Examples for Videos 5.1-5.4](https://github.com/CodingRainbow/Rainbow-Code/tree/master/p5.js)
-   - [Getting Started with p5 Examples Chapters 9-10](https://github.com/lmccart/gswp5.js-code)
-   - [Learning Processing examples ported to p5.js Chapters 7-8](https://github.com/shiffman/LearningProcessing-p5.js)
+  * from class:
+     * [bouncing gravity ball](https://editor.p5js.org/icm/sketches/BJqbMWeob)
+  * Motion
+    * [bouncing ball](https://editor.p5js.org/projects/BJKWv5Tn)
+    * [10PRINT](https://editor.p5js.org/projects/rkHKL962)
+  * GUI
+    * [circle rollover](https://editor.p5js.org/projects/H1kCSqah)
+    * [square rollover](https://editor.p5js.org/projects/rkLfL56h)
+    * [button hold down](https://editor.p5js.org/projects/S16*H9pn)
+    * [button switch](https://editor.p5js.org/projects/Sywrrqa2)
+    * [quadrant rollover](https://editor.p5js.org/projects/Hki1I5ah)
+    * [rollover with fade](https://editor.p5js.org/projects/SkPsHcph)
+    * [draggable](https://editor.p5js.org/projects/B13wH5T3)
+    * [knob](https://editor.p5js.org/projects/HkfFHcp2)
+    * [slider](https://editor.p5js.org/projects/H1LXU9ah)
+  * [Examples for Videos 5.1-5.4](https://github.com/CodingRainbow/Rainbow-Code/tree/master/p5.js)
+  * [Getting Started with p5 Examples Chapters 9-10](https://github.com/lmccart/gswp5.js-code)
+  * [Learning Processing examples ported to p5.js Chapters 7-8](https://github.com/shiffman/LearningProcessing-p5.js)
 
 ***
 
