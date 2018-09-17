@@ -80,7 +80,7 @@ Create a sketch that includes (all of these):
 * Tsimafei Lobiak [my blog](https://wp.nyu.edu/tlobiak/2018/09/16/week-2-a-bit-of-animation/), [my sketch](https://editor.p5js.org/Luxone/sketches/rkiiKjcdm)
 * Tushar Goyal [my blog](http://blank), [my sketch](http://alpha.editor.p5js.org/projects/Hywk0Ews)
 * Billy Bennett [my blog](http://blank), [my sketch](http://alpha.editor.p5js.org/projects/Hywk0Ews)
-* Elvin Xingyu Ou [my blog](http://blank), [my sketch](http://alpha.editor.p5js.org/projects/Hywk0Ews)
+* Elvin Xingyu Ou [my blog](https://www.elvinou.info/blog/attempt-to-animate), [my sketch](http://alpha.editor.p5js.org/projects/Hywk0Ews)
 * Yuanyuan Wang [my blog](http://blank), [my sketch](http://alpha.editor.p5js.org/projects/Hywk0Ews)
 
 ***
