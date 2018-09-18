@@ -135,7 +135,7 @@ Create a sketch that includes (all of these):
 * Ashley Jane Lewis -- [sketch](https://editor.p5js.org/ajl774@nyu.edu/sketches/Bkw0goVdX) | [post](https://ashleyjanelewis.com/2018/09/11/coding-is-a-super-power/)
 * Tündi Heinrich Szász -- [sketch](https://reindeer-cricket-9rgr.squarespace.com/home/2018/9/9/icm-week-1)
 * Clareese Hill -- [sketch](https://editor.p5js.org/cgh219@nyu.edu/sketches/Sk1rHCNOX)
-
+* Helen Tang -- [my blog](helentang.hosting.nyu.edu), [my sketch](https://editor.p5js.org/yt1559@nyu.edu/sketches/HkBzmoFu7)
 
 ***
 ***
