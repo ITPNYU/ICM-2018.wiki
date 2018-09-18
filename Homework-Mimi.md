@@ -49,7 +49,7 @@ Create a sketch that includes (all of these):
 #### Homework Links
    * Boaty McBoatface -- [blog post](url to blog), [zoog](http://alpha.editor.p5js.org/projects/Hywk0Ews) -- any other comments
    * Maya Pruitt -- [blog post](https://www.mayapruitt.com/icm/2018/9/17/week-two), [sketch](https://editor.p5js.org/mpruitt/sketches/rkMAuR2OX)
-
+   * Olivia Kung -- [blog post](https://oliviakung.com/blog/icm2), [sketch](https://editor.p5js.org/ok550@nyu.edu/sketches/BJVD26aOQ)
 
 ***
 
