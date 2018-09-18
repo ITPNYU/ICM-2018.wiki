@@ -31,6 +31,24 @@ A big part of learning at ITP is learning from each other. So share your work an
  
 #### Homework Links
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
+   * Maya
+   * Olivia
+   * Nun
+   * Noah
+    * Chenyu
+   * Morgan
+   * Nianqi
+   * Zhe
+   * Clareese
+   * Yunze
+   * Bora
+   * Jenny
+   * Ashley
+   * Su
+   * Abi
+   * Wenjing
+   * Helen
+   * Tündi
 ***
 
 ## Week 2
