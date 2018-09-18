@@ -61,6 +61,7 @@ Create a sketch that includes (all of these):
    * Bora Aydintug -- [blog post](https://github.com/aydintugbora/itp_icm_blog/wiki/Week2-Assignment), [sketch](https://editor.p5js.org/bora.aydintug@gmail.com/sketches/BJD-V33um)
    * Jenny Lin -- [sketch](https://editor.p5js.org/wcl341@nyu.edu/sketches/r1JHeo6um)
    * Ashley Jane Lewis -- [blog post](https://ashleyjanelewis.com/2018/09/18/all-of-the-variables/), [sketch](https://editor.p5js.org/ajl774@nyu.edu/sketches/Sk5bAx0u7)
+  * SU HE -- [blog post](https://medium.com/@sh5304/icm-week-2-4d2abd280e46), [sketch](https://editor.p5js.org/sh5304@nyu.edu/sketches/r1DCmVmdm)
 ***
 
 
@@ -123,7 +124,7 @@ Create a sketch that includes (all of these):
 * Abi Muñoz -- [my blog](https://medium.com/@abimunozr/icm-hw-1-cbebecddfcc0), [my sketch](https://editor.p5js.org/abimunoz/sketches/B1Nh0a4uQ)
 * Zhe Wang -- [my blog](https://wp.nyu.edu/zw2043/2018/09/10/how-computation-applies-to-your-interests/), [my sketch](https://editor.p5js.org/zw2043/sketches/SJzvYU7uQ)
 * Noah Pivnick -- [my blog](http://127.0.0.1:4000/categories/icm/), [my sketch](https://editor.p5js.org/nopivnick/sketches/S1hqLOEum)
-* SU HE -- [my blog](https://www.su-he.me/), [my sketch](https://editor.p5js.org/sh5304@nyu.edu/sketches/HJc1l5XuX)
+* SU HE -- [my blog](https://medium.com/@sh5304/icm-week-1-homework-5aeae7cf805d), [my sketch](https://editor.p5js.org/sh5304@nyu.edu/sketches/HJc1l5XuX)
 * Maya Pruitt -- [my blog](https://www.mayapruitt.com/icm/), [my sketch](https://editor.p5js.org/mpruitt/sketches/SJzL_UNOQ)
 * Jenny Lin -- [my blog](https://www.jenny-lin.com/blog-1/manage-your-blog-from-your-live-site), [my sketch](https://editor.p5js.org/wcl341@nyu.edu/sketches/HkPkrpEdX)
 * Ashley Jane Lewis -- [sketch](https://editor.p5js.org/ajl774@nyu.edu/sketches/Bkw0goVdX) | [post](https://ashleyjanelewis.com/2018/09/11/coding-is-a-super-power/)
