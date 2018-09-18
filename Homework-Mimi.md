@@ -52,6 +52,7 @@ Create a sketch that includes (all of these):
    * Olivia Kung -- [blog post](https://oliviakung.com/blog/icm2), [sketch](https://editor.p5js.org/ok550@nyu.edu/sketches/BJVD26aOQ)
    * Nuntinee T -- [blog post](https://hellonun.blog/2018/09/18/the-broken-modernist-clock/), [sketch](https://editor.p5js.org/nt1475@nyu.edu/sketches/HywwAYpu7)
    * Noah Pivnick -- [blog post](https://itp.nopivnick.com/categories/icm/), [sketch](https://editor.p5js.org/nopivnick/sketches/ryCRpUad7)
+   * Chenyu Sun -- [blog post](https://www.chenyusun.com/icm-week-2), [sketch](https://editor.p5js.org/dreamysun/sketches/BkI7F5Y_7)
 ***
 
 
