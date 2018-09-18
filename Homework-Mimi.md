@@ -114,7 +114,7 @@ Create a sketch that includes (all of these):
 * Bora Aydintug -- [my blog](https://github.com/aydintugbora/itp_icm_blog/wiki/what-computation-can-add-to-my-art-practice-and-my-life) , [my sketch](https://editor.p5js.org/bora.aydintug@gmail.com/sketches/rk3LqvNO7)
 * Abi Muñoz -- [my blog](https://medium.com/@abimunozr/icm-hw-1-cbebecddfcc0), [my sketch](https://editor.p5js.org/abimunoz/sketches/B1Nh0a4uQ)
 * Zhe Wang -- [my blog](https://wp.nyu.edu/zw2043/2018/09/10/how-computation-applies-to-your-interests/), [my sketch](https://editor.p5js.org/zw2043/sketches/SJzvYU7uQ)
-* Noah Pivnick -- [my blog](https://docs.google.com/document/d/14T6JE1K0sNNje66MEcBi0YbSND6vrsJZcSV_ywXRdug/edit?usp=sharing), [my sketch](https://editor.p5js.org/nopivnick/sketches/S1hqLOEum)
+* Noah Pivnick -- [my blog](http://127.0.0.1:4000/categories/icm/), [my sketch](https://editor.p5js.org/nopivnick/sketches/S1hqLOEum)
 * SU HE -- [my blog](https://www.su-he.me/), [my sketch](https://editor.p5js.org/sh5304@nyu.edu/sketches/HJc1l5XuX)
 * Maya Pruitt -- [my blog](https://www.mayapruitt.com/icm/), [my sketch](https://editor.p5js.org/mpruitt/sketches/SJzL_UNOQ)
 * Jenny Lin -- [my blog](https://www.jenny-lin.com/blog-1/manage-your-blog-from-your-live-site), [my sketch](https://editor.p5js.org/wcl341@nyu.edu/sketches/HkPkrpEdX)
