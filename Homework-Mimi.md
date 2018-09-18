@@ -50,7 +50,7 @@ Create a sketch that includes (all of these):
    * Boaty McBoatface -- [blog post](url to blog), [zoog](http://alpha.editor.p5js.org/projects/Hywk0Ews) -- any other comments
    * Maya Pruitt -- [blog post](https://www.mayapruitt.com/icm/2018/9/17/week-two), [sketch](https://editor.p5js.org/mpruitt/sketches/rkMAuR2OX)
    * Olivia Kung -- [blog post](https://oliviakung.com/blog/icm2), [sketch](https://editor.p5js.org/ok550@nyu.edu/sketches/BJVD26aOQ)
-   * Nuntinee T -- [blog post](https://hellonun.blog/2018/09/18/the-broken-modernist-clock/), [sketch](https://editor.p5js.org/nt1475@nyu.edu/sketches/HywwAYpu7)
+   * Nuntinee T -- [blog post](https://hellonun.blog/2018/09/18/the-broken-modernist-clock/), [sketch](https://editor.p5js.org/nt1475@nyu.edu/sketches/SkeehRTuQ)
    * Noah Pivnick -- [blog post](https://itp.nopivnick.com/categories/icm/), [sketch](https://editor.p5js.org/nopivnick/sketches/ryCRpUad7)
    * Chenyu Sun -- [blog post](https://www.chenyusun.com/icm-week-2), [sketch](https://editor.p5js.org/dreamysun/sketches/BkI7F5Y_7)
 ***
