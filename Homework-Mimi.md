@@ -55,6 +55,7 @@ Create a sketch that includes (all of these):
    * Chenyu Sun -- [blog post](https://www.chenyusun.com/icm-week-2), [sketch](https://editor.p5js.org/dreamysun/sketches/BkI7F5Y_7)
    * Morgan Mueller -- [blog post](https://www.morganmueller.com/itp-blog/2018/9/17/trippy-solar-system), [sketch](https://editor.p5js.org/morgan.muellerb@gmail.com/sketches/SJEs1tOOX)
    * Nianqi Zhang -- [blog post](https://wp.nyu.edu/nianqi/2018/09/17/w2-p5js-with-loneliness/), [sketch](https://editor.p5js.org/Nianqi0802/sketches/SkWit_sdQ)
+   * Zhe Wang -- [blog post](https://wp.nyu.edu/zw2043/2018/09/18/play-with-my-galaxy/), [sketch](https://editor.p5js.org/zw2043/sketches/Bkf7VQium)
 ***
 
 
