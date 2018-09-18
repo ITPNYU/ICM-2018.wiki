@@ -7,6 +7,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 
 ## Week 3
 * RESOURCES FROM CLASS:
+- Code from class: [clicking on thirds of the screen](https://editor.p5js.org/luisa/sketches/B1DJJiAdm)
 
 * TEST YOURSELF: Complete [Quiz 3](https://docs.google.com/document/d/1RbkNdAFg9QxtkH8OibJcRQEqrtqYQApcb0TULFVJWj8/edit)
 
