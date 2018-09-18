@@ -53,6 +53,7 @@ Create a sketch that includes (all of these):
    * Nuntinee T -- [blog post](https://hellonun.blog/2018/09/18/the-broken-modernist-clock/), [sketch](https://editor.p5js.org/nt1475@nyu.edu/sketches/SkeehRTuQ)
    * Noah Pivnick -- [blog post](https://itp.nopivnick.com/categories/icm/), [sketch](https://editor.p5js.org/nopivnick/sketches/ryCRpUad7)
    * Chenyu Sun -- [blog post](https://www.chenyusun.com/icm-week-2), [sketch](https://editor.p5js.org/dreamysun/sketches/BkI7F5Y_7)
+   * Morgan Mueller -- [my blog](https://www.morganmueller.com/itp-blog/2018/9/17/trippy-solar-system), [sketch](https://editor.p5js.org/morgan.muellerb@gmail.com/sketches/SJEs1tOOX)
 ***
 
 
@@ -120,7 +121,7 @@ Create a sketch that includes (all of these):
 * Jenny Lin -- [my blog](https://www.jenny-lin.com/blog-1/manage-your-blog-from-your-live-site), [my sketch](https://editor.p5js.org/wcl341@nyu.edu/sketches/HkPkrpEdX)
 * Ashley Jane Lewis -- [sketch](https://editor.p5js.org/ajl774@nyu.edu/sketches/Bkw0goVdX) | [post](https://ashleyjanelewis.com/2018/09/11/coding-is-a-super-power/)
 * Tündi Heinrich Szász -- [sketch](https://reindeer-cricket-9rgr.squarespace.com/home/2018/9/9/icm-week-1)
-* Morgan Mueller -- [my blog](https://www.morganmueller.com/itp-blog/2018/9/17/trippy-solar-system), [sketch](https://editor.p5js.org/morgan.muellerb@gmail.com/sketches/SJEs1tOOX)
+
 
 ***
 ***
