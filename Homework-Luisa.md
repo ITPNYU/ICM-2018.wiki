@@ -69,7 +69,6 @@ Create a sketch that includes (all of these):
            nice ratios?
 * Lydia -- When I made my shapes fade, you could start to see the layers underneath. Is there a way to avoid this 
            (so you don't see the layers)?
-* Emily -- How do I get the the text to randomly change every time the editor refreshes? It works when I try it for the random background colors, but am not able to do the same for text? I tried using this code in the references: https://p5js.org/reference/#/p5/random. Ex: Lines (19-20, 31)of previous sketch https://editor.p5js.org/elinsterz/sketches/Hy-ETgod7
 * Lillian -- This question is less about p5.js and more about documentation in our blogs. Why is it that when I use the p5 editor imbed code in my blog posts, wordpress just deletes the imbed code when I publish my post?
 
 
