@@ -68,7 +68,6 @@ Create a sketch that includes (all of these):
 [sketch](https://editor.p5js.org/full/rJNzj1Cum)
   * Wenjing Liu --- [blog post](https://jingdezign.wordpress.com/2018/09/18/gif-poster/), [sketch](https://editor.p5js.org/Wenjingliu/sketches/H1j0CbNOX)
   * Helen Tang --- [blog post](http://helentang.hosting.nyu.edu/intro-to-comp-media/week-02-animation/), [sketch](https://editor.p5js.org/yt1559@nyu.edu/sketches/B1O7_5Tu7)
-***
 * Tündi --- [blog post](https://reindeer-cricket-9rgr.squarespace.com/home/2018/9/16/icm-week-2), [sketch](https://editor.p5js.org/sth364/sketches/rkU5AjEOX)
 ***
 
