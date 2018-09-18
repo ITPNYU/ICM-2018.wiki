@@ -53,7 +53,7 @@ Create a sketch that includes (all of these):
    * Maya Pruitt -- [blog post](https://www.mayapruitt.com/icm/2018/9/17/week-two), [sketch](https://editor.p5js.org/mpruitt/sketches/rkMAuR2OX)
    * Olivia Kung -- [blog post](https://oliviakung.com/blog/icm2), [sketch](https://editor.p5js.org/ok550@nyu.edu/sketches/BJVD26aOQ)
    * Nuntinee T -- [blog post](https://hellonun.blog/2018/09/18/the-broken-modernist-clock/), [sketch](https://editor.p5js.org/nt1475@nyu.edu/sketches/SkeehRTuQ)
-   * Noah Pivnick -- [blog post](https://itp.nopivnick.com/categories/icm/), [sketch](https://editor.p5js.org/nopivnick/sketches/ryCRpUad7)
+   * Noah Pivnick -- [blog post](https://itp.nopivnick.com/icm/second-p5js-sketch/), [sketch](https://editor.p5js.org/nopivnick/sketches/ryCRpUad7)
    * Chenyu Sun -- [blog post](https://www.chenyusun.com/icm-week-2), [sketch](https://editor.p5js.org/dreamysun/sketches/BkI7F5Y_7)
    * Morgan Mueller -- [blog post](https://www.morganmueller.com/itp-blog/2018/9/17/trippy-solar-system), [sketch](https://editor.p5js.org/morgan.muellerb@gmail.com/sketches/SJEs1tOOX)
    * Nianqi Zhang -- [blog post](https://wp.nyu.edu/nianqi/2018/09/17/w2-p5js-with-loneliness/), [sketch](https://editor.p5js.org/Nianqi0802/sketches/SkWit_sdQ)
