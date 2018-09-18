@@ -90,7 +90,7 @@ Create a sketch that includes (all of these):
 * Lillian Ritchie -- [Sketch](https://editor.p5js.org/lillianr/sketches/H1INh4Td7), [Blog Post](https://wp.nyu.edu/lillianritchie/2018/09/17/icm-week-2-sketch-documentation/)
 * Hannah Tardie -- [Blog](https://hannahtardie.squarespace.com/itp/icmblog/2018/9/16/week-2-assignment), [Sketch](https://editor.p5js.org/full/H1TXzFHum)
 * Eva Philips -- [Blog](https://www.evaphilips.com/intro-to-computational-media/2018/9/13/week-2-animated-elephant), [Sketch](https://editor.p5js.org/full/HydPB98_Q)
-* Joy Antwi -- [Sketch]9https://editor.p5js.org/joyantwi/sketches/rJxQ2Iad7)[Blog](https://joyantwi-itp.tumblr.com/ICM)
+* Joy Antwi -- [Sketch](https://editor.p5js.org/joyantwi/sketches/rJxQ2Iad7),[Blog](https://joyantwi-itp.tumblr.com/ICM)
 
 ## Week 1
 * RESOURCES FROM CLASS:
