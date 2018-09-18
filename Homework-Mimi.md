@@ -64,7 +64,9 @@ Create a sketch that includes (all of these):
    * Jenny Lin -- [blog post](https://www.jenny-lin.com/blog-1/animating-with-codes-self-portrait-motion-graphics-1), [sketch](https://editor.p5js.org/wcl341@nyu.edu/sketches/r1JHeo6um)
    * Ashley Jane Lewis -- [blog post](https://ashleyjanelewis.com/2018/09/18/all-of-the-variables/), [sketch](https://editor.p5js.org/ajl774@nyu.edu/sketches/Sk5bAx0u7)
   * SU HE -- [blog post](https://medium.com/@sh5304/icm-week-2-4d2abd280e46), [sketch](https://editor.p5js.org/sh5304@nyu.edu/sketches/r1DCmVmdm)
-  * Abi Muñoz -- [blog post](https://abimunozr.tumblr.com/post/178202215712/thinking-about-home-thinking-about-code-no), [sketch](https://editor.p5js.org/full/rJNzj1Cum)
+  * Abi Muñoz -- [blog post](https://abimunozr.tumblr.com/post/178202215712/thinking-about-home-thinking-about-code-no), 
+[sketch](https://editor.p5js.org/full/rJNzj1Cum)
+  * Wenjing Liu --- [blog post] (https://wordpress.com/post/jingdezign.wordpress.com/100), [sketch](https://editor.p5js.org/Wenjingliu/sketches/H1j0CbNOX)
 ***
 
 
