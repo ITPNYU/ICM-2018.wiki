@@ -35,7 +35,7 @@ A big part of learning at ITP is learning from each other. So share your work an
    * Olivia
    * Nun
    * Noah
-    * Chenyu
+   * Chenyu
    * Morgan
    * Nianqi
    * Zhe
