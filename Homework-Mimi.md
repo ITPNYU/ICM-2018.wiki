@@ -67,6 +67,7 @@ Create a sketch that includes (all of these):
   * Abi Muñoz -- [blog post](https://abimunozr.tumblr.com/post/178202215712/thinking-about-home-thinking-about-code-no), 
 [sketch](https://editor.p5js.org/full/rJNzj1Cum)
   * Wenjing Liu --- [blog post](https://jingdezign.wordpress.com/2018/09/18/gif-poster/), [sketch](https://editor.p5js.org/Wenjingliu/sketches/H1j0CbNOX)
+  * Helen Tang --- [blog post](http://helentang.hosting.nyu.edu/intro-to-comp-media/week-02-animation/), [sketch](https://editor.p5js.org/Wenjingliu/sketches/H1j0CbNOX)
 ***
 
 
