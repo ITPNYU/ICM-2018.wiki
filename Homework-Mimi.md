@@ -46,7 +46,7 @@ Create a sketch that includes (all of these):
    * Your question here.
    * *is it best practice to both declare and initialize a variable at the top of your code (i.e., `let foo = 7;` vs. `let foo;` then assign a value when needed) and if so, why?* - noah
    * Are there tabs that can organize your code in p5.js? How can you avoid all of the scrolling? - Ashley Jane Lewis 
-
+* How does gradient work? It seems like there are many ways to do it? How is it related to lerpColor? - Nun
 
 #### Homework Links
    * Boaty McBoatface -- [blog post](url to blog), [zoog](http://alpha.editor.p5js.org/projects/Hywk0Ews) -- any other comments
