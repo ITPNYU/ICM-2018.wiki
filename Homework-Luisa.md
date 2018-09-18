@@ -76,7 +76,7 @@ Create a sketch that includes (all of these):
 #### Homework Links
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch)
 
-   * Anna Gudnason -- [Blog](https://wp.nyu.edu/annagudnason/2018/09/14/interactive-rainbow-cube/), [Rainbow Cube],(https://editor.p5js.org/full/BJKgpurdX)
+   * Anna Gudnason -- [Blog](https://wp.nyu.edu/annagudnason/2018/09/14/interactive-rainbow-cube/), [Rainbow Cube](https://editor.p5js.org/full/BJKgpurdX)
    * Sid Chou -- [Blog] (), [Sketch: Chaos Game](https://editor.p5js.org/sidchou/sketches/SJiL8gWmZ)
    * Ada Jiang -- [My blog](https://adajiang930018795.wordpress.com/2018/09/15/icm-w2/),[My sketch](https://editor.p5js.org/ada10086/sketches/S1y0dvB_X)
    * Carol Chen -- [My blog](https://wp.nyu.edu/jingjiechen/2018/09/15/icm-week-2/),[My sketch](https://editor.p5js.org/chenj232/sketches/BJgIDcuuQ)
