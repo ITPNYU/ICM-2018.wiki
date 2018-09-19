@@ -78,6 +78,7 @@ Create a sketch that includes (all of these):
 
 #### Homework Links
    * Boaty McBoatface -- [blog post](url to blog), [zoog](http://alpha.editor.p5js.org/projects/Hywk0Ews) -- any other comments
+* Shijie Zhang (SJ) -- [my blog](https://www.s-j-zhang.com/icm), [my sketch](https://editor.p5js.org/sjzhang/sketches/S1NwVXgOX)
 * Shiyu Chen -- [my blog](https://medium.com/shiyu-chen/in-this-weekly-assignment-i-challenged-myself-to-create-variables-and-apply-conditional-statements-6891d9d4f6cf), [my sketch](https://editor.p5js.org/shiiiiiyu_chen/sketches/r18Cthl_m)
 * Ellie Lin -- [my blog](http://ellielin.com/blog/2018/09/07/self-portrait/), [my sketch](https://editor.p5js.org/Ellie_Lin/sketches/SJzAK9pv7)
 * Dylan Dawkins -- [my blog](https://dylandawkinsblog.wordpress.com/2018/09/17/intro-to-computational-media-week-02/), [my sketch](https://editor.p5js.org/dylandawk/sketches/SJK7E8dum)
