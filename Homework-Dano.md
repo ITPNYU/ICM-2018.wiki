@@ -71,7 +71,7 @@ Create a sketch that includes (all of these):
 #### Homework Links
 
 * NAME -- [my blog](http://blank), [my sketch](http://alpha.editor.p5js.org/projects/Hywk0Ews)
-* Alizarin Waissberg [my blog](http://blank), [my sketch](http://alpha.editor.p5js.org/projects/Hywk0Ews)
+* Alizarin Waissberg [my blog](http://zroob.com/tag/computational-media/), [my sketch](https://editor.p5js.org/full/S1Kj4J3_Q)
 * Daniel Otero [my blog](http://blank), [my sketch](http://alpha.editor.p5js.org/projects/Hywk0Ews)
 * Joseph Baker [my blog](http://blank), [my sketch](http://alpha.editor.p5js.org/projects/Hywk0Ews)
 * MaryAnn Talavera [my blog](http://blank), [my sketch](http://alpha.editor.p5js.org/projects/Hywk0Ews)
@@ -126,7 +126,7 @@ Create a sketch that includes (all of these):
 #### Homework Link
    
 * NAME -- [my blog](http://blank), [my sketch](http://alpha.editor.p5js.org/projects/Hywk0Ews)
-* Alizarin Waissberg [my blog](http://blank), [my sketch](http://alpha.editor.p5js.org/projects/Hywk0Ews)
+* Alizarin Waissberg [my blog](http://zroob.com/tag/computational-media/), [my sketch](http://alpha.editor.p5js.org/projects/Hywk0Ews)
 * Daniel Otero [my blog](http://blank), [my sketch](http://alpha.editor.p5js.org/projects/Hywk0Ews)
 * Joseph Baker [my blog](http://blank), [my sketch](http://alpha.editor.p5js.org/projects/Hywk0Ews)
 * MaryAnn Talavera [my blog](http://blank), [my sketch](http://alpha.editor.p5js.org/projects/Hywk0Ews)
