@@ -81,7 +81,7 @@ Create a sketch that includes (all of these):
 * Tianyi Xie [my blog](http://tianyix.hosting.nyu.edu/blog/icm/week-2-variables/), [my sketch](https://editor.p5js.org/Skylarkroam/sketches/SkoANV1tQ)
 * Tsimafei Lobiak [my blog](https://wp.nyu.edu/tlobiak/2018/09/16/week-2-a-bit-of-animation/), [my sketch](https://editor.p5js.org/Luxone/sketches/rkiiKjcdm)
 * Tushar Goyal [my blog](https://wp.nyu.edu/tushargoyal/2018/09/18/p5-variables-and-animation/), [my sketch](https://editor.p5js.org/asd0999/sketches/HJ41-Ssum), [game](https://editor.p5js.org/asd0999/sketches/r16GMf5dQ)
-* Billy Bennett [my blog](https://billybennett.tv/icm), [my sketch](https://editor.p5js.org/billythemusical/sketches/HkIbKAyFQ)()
+* Billy Bennett [my blog](https://billybennett.tv/icm), [my sketch](https://editor.p5js.org/billythemusical/sketches/HkIbKAyFQ)
 * Elvin Xingyu Ou [my blog](https://www.elvinou.info/blog/categories/computational-media), [my sketch](https://editor.p5js.org/elvinou/sketches/B1wllacOm)
 * Yuanyuan Wang [my blog](https://wp.nyu.edu/yuanyuanwang/2018/09/19/icm-week-2-a-hurried-ramen/), [my sketch](https://editor.p5js.org/YuanyuanWang/sketches/H1jwLPyt7)
 * Hunter [my blog](http://blank), [my sketch](http://alpha.editor.p5js.org/projects/Hywk0Ews)
