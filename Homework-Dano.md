@@ -86,10 +86,12 @@ Create a sketch that includes (all of these):
 * Yuanyuan Wang [my blog](https://wp.nyu.edu/yuanyuanwang/2018/09/19/icm-week-2-a-hurried-ramen/), [my sketch](https://editor.p5js.org/YuanyuanWang/sketches/H1jwLPyt7)
 
 ***
-
 ## Week 3
 * RESOURCES FROM CLASS:
-
+   * [Speed as a function of distance](https://editor.p5js.org/mimi/sketches/SkY0C60OX)
+   * [Bouncing ball](https://editor.p5js.org/mimi/sketches/ry0sRpCdX)
+   * [Hover panels](https://editor.p5js.org/mimi/sketches/r1lsATAdQ)
+   * [Loopy lines](https://editor.p5js.org/mimi/sketches/H13EkCAuQ)
 * TEST YOURSELF: Complete [Quiz 3](https://docs.google.com/document/d/1y7vBucdZuOCMIabLZWHLbrSKCU5SuG-Es4Z9deO1h6E/edit?usp=sharing)
 
 * DO: In general this week, you should work with rule-based animation, motion, and interaction.  You can use the ideas below or invent your own assignment.  Start by working in pairs as below.  Can you divide an idea into two parts and combine those parts?  Can you swap sketches and riff of of your partner's work? You can post together or break off and complete the assignment individually.
@@ -107,12 +109,24 @@ Create a sketch that includes (all of these):
    - [Learning Processing examples ported to p5.js Chapters 7-8](https://github.com/shiffman/LearningProcessing-p5.js)
 
 #### Questions ([example questions](Example-Questions))
-   * Why can't we just use Adobe Dreamweaver to do what we do in p5? Isn't there any easier way to do all of this?!
-   * I used the round function in my rework of my partners sketch, but the reference page did not have any information on how it works.  Does it round up? round down?  
-   * Is there a way to change the background without erasing previously drawn shapes?
+   * Your questions here.
  
 #### Homework Links
-   * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
+   
+* NAME -- [my blog](http://blank), [my sketch](http://alpha.editor.p5js.org/projects/Hywk0Ews)
+* Alizarin Waissberg [my blog](http://blank), [my sketch](http://alpha.editor.p5js.org/projects/Hywk0Ews)
+* Daniel Otero [my blog](http://blank), [my sketch](http://alpha.editor.p5js.org/projects/Hywk0Ews)
+* Joseph Baker [my blog](http://blank), [my sketch](http://alpha.editor.p5js.org/projects/Hywk0Ews)
+* MaryAnn Talavera [my blog](http://blank), [my sketch](http://alpha.editor.p5js.org/projects/Hywk0Ews)
+* Jacky Chen [my blog](http://blank), [my sketch](http://alpha.editor.p5js.org/projects/Hywk0Ews)
+* Stefan Skripak [my blog](https://www.stefanskripak.com/blog/2018/9/18/icm-week-2-vector-reticle), [my sketch](https://editor.p5js.org/sskripak/sketches/rk7nIZJFX)
+* Tanic Nakpresha [my blog](http://blank), [my sketch](http://alpha.editor.p5js.org/projects/Hywk0Ews)
+* Tianyi Xie [my blog](http://blank), [my sketch](http://alpha.editor.p5js.org/projects/Hywk0Ews)
+* Tsimafei Lobiak [my blog](https://wp.nyu.edu/tlobiak/2018/09/16/week-2-a-bit-of-animation/), [my sketch](https://editor.p5js.org/Luxone/sketches/rkiiKjcdm)
+* Tushar Goyal [my blog](http://blank), [my sketch](http://alpha.editor.p5js.org/projects/Hywk0Ews)
+* Billy Bennett [my blog](http://blank), [my sketch](http://alpha.editor.p5js.org/projects/Hywk0Ews)
+* Elvin Xingyu Ou [my blog](https://www.elvinou.info/blog/categories/computational-media), [my sketch](https://editor.p5js.org/full/B1wllacOms)
+* Yuanyuan Wang [my blog](https://wp.nyu.edu/yuanyuanwang/2018/09/19/icm-week-2-a-hurried-ramen/), [my sketch](https://editor.p5js.org/YuanyuanWang/sketches/H1jwLPyt7)
 
 ***
 
