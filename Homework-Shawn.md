@@ -57,6 +57,7 @@ Create a sketch that includes (all of these):
 * Ellie Lin -- [my blog](http://ellielin.com/blog/2018/09/07/self-portrait/), [my sketch](https://editor.p5js.org/Ellie_Lin/sketches/SJzAK9pv7)
 * Dylan Dawkins -- [my blog](https://dylandawkinsblog.wordpress.com/2018/09/17/intro-to-computational-media-week-02/), [my sketch](https://editor.p5js.org/dylandawk/sketches/SJK7E8dum)
 * Veronica Alfaro -- [my blog](https://www.veronica-alfaro.com/blog/2018/9/17/starry-night-week-2-process), [my sketch](https://editor.p5js.org/veroalfaro/sketches/SJ-_Jr2d7)
+* Manu Jain -- [my blog][https://wp.nyu.edu/manu/2018/09/19/tunnel/], [my sketch][https://editor.p5js.org/ManuJain/sketches/BkAWCqadQ]
 
 ***
 
