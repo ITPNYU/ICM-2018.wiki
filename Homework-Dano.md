@@ -84,6 +84,7 @@ Create a sketch that includes (all of these):
 * Billy Bennett [my blog](), [my sketch]()
 * Elvin Xingyu Ou [my blog](https://www.elvinou.info/blog/categories/computational-media), [my sketch](https://editor.p5js.org/full/B1wllacOms)
 * Yuanyuan Wang [my blog](https://wp.nyu.edu/yuanyuanwang/2018/09/19/icm-week-2-a-hurried-ramen/), [my sketch](https://editor.p5js.org/YuanyuanWang/sketches/H1jwLPyt7)
+* Hunter [my blog](http://blank), [my sketch](http://alpha.editor.p5js.org/projects/Hywk0Ews)
 
 ***
 ## Week 3
