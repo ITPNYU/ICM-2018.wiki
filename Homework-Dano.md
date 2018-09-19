@@ -83,7 +83,7 @@ Create a sketch that includes (all of these):
 * Elvin Xingyu Ou [my blog](https://www.elvinou.info/blog/categories/computational-media), [my sketch](https://editor.p5js.org/elvinou/sketches/B1wllacOm)
 * Yuanyuan Wang [my blog](https://wp.nyu.edu/yuanyuanwang/2018/09/19/icm-week-2-a-hurried-ramen/), [my sketch](https://editor.p5js.org/YuanyuanWang/sketches/H1jwLPyt7)
 * Hunter [my blog](http://blank), [my sketch](http://alpha.editor.p5js.org/projects/Hywk0Ews)
-* Daniel Otero [my blog](http://blank), [my sketch](http://alpha.editor.p5js.org/projects/Hywk0Ews)
+* Daniel Otero [my blog](http://blank), [my sketch](https://editor.p5js.org/full/SJNPT0JFQ)
 * Joseph Baker [my blog](http://blank), [my sketch](http://alpha.editor.p5js.org/projects/Hywk0Ews)
 * MaryAnn Talavera [my blog](http://blank), [my sketch](http://alpha.editor.p5js.org/projects/Hywk0Ews)
 
