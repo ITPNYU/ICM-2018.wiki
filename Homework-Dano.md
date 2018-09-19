@@ -73,7 +73,7 @@ Create a sketch that includes (all of these):
 * NAME -- [my blog](http://blank), [my sketch](http://alpha.editor.p5js.org/projects/Hywk0Ews)
 * Alizarin Waissberg [my blog](http://zroob.com/tag/computational-media/), [my sketch](https://editor.p5js.org/full/S1Kj4J3_Q)
 
-* Jacky Chen [my blog](http://blank), [my sketch](https://editor.p5js.org/Jackycqm/sketches/ryGUNGxFX)
+* Jacky Chen [my blog](https://editor.p5js.org/full/ryGUNGxFX), [my sketch](https://editor.p5js.org/Jackycqm/sketches/ryGUNGxFX)
 * Stefan Skripak [my blog](https://www.stefanskripak.com/blog/2018/9/18/icm-week-2-vector-reticle), [my sketch](https://editor.p5js.org/sskripak/sketches/rk7nIZJFX)
 * Tanic Nakpresha [my blog](http://blank), [my sketch](https://editor.p5js.org/full/rJWPrbgFX)
 * Tianyi Xie [my blog](http://tianyix.hosting.nyu.edu/blog/icm/week-2-variables/), [my sketch](https://editor.p5js.org/Skylarkroam/sketches/SkoANV1tQ), [Struggling] (https://editor.p5js.org/Skylarkroam/sketches/SJbHAZxYX)
