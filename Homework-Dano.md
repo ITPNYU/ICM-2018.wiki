@@ -128,7 +128,7 @@ Create a sketch that includes (all of these):
    
 * NAME -- [my blog](http://blank), [my sketch](http://alpha.editor.p5js.org/projects/Hywk0Ews)
 * Alizarin Waissberg [my blog](http://zroob.com/tag/computational-media/), [my sketch](http://alpha.editor.p5js.org/projects/Hywk0Ews)
-* Daniel Otero [my blog](http://blank), [my sketch](http://alpha.editor.p5js.org/projects/Hywk0Ews)
+* Daniel Otero [my blog](https://wp.nyu.edu/danielsendas/2018/09/19/week-2/), [my sketch](http://alpha.editor.p5js.org/projects/Hywk0Ews)
 * Joseph Baker [my blog](http://blank), [my sketch](http://alpha.editor.p5js.org/projects/Hywk0Ews)
 * MaryAnn Talavera [my blog](http://blank), [my sketch](http://alpha.editor.p5js.org/projects/Hywk0Ews)
 * Jacky Chen [my blog](http://blank), [my sketch](http://alpha.editor.p5js.org/projects/Hywk0Ews)
