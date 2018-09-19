@@ -87,6 +87,7 @@ Create a sketch that includes (all of these):
 * Bilal Sehgol -- [my blog](http://104.248.57.65/jekyll/update/2018/09/15/icm-week-2.html), [my sketch](https://editor.p5js.org/bsehgol/sketches/B1QN9S1tm)
 * Suzanne Li -- [my blog](https://medium.com/suzanne-blog/week-2-b24847e06c92), [my sketch](https://editor.p5js.org/sl7211/sketches/BJzIND6OQ)
 * Keunjung Bae -- [my blog](http://www.keunjungbae.com/2018/09/19/icm-week-02-refactoring-your-previous-work/), [my sketch](https://editor.p5js.org/katebae/sketches/r1AZXsyK7)
+* Casey Conchinha -- [my blog](https://wp.nyu.edu/cconch/2018/09/19/experiment-002/), [my sketch](https://editor.p5js.org/kcconch/sketches/BkNJd71t7)
 
 ***
 
@@ -148,4 +149,3 @@ Create a sketch that includes (all of these):
 * Gilad Dor -- [my blog](https://www.giladdor.com/itpblog/?category=ICM), [my sketch](https://editor.p5js.org/gdor/sketches/SkshGcxdX)
 * Julia Rich -- [my blog](https://juliarichdotcom.tumblr.com/post/178230139932/icm-week-2), [my sketch](https://editor.p5js.org/juliarichdotcom/sketches/HJubpyjOm)
 * Jasper Wang -- [my blog](https://medium.com/rui-wang/prison-break-cb90c4c13dc0), [my sketch](https://editor.p5js.org/full/B1D2fqt_X)
-* Casey Conchinha -- [my blog](https://wp.nyu.edu/cconch/2018/09/19/experiment-002/), [my sketch](https://editor.p5js.org/kcconch/sketches/BkNJd71t7)
