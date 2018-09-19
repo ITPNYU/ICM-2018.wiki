@@ -88,9 +88,10 @@ Create a sketch that includes (all of these):
 * Suzanne Li -- [my blog](https://medium.com/suzanne-blog/week-2-b24847e06c92), [my sketch](https://editor.p5js.org/sl7211/sketches/BJzIND6OQ)
 * Keunjung Bae -- [my blog](http://www.keunjungbae.com/2018/09/19/icm-week-02-refactoring-your-previous-work/), [my sketch](https://editor.p5js.org/katebae/sketches/r1AZXsyK7)
 * Casey Conchinha -- [my blog](https://wp.nyu.edu/cconch/2018/09/19/experiment-002/), [my sketch](https://editor.p5js.org/kcconch/sketches/BkNJd71t7)
+* Jasper Wang -- [my blog](https://medium.com/rui-wang/prison-break-cb90c4c13dc0), [my sketch](https://editor.p5js.org/full/B1D2fqt_X)
 * Khensu-Ra Love EL -- [my blog](https://wordpress.com/view/itpkloveel.wordpress.com), [my sketch-OKC](https://editor.p5js.org/Khensura25/sketches/rkX24VyKm)
 * Gilad Dor -- [my sketch](https://editor.p5js.org/gdor/sketches/H1-Aj2a_X)
-***
+
 
 ## Week 1
 * RESOURCES FROM CLASS:
