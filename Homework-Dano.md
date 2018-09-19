@@ -114,7 +114,7 @@ Create a sketch that includes (all of these):
  
 #### Homework Links
 
-#Teams
+
 * Alizarin Waissberg  Daniel Otero )
 * Joseph Baker  MaryAnn Talavera 
 * Jacky Chen  Stefan Skripak 
