@@ -72,9 +72,7 @@ Create a sketch that includes (all of these):
 
 * NAME -- [my blog](http://blank), [my sketch](http://alpha.editor.p5js.org/projects/Hywk0Ews)
 * Alizarin Waissberg [my blog](http://zroob.com/tag/computational-media/), [my sketch](https://editor.p5js.org/full/S1Kj4J3_Q)
-* Daniel Otero [my blog](http://blank), [my sketch](http://alpha.editor.p5js.org/projects/Hywk0Ews)
-* Joseph Baker [my blog](http://blank), [my sketch](http://alpha.editor.p5js.org/projects/Hywk0Ews)
-* MaryAnn Talavera [my blog](http://blank), [my sketch](http://alpha.editor.p5js.org/projects/Hywk0Ews)
+
 * Jacky Chen [my blog](http://blank), [my sketch](https://editor.p5js.org/Jackycqm/sketches/ryGUNGxFX)
 * Stefan Skripak [my blog](https://www.stefanskripak.com/blog/2018/9/18/icm-week-2-vector-reticle), [my sketch](https://editor.p5js.org/sskripak/sketches/rk7nIZJFX)
 * Tanic Nakpresha [my blog](http://blank), [my sketch](https://editor.p5js.org/full/rJWPrbgFX)
@@ -85,6 +83,9 @@ Create a sketch that includes (all of these):
 * Elvin Xingyu Ou [my blog](https://www.elvinou.info/blog/categories/computational-media), [my sketch](https://editor.p5js.org/elvinou/sketches/B1wllacOm)
 * Yuanyuan Wang [my blog](https://wp.nyu.edu/yuanyuanwang/2018/09/19/icm-week-2-a-hurried-ramen/), [my sketch](https://editor.p5js.org/YuanyuanWang/sketches/H1jwLPyt7)
 * Hunter [my blog](http://blank), [my sketch](http://alpha.editor.p5js.org/projects/Hywk0Ews)
+* Daniel Otero [my blog](http://blank), [my sketch](http://alpha.editor.p5js.org/projects/Hywk0Ews)
+* Joseph Baker [my blog](http://blank), [my sketch](http://alpha.editor.p5js.org/projects/Hywk0Ews)
+* MaryAnn Talavera [my blog](http://blank), [my sketch](http://alpha.editor.p5js.org/projects/Hywk0Ews)
 
 ***
 ## Week 3
