@@ -83,6 +83,7 @@ Create a sketch that includes (all of these):
 * Ellie Lin -- [my blog](http://ellielin.com/blog/2018/09/07/self-portrait/), [my sketch](https://editor.p5js.org/Ellie_Lin/sketches/SJzAK9pv7)
 * Dylan Dawkins -- [my blog](https://dylandawkinsblog.wordpress.com/2018/09/17/intro-to-computational-media-week-02/), [my sketch](https://editor.p5js.org/dylandawk/sketches/SJK7E8dum)
 * Veronica Alfaro -- [my blog](https://www.veronica-alfaro.com/blog/2018/9/17/starry-night-week-2-process), [my sketch](https://editor.p5js.org/veroalfaro/sketches/SJ-_Jr2d7)
+* Julia Rich -- [my blog](https://juliarichdotcom.tumblr.com/post/178230139932/icm-week-2), [my sketch](https://editor.p5js.org/juliarichdotcom/sketches/HJubpyjOm)
 * Manu Jain -- [my blog](https://wp.nyu.edu/manu/2018/09/19/tunnel/), [my sketch](https://editor.p5js.org/ManuJain/sketches/BkAWCqadQ)
 * Yuguang (YG) Zhang -- [my blog](http://viztopia.hosting.nyu.edu/itpblog/icm/icm-week-2-variables/), [my sketch](https://editor.p5js.org/viztopia/sketches/Sk8ONr1Km)
 * Bilal Sehgol -- [my blog](http://104.248.57.65/jekyll/update/2018/09/15/icm-week-2.html), [my sketch](https://editor.p5js.org/bsehgol/sketches/B1QN9S1tm)
@@ -150,5 +151,4 @@ Create a sketch that includes (all of these):
 * Keunjung Bae -- [my blog](http://www.keunjungbae.com/2018/09/10/icm/), [my sketch](https://editor.p5js.org/full/BybIJj4um)
 * Suzanne Li -- [my blog](https://medium.com/suzanne-blog/week-1-29dcab5da740), [my sketch](https://editor.p5js.org/sl7211/sketches/r1W_JcedX)
 * Gilad Dor -- [my blog](https://www.giladdor.com/itpblog/?category=ICM), [my sketch](https://editor.p5js.org/gdor/sketches/SkshGcxdX)
-* Julia Rich -- [my blog](https://juliarichdotcom.tumblr.com/post/178230139932/icm-week-2), [my sketch](https://editor.p5js.org/juliarichdotcom/sketches/HJubpyjOm)
 * Jasper Wang -- [my blog](https://medium.com/rui-wang/prison-break-cb90c4c13dc0), [my sketch](https://editor.p5js.org/full/B1D2fqt_X)
