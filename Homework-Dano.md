@@ -157,7 +157,7 @@ Create a sketch that includes (all of these):
 * NAME -- [my blog](http://blank), [my sketch](http://alpha.editor.p5js.org/projects/Hywk0Ews)
 * Alizarin Waissberg [my blog](http://zroob.com/en/), [my sketch](https://editor.p5js.org/full/S1Kj4J3_Q)
 * Daniel Otero [my blog](https://wp.nyu.edu/danielsendas/2018/09/12/coding-portrait/), [my sketch](https://editor.p5js.org/full/SJGcGYIOX)
-* Joseph Baker [my blog](https://joesintergalacticshoestore.blogspot.com/2018/09/computation-and-brain-farts.html), [my sketch](https://editor.p5js.org/jbakeroats/sketches/HyC6RfyuQ)
+* Joseph Baker [my blog](https://joesintergalacticshoestore.blogspot.com/2018/09/icm-week-two.html), [my sketch](https://editor.p5js.org/jbakeroats/sketches/HJnaF-vdQ)
 * MaryAnn Talavera [my blog](https://maryanntalavera.wordpress.com/icm/), [my sketch](https://editor.p5js.org/full/HyzV-sLuQ)
 * Jacky Chen [my blog](https://www.sustainabilitynexus.me/blog/2018/9/12/itp-icm), [my sketch](https://editor.p5js.org/Jackycqm/sketches/B1uyIGL_X)
 * Stefan Skripak [my blog](https://www.stefanskripak.com/blog/?category=ICM), [my sketch](https://editor.p5js.org/sskripak/sketches/HyFSYEJdm)
