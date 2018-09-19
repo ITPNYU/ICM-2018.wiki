@@ -113,6 +113,15 @@ Create a sketch that includes (all of these):
    * Your questions here.
  
 #### Homework Links
+
+#Teams
+* Alizarin Waissberg  Daniel Otero )
+* Joseph Baker  MaryAnn Talavera 
+* Jacky Chen  Stefan Skripak 
+* Tanic Nakpresha Tianyi Xie 
+* Tsimafei Lobiak Tushar Goyal 
+* Billy Bennett Elvin Xingyu Ou 
+* Yuanyuan Wang Hunter
    
 * NAME -- [my blog](http://blank), [my sketch](http://alpha.editor.p5js.org/projects/Hywk0Ews)
 * Alizarin Waissberg [my blog](http://blank), [my sketch](http://alpha.editor.p5js.org/projects/Hywk0Ews)
