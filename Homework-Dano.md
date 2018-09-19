@@ -112,7 +112,7 @@ Create a sketch that includes (all of these):
 #### Questions ([example questions](Example-Questions))
    * Your questions here.
  
-#### Homework Links
+#### Partners
 
 
 * Alizarin Waissberg  Daniel Otero )
@@ -122,6 +122,8 @@ Create a sketch that includes (all of these):
 * Tsimafei Lobiak Tushar Goyal 
 * Billy Bennett Elvin Xingyu Ou 
 * Yuanyuan Wang Hunter
+
+#### Homework Link
    
 * NAME -- [my blog](http://blank), [my sketch](http://alpha.editor.p5js.org/projects/Hywk0Ews)
 * Alizarin Waissberg [my blog](http://blank), [my sketch](http://alpha.editor.p5js.org/projects/Hywk0Ews)
