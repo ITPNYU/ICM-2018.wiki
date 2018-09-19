@@ -60,6 +60,7 @@ Create a sketch that includes (all of these):
 * Veronica Alfaro -- [my blog](https://www.veronica-alfaro.com/blog/2018/9/17/starry-night-week-2-process), [my sketch](https://editor.p5js.org/veroalfaro/sketches/SJ-_Jr2d7)
 * Manu Jain -- [my blog](https://wp.nyu.edu/manu/2018/09/19/tunnel/), [my sketch](https://editor.p5js.org/ManuJain/sketches/BkAWCqadQ)
 * Yuguang (YG) Zhang -- [my blog](http://viztopia.hosting.nyu.edu/itpblog/icm/icm-week-2-variables/), [my sketch](https://editor.p5js.org/viztopia/sketches/Sk8ONr1Km)
+* Bilal Sehgol -- [my blog](http://104.248.57.65/jekyll/update/2018/09/15/icm-week-2.html), [my sketch](https://editor.p5js.org/bsehgol/sketches/B1QN9S1tm)
 
 ***
 
