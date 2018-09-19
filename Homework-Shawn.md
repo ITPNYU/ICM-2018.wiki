@@ -74,7 +74,7 @@ Create a sketch that includes (all of these):
 #### Questions ([example questions](Example-Questions))
    * Julia: When trying to create a variable that changes every time we reload the page, I wanted to create a global variable with random but random isn't able to be called outside of a function?
  * How do we animate text like that of matrix's opening scene? -Suzanne Li 
-
+* Khensu-Ra (Ra): How do we make our text stretch when scrolling across it with the mouse?
 
 #### Homework Links
    * Boaty McBoatface -- [blog post](url to blog), [zoog](http://alpha.editor.p5js.org/projects/Hywk0Ews) -- any other comments
