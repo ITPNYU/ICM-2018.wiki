@@ -75,7 +75,7 @@ Create a sketch that includes (all of these):
 * Daniel Otero [my blog](http://blank), [my sketch](http://alpha.editor.p5js.org/projects/Hywk0Ews)
 * Joseph Baker [my blog](http://blank), [my sketch](http://alpha.editor.p5js.org/projects/Hywk0Ews)
 * MaryAnn Talavera [my blog](http://blank), [my sketch](http://alpha.editor.p5js.org/projects/Hywk0Ews)
-* Jacky Chen [my blog](http://blank), [my sketch](http://alpha.editor.p5js.org/projects/Hywk0Ews)
+* Jacky Chen [my blog](http://blank), [my sketch](https://editor.p5js.org/Jackycqm/sketches/ryGUNGxFX)
 * Stefan Skripak [my blog](https://www.stefanskripak.com/blog/2018/9/18/icm-week-2-vector-reticle), [my sketch](https://editor.p5js.org/sskripak/sketches/rk7nIZJFX)
 * Tanic Nakpresha [my blog](http://blank), [my sketch](https://editor.p5js.org/full/rJWPrbgFX)
 * Tianyi Xie [my blog](http://tianyix.hosting.nyu.edu/blog/icm/week-2-variables/), [my sketch](https://editor.p5js.org/Skylarkroam/sketches/SkoANV1tQ)
