@@ -97,7 +97,7 @@ Create a sketch that includes (all of these):
 * Casey Conchinha -- [my blog](https://wp.nyu.edu/cconch/2018/09/19/experiment-002/), [my sketch](https://editor.p5js.org/kcconch/sketches/BkNJd71t7)
 * Jasper Wang -- [my blog](https://medium.com/rui-wang/prison-break-cb90c4c13dc0), [my sketch](https://editor.p5js.org/full/B1D2fqt_X)
 * Khensu-Ra Love EL -- [my blog](https://wordpress.com/view/itpkloveel.wordpress.com), [my sketch-OKC](https://editor.p5js.org/Khensura25/sketches/rkX24VyKm)
-* Gilad Dor -- [my sketch](https://editor.p5js.org/gdor/sketches/H1-Aj2a_X)
+* Gilad Dor -- [my blog](https://www.giladdor.com/itpblog/2018/9/19/icm-assignment-2), [my sketch](https://editor.p5js.org/gdor/sketches/H1-Aj2a_X)
 
 
 ## Week 1
