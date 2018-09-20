@@ -15,8 +15,10 @@ A big part of learning at ITP is learning from each other. So share your work an
 
 ## Week 3
 * EXAMPLES FROM CLASS:
-  * 1
-  * 2
+  * [===](https://editor.p5js.org/shawn/sketches/H1k2ngxYQ)
+  * [bouncing baby ball](https://editor.p5js.org/shawn/sketches/Hk9vpgxF7)
+  * [bouncing baby ball with button](https://editor.p5js.org/shawn/sketches/Sy83jZxYm)
+  * [random text with spaces](https://editor.p5js.org/shawn/sketches/r1cffblYm) 
 
 * TEST YOURSELF: Complete [Quiz 3](https://docs.google.com/document/d/1y7vBucdZuOCMIabLZWHLbrSKCU5SuG-Es4Z9deO1h6E/edit?usp=sharing)
 
