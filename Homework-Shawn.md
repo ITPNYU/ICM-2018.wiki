@@ -26,7 +26,7 @@ A big part of learning at ITP is learning from each other. So share your work an
    * Tie the above two together and have an interface element control the visual design or behavior of other elements in your sketch.
 
 * READ / WATCH
-   * [Videos 5.1-5.4](https://vimeo.com/channels/learningp5js/139587733) in the learning p5.js series.
+   * [Videos 5.1–5.3](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA) in the learning p5.js series.
    * Getting Started with p5.js chapters 9-10
 
 * RUN CODE
