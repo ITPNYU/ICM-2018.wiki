@@ -20,10 +20,7 @@ A big part of learning at ITP is learning from each other. So share your work an
    * [Back to Zero](https://editor.p5js.org/dano/sketches/SkuoptWKQ)
    * [Horizonal Bounce](https://editor.p5js.org/dano/sketches/SkuoptWKQ)
    * [Classic Bouncing Ball](https://editor.p5js.org/dano/sketches/B1-o-cWYm)
-   * [Speed as a function of distance](https://editor.p5js.org/mimi/sketches/SkY0C60OX)
-   * [Bouncing ball](https://editor.p5js.org/mimi/sketches/ry0sRpCdX)
-   * [Hover panels](https://editor.p5js.org/mimi/sketches/r1lsATAdQ)
-   * [Loopy lines](https://editor.p5js.org/mimi/sketches/H13EkCAuQ)
+   * [Multiple Target](https://editor.p5js.org/dano/sketches/r112mcWFX)
 * TEST YOURSELF: Complete [Quiz 3](https://docs.google.com/document/d/1y7vBucdZuOCMIabLZWHLbrSKCU5SuG-Es4Z9deO1h6E/edit?usp=sharing)
 
 * DO: In general this week, you should work with rule-based animation, motion, and interaction.  You can use the ideas below or invent your own assignment.  Start by working in pairs as below.  Can you divide an idea into two parts and combine those parts?  Can you swap sketches and riff of of your partner's work? You can post together or break off and complete the assignment individually.
