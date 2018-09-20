@@ -32,6 +32,19 @@ A big part of learning at ITP is learning from each other. So share your work an
    * [Videos 5.1-5.3](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA) in the learning p5.js series.
    * Getting Started with p5.js chapters 9-10
 
+* [All video tutorials](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6bI1SlcCRfLH79HZrFAtBvX)
+- [Tutorial: Beyond the Canvas, using p5.dom](https://github.com/processing/p5.js/wiki/Beyond-the-canvas)
+- [Tutorial: Intro to HTML/CSS basics](https://github.com/processing/p5.js/wiki/Intro-to-HTML-and-CSS#css)
+- DOM elements - [p5.dom reference](http://p5js.org/reference/#/libraries/p5.dom)
+  - `createP()`
+  - `createButton()`
+  - `createSlider()`
+- Callbacks
+  - `button.mousePressed(callback);`
+- `style()` -- low key intro to CSS
+- [CSS Reference](http://www.blooberry.com/indexdot/css/propindex/all.htm)
+
+
 * RUN CODE
    - [Examples for Videos 5.1-5.3](https://github.com/CodingRainbow/Rainbow-Code/tree/master/p5.js)
    - [Getting Started with p5 Examples Chapters 9-10](https://github.com/lmccart/gswp5.js-code)
