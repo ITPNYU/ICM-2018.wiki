@@ -18,11 +18,11 @@ A big part of learning at ITP is learning from each other. So share your work an
    * Tie the above two together and have an interface element control the visual design or behavior of other elements in your sketch.
 
 * READ / WATCH
-   * [Videos 5.1-6.3](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA) in the learning p5.js series.
+   * [Videos 5.1-5.3](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA) in the learning p5.js series.
    * Getting Started with p5.js chapters 9-10
 
 * RUN CODE
-   - [Examples for Videos 5.1-6.3](https://github.com/CodingRainbow/Rainbow-Code/tree/master/p5.js)
+   - [Examples for Videos 5.1-5.3](https://github.com/CodingRainbow/Rainbow-Code/tree/master/p5.js)
    - [Getting Started with p5 Examples Chapters 9-10](https://github.com/lmccart/gswp5.js-code)
    - [Learning Processing examples ported to p5.js Chapters 7-8](https://github.com/shiffman/LearningProcessing-p5.js)
 
