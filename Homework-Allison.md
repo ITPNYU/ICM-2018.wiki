@@ -138,7 +138,7 @@ experience. Things to try:
 
 ### Read and watch for next week
 
-* Videos TK
+* [Videos 5.1–5.3](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA) in the learning p5.js series.
 * Getting Started with p5.js chapters 9-10
 
 ## Week 4: Functions and objects
