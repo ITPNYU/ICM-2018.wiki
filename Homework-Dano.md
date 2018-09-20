@@ -15,79 +15,6 @@ A big part of learning at ITP is learning from each other. So share your work an
 3. Post documentation in the form of a blog post.  Ideally something visual, some written thoughts, and code.  If you are struggling with your sketch and can't get things to work, you should feel free to put your energy into writing about what didn't work (and vent any frustrations!).
 
 
-
-## Week 2
-
-* LINKS FROM CLASS:
-   * [Week 2 Resources](https://github.com/ITPNYU/ICM-2018/blob/master/weeks/02_animation.md)
-   * [SaveFile](https://editor.p5js.org/dano/sketches/HkH89NPd7)
-   * [Moving Ball](https://editor.p5js.org/dano/sketches/rJigY4wOX)
-   * [random](https://editor.p5js.org/dano/sketches/Sk7od4wu7)
-   * [push pop](https://editor.p5js.org/dano/sketches/H10Ci4D_m)
-   * [sin](https://editor.p5js.org/dano/sketches/SyDDyBDdm)
-   * [live coding p5 playground](http://yining1023.github.io/p5PlayGround/)
-   * [Search Color Scheme on Pinterest](https://www.pinterest.jp/search/pins/?q=color%20schemes&rs=typed&term_meta[]=color%7Ctyped&term_meta[]=schemes%7Ctyped)
-   * [Google Material Design](https://design.google/resources/)
-   
-
-
-* TEST YOURSELF: 
-[Finish the In-Class Quiz](https://docs.google.com/document/d/1A8QiEnqCDBiiTnjm81ufV8QdWro4w7Ft_lXz4Hvzj1Q/edit?usp=sharing) Post a url to your answers on the Google Doc.
-
-* REVIEW
-  * Variables [videos 2.1-2.3](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA) and 1st half of Chapter 4 of Getting Started with p5 (up to Example 4-5).
-  * map() and random() videos [2.4 - 2.5](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA)
-
-* DO: 
-Create a sketch that includes (all of these):
-  * One element controlled by the mouse.
-  * One element that changes over time, independently of the mouse.
-  * One element that is different every time you run the sketch.
-  * e.g. Try refactoring your Week 1 HW by removing all the hard-coded numbers except for createCanvas(). Have some of the elements follow the mouse. Have some move independently. Have some move at random. 
-  * e.g. Do the above but change color, alpha, and/or strokeWeight instead of position. 
-  * Or do something completely different!
-
-* READ AND WATCH:
-   * Videos
-      * Conditionals [3.1 - 3.4](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA)
-      * Loops [4.1 - 4.2](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA)
-   * Getting Started with p5: 
-      * Read Chapters 5 (Response) and 8 (Motion).
-      * Read the 2nd half of Chapter 4 on Loops (starting from Example 4-5 thru 4-13).
-      * If you're interested, read Chapter 6 on Translate, Rotate and Scale. 
-* RUN CODE:
-   * Video Examples: [3.1-4.2](https://github.com/CodingRainbow/Rainbow-Code/tree/master/p5.js)
-   * Getting Started with p5 Examples: [04, 05, 06, 08](https://github.com/lmccart/gswp5.js-code).
-   * Learning Processing Examples: [chp03-06](https://github.com/shiffman/LearningProcessing-p5.js)
-   * [Animation examples from ICM 2015](https://github.com/ITPNYU/ICM-2015/tree/master/02_animation)
-
-#### Questions ([example questions](Example-Questions))
-   * Your question here.
-   * Is it possible to create 2 layers which would act as separate canvases, so that one of them can have a permanent background, which is called in setup(), and other would have a dynamic background called in draw()?  **Look into the createGraphics command.**
-   * How to "duplicate" groups and modify small changes. if one module is made, what's the variable to duplicate the module instead of manually recreating new ones? -Elvin Ou **If you mean a module of code the answer is usually making a function with parameter variables.  Then you can call that function and send along slightly different values into the parameters every time.**
-   * I really got hung up on question 3 of the quiz, specifically because I was focused on trying to control the speed at which the distance between the square and the mouse decreased, rather than focusing on just adjusting the X and the Y so their ratio stayed the same. Is there a way to write the same code but specifically say something like "I would like the dist() between the mouse and the square to specifically decrease 1 pixel per draw()"? - Stefan ** An if statement might be the most explicit way to do this but the math abs(dx)/dx might always give you -1 or 1**
-   * What is the term (word?) I should research into if I want to group two separate shape (with different variation commands)and give them a new command together? – Tianyi **This might sounds like a job for object oriented programming.  No particular command but a whole organizational technique.  You can jump ahead in the book or the videos  to check it out.**
-
-#### Homework Links
-
-* NAME -- [my blog](http://blank), [my sketch](http://alpha.editor.p5js.org/projects/Hywk0Ews)
-* Alizarin Waissberg [my blog](http://zroob.com/tag/computational-media/), [my sketch](https://editor.p5js.org/full/S1Kj4J3_Q)
-
-* Jacky Chen [my blog](https://editor.p5js.org/full/ryGUNGxFX), [my sketch](https://editor.p5js.org/Jackycqm/sketches/ryGUNGxFX)
-* Stefan Skripak [my blog](https://www.stefanskripak.com/blog/2018/9/18/icm-week-2-vector-reticle), [my sketch](https://editor.p5js.org/sskripak/sketches/rk7nIZJFX)
-* Tanic Nakpresha [my blog](http://blank), [my sketch](https://editor.p5js.org/full/rJWPrbgFX)
-* Tianyi Xie [my blog](http://tianyix.hosting.nyu.edu/blog/icm/week-2-variables/), [my sketch](https://editor.p5js.org/Skylarkroam/sketches/SkoANV1tQ), [strugglings](https://editor.p5js.org/Skylarkroam/sketches/SJbHAZxYX)
-* Tsimafei Lobiak [my blog](https://wp.nyu.edu/tlobiak/2018/09/16/week-2-a-bit-of-animation/), [my sketch](https://editor.p5js.org/Luxone/sketches/rkiiKjcdm)
-* Tushar Goyal [my blog](https://wp.nyu.edu/tushargoyal/2018/09/18/p5-variables-and-animation/), [portrait improv](https://editor.p5js.org/asd0999/sketches/HJ41-Ssum), [my sketch](), [game](https://editor.p5js.org/asd0999/sketches/r16GMf5dQ)
-* Billy Bennett [my blog](https://billybennett.tv/icm), [interactive self portrait](https://editor.p5js.org/billythemusical/sketches/HJO5v4PdQ), [this week](https://editor.p5js.org/billythemusical/sketches/HkIbKAyFQ)
-* Elvin Xingyu Ou [my blog](https://www.elvinou.info/blog/categories/computational-media), [my sketch](https://editor.p5js.org/elvinou/sketches/B1wllacOm)
-* Yuanyuan Wang [my blog](https://wp.nyu.edu/yuanyuanwang/2018/09/19/icm-week-2-a-hurried-ramen/), [my sketch](https://editor.p5js.org/YuanyuanWang/sketches/H1jwLPyt7)
-* Hunter [my blog](http://blank), [my sketch](http://alpha.editor.p5js.org/projects/Hywk0Ews)
-* Daniel Otero [my blog](http://blank), [my sketch](https://editor.p5js.org/full/SJNPT0JFQ)
-* Joseph Baker [my blog](https://joesintergalacticshoestore.blogspot.com/2018/09/icm-week-two.html), [my sketch](https://editor.p5js.org/jbakeroats/sketches/HJnaF-vdQ)
-* MaryAnn Talavera [my blog](http://blank), [my sketch](http://alpha.editor.p5js.org/projects/Hywk0Ews)
-
-***
 ## Week 3
 * RESOURCES FROM CLASS:
    * [Speed as a function of distance](https://editor.p5js.org/mimi/sketches/SkY0C60OX)
@@ -196,8 +123,80 @@ Create a sketch that includes (all of these):
 * Elvin Xingyu Ou [my blog](https://www.elvinou.info/blog/categories/computational-media), [my sketch](https://editor.p5js.org/elvinou/sketches/rJF8Fub_X)
 * Yuanyuan Wang [my blog](https://wp.nyu.edu/yuanyuanwang/2018/09/10/icm-blog/), [my sketch](https://editor.p5js.org/YuanyuanWang/sketches/B1_x7ux_Q)
 
+***
+
+## Week 2
+
+* LINKS FROM CLASS:
+   * [Week 2 Resources](https://github.com/ITPNYU/ICM-2018/blob/master/weeks/02_animation.md)
+   * [SaveFile](https://editor.p5js.org/dano/sketches/HkH89NPd7)
+   * [Moving Ball](https://editor.p5js.org/dano/sketches/rJigY4wOX)
+   * [random](https://editor.p5js.org/dano/sketches/Sk7od4wu7)
+   * [push pop](https://editor.p5js.org/dano/sketches/H10Ci4D_m)
+   * [sin](https://editor.p5js.org/dano/sketches/SyDDyBDdm)
+   * [live coding p5 playground](http://yining1023.github.io/p5PlayGround/)
+   * [Search Color Scheme on Pinterest](https://www.pinterest.jp/search/pins/?q=color%20schemes&rs=typed&term_meta[]=color%7Ctyped&term_meta[]=schemes%7Ctyped)
+   * [Google Material Design](https://design.google/resources/)
+   
 
 
+* TEST YOURSELF: 
+[Finish the In-Class Quiz](https://docs.google.com/document/d/1A8QiEnqCDBiiTnjm81ufV8QdWro4w7Ft_lXz4Hvzj1Q/edit?usp=sharing) Post a url to your answers on the Google Doc.
+
+* REVIEW
+  * Variables [videos 2.1-2.3](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA) and 1st half of Chapter 4 of Getting Started with p5 (up to Example 4-5).
+  * map() and random() videos [2.4 - 2.5](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA)
+
+* DO: 
+Create a sketch that includes (all of these):
+  * One element controlled by the mouse.
+  * One element that changes over time, independently of the mouse.
+  * One element that is different every time you run the sketch.
+  * e.g. Try refactoring your Week 1 HW by removing all the hard-coded numbers except for createCanvas(). Have some of the elements follow the mouse. Have some move independently. Have some move at random. 
+  * e.g. Do the above but change color, alpha, and/or strokeWeight instead of position. 
+  * Or do something completely different!
+
+* READ AND WATCH:
+   * Videos
+      * Conditionals [3.1 - 3.4](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA)
+      * Loops [4.1 - 4.2](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA)
+   * Getting Started with p5: 
+      * Read Chapters 5 (Response) and 8 (Motion).
+      * Read the 2nd half of Chapter 4 on Loops (starting from Example 4-5 thru 4-13).
+      * If you're interested, read Chapter 6 on Translate, Rotate and Scale. 
+* RUN CODE:
+   * Video Examples: [3.1-4.2](https://github.com/CodingRainbow/Rainbow-Code/tree/master/p5.js)
+   * Getting Started with p5 Examples: [04, 05, 06, 08](https://github.com/lmccart/gswp5.js-code).
+   * Learning Processing Examples: [chp03-06](https://github.com/shiffman/LearningProcessing-p5.js)
+   * [Animation examples from ICM 2015](https://github.com/ITPNYU/ICM-2015/tree/master/02_animation)
+
+#### Questions ([example questions](Example-Questions))
+   * Your question here.
+   * Is it possible to create 2 layers which would act as separate canvases, so that one of them can have a permanent background, which is called in setup(), and other would have a dynamic background called in draw()?  **Look into the createGraphics command.**
+   * How to "duplicate" groups and modify small changes. if one module is made, what's the variable to duplicate the module instead of manually recreating new ones? -Elvin Ou **If you mean a module of code the answer is usually making a function with parameter variables.  Then you can call that function and send along slightly different values into the parameters every time.**
+   * I really got hung up on question 3 of the quiz, specifically because I was focused on trying to control the speed at which the distance between the square and the mouse decreased, rather than focusing on just adjusting the X and the Y so their ratio stayed the same. Is there a way to write the same code but specifically say something like "I would like the dist() between the mouse and the square to specifically decrease 1 pixel per draw()"? - Stefan ** An if statement might be the most explicit way to do this but the math abs(dx)/dx might always give you -1 or 1**
+   * What is the term (word?) I should research into if I want to group two separate shape (with different variation commands)and give them a new command together? – Tianyi **This might sounds like a job for object oriented programming.  No particular command but a whole organizational technique.  You can jump ahead in the book or the videos  to check it out.**
+
+#### Homework Links
+
+* NAME -- [my blog](http://blank), [my sketch](http://alpha.editor.p5js.org/projects/Hywk0Ews)
+* Alizarin Waissberg [my blog](http://zroob.com/tag/computational-media/), [my sketch](https://editor.p5js.org/full/S1Kj4J3_Q)
+
+* Jacky Chen [my blog](https://editor.p5js.org/full/ryGUNGxFX), [my sketch](https://editor.p5js.org/Jackycqm/sketches/ryGUNGxFX)
+* Stefan Skripak [my blog](https://www.stefanskripak.com/blog/2018/9/18/icm-week-2-vector-reticle), [my sketch](https://editor.p5js.org/sskripak/sketches/rk7nIZJFX)
+* Tanic Nakpresha [my blog](http://blank), [my sketch](https://editor.p5js.org/full/rJWPrbgFX)
+* Tianyi Xie [my blog](http://tianyix.hosting.nyu.edu/blog/icm/week-2-variables/), [my sketch](https://editor.p5js.org/Skylarkroam/sketches/SkoANV1tQ), [strugglings](https://editor.p5js.org/Skylarkroam/sketches/SJbHAZxYX)
+* Tsimafei Lobiak [my blog](https://wp.nyu.edu/tlobiak/2018/09/16/week-2-a-bit-of-animation/), [my sketch](https://editor.p5js.org/Luxone/sketches/rkiiKjcdm)
+* Tushar Goyal [my blog](https://wp.nyu.edu/tushargoyal/2018/09/18/p5-variables-and-animation/), [portrait improv](https://editor.p5js.org/asd0999/sketches/HJ41-Ssum), [my sketch](), [game](https://editor.p5js.org/asd0999/sketches/r16GMf5dQ)
+* Billy Bennett [my blog](https://billybennett.tv/icm), [interactive self portrait](https://editor.p5js.org/billythemusical/sketches/HJO5v4PdQ), [this week](https://editor.p5js.org/billythemusical/sketches/HkIbKAyFQ)
+* Elvin Xingyu Ou [my blog](https://www.elvinou.info/blog/categories/computational-media), [my sketch](https://editor.p5js.org/elvinou/sketches/B1wllacOm)
+* Yuanyuan Wang [my blog](https://wp.nyu.edu/yuanyuanwang/2018/09/19/icm-week-2-a-hurried-ramen/), [my sketch](https://editor.p5js.org/YuanyuanWang/sketches/H1jwLPyt7)
+* Hunter [my blog](http://blank), [my sketch](http://alpha.editor.p5js.org/projects/Hywk0Ews)
+* Daniel Otero [my blog](http://blank), [my sketch](https://editor.p5js.org/full/SJNPT0JFQ)
+* Joseph Baker [my blog](https://joesintergalacticshoestore.blogspot.com/2018/09/icm-week-two.html), [my sketch](https://editor.p5js.org/jbakeroats/sketches/HJnaF-vdQ)
+* MaryAnn Talavera [my blog](http://blank), [my sketch](http://alpha.editor.p5js.org/projects/Hywk0Ews)
+
+***
 
 
 Write a small message here explaining this change. (Optional)
