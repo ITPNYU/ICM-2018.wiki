@@ -29,8 +29,9 @@ A big part of learning at ITP is learning from each other. So share your work an
    * Tie the above two together and have an interface element control the visual design or behavior of other elements in your sketch.
 
 * READ / WATCH
-   * [Videos 5.1-5.3](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA) in the learning p5.js series.
-   * Getting Started with p5.js chapters 9-10
+   * FUNCTION STUFF 
+      - [Videos 5.1-5.3](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA) in the learning p5.js series.
+      - Getting Started with p5.js chapters 9-10
    * DOM STUFF
       - [All video tutorials](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6bI1SlcCRfLH79HZrFAtBvX)
       - [Tutorial: Beyond the Canvas, using p5.dom](https://github.com/processing/p5.js/wiki/Beyond-the-canvas)
