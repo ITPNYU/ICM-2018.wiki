@@ -19,7 +19,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * RESOURCES FROM CLASS:
    * [Back to Zero](https://editor.p5js.org/dano/sketches/SkuoptWKQ)
    * [Horizonal Bounce](https://editor.p5js.org/dano/sketches/SkuoptWKQ)
-
+   * [Classic Bouncing Ball](https://editor.p5js.org/dano/sketches/B1-o-cWYm)
    * [Speed as a function of distance](https://editor.p5js.org/mimi/sketches/SkY0C60OX)
    * [Bouncing ball](https://editor.p5js.org/mimi/sketches/ry0sRpCdX)
    * [Hover panels](https://editor.p5js.org/mimi/sketches/r1lsATAdQ)
