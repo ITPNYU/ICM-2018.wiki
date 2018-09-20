@@ -34,7 +34,7 @@ Assignments are due _before class_ each week. Even if you don't think it's finis
      6. Cara, Son
      7. Madison, Arnab
 * READ / WATCH
-   * [Videos 5.1-5.4](https://vimeo.com/channels/learningp5js/139587733) in the learning p5.js series.
+   * [Videos 5.1-5.3](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA) in the learning p5.js series.
    * Getting Started with p5.js chapters 9-10
 
 * RUN CODE
