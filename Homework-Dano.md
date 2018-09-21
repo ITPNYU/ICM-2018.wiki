@@ -17,7 +17,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 
 ## Week 3
 * RESOURCES FROM CLASS:
-   * [Back to Zero](https://editor.p5js.org/dano/sketches/SkuoptWKQ)
+   * [Back to Zero](https://editor.p5js.org/dano/sketches/HJytYyQtX)
    * [Horizonal Bounce](https://editor.p5js.org/dano/sketches/SkuoptWKQ)
    * [Classic Bouncing Ball](https://editor.p5js.org/dano/sketches/B1-o-cWYm)
    * [Multiple Target](https://editor.p5js.org/dano/sketches/r112mcWFX)
