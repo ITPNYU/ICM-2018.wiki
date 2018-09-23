@@ -79,7 +79,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Stefan Skripak [my blog](https://www.stefanskripak.com/blog/2018/9/18/icm-week-2-vector-reticle), [my sketch](https://editor.p5js.org/sskripak/sketches/rk7nIZJFX)
 * Tanic Nakpresha [my blog](http://blank), [my sketch](http://alpha.editor.p5js.org/projects/Hywk0Ews)
 * Tianyi Xie [my blog](http://blank), [my sketch](http://alpha.editor.p5js.org/projects/Hywk0Ews)
-* Tsimafei Lobiak [my blog](https://wp.nyu.edu/tlobiak/2018/09/16/week-2-a-bit-of-animation/), [my sketch](https://editor.p5js.org/Luxone/sketches/ryD2_8EK7), [collaboration with Tushar](https://editor.p5js.org/Luxone/sketches/HJOMMKxtX)
+* Tsimafei Lobiak [my blog](https://wp.nyu.edu/tlobiak/2018/09/23/week-3-more-algorithmic-animation/), [my sketch](https://editor.p5js.org/Luxone/sketches/ryD2_8EK7), [collaboration with Tushar](https://editor.p5js.org/Luxone/sketches/HJOMMKxtX)
 * Tushar Goyal [my blog](http://blank), [my sketch](http://alpha.editor.p5js.org/projects/Hywk0Ews)
 * Billy Bennett [my blog](http://blank), [my sketch](http://alpha.editor.p5js.org/projects/Hywk0Ews)
 * Elvin Xingyu Ou [my blog](https://www.elvinou.info/blog/categories/computational-media), [my sketch](https://editor.p5js.org/full/B1wllacOms)
