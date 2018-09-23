@@ -30,6 +30,7 @@ A big part of learning at ITP is learning from each other. So share your work an
    * When I try defining a color before setup, the console shows "color is not defined". Why is that? - Marcela
    * What does "let" mean? How is it different than "var"? - Marcela
    * When creating a slider, can I use if(mouseIsPressed){} instead of function mousePressed and function mouseReleased. Would it work? - Ada
+   * Can we go over question #3 of Quiz 3? - Emily 
  
 #### Homework Links
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
