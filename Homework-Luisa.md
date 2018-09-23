@@ -32,6 +32,7 @@ A big part of learning at ITP is learning from each other. So share your work an
  
 #### Homework Links
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
+   * Ada Jiang -- [W3 blog post](https://adajiang930018795.wordpress.com/2018/09/23/w3-sketch/), [W3 sketch](https://editor.p5js.org/ada10086/sketches/HJHOLHEFX)
 
 ## Week 2
 1. TEST YOURSELF: 
