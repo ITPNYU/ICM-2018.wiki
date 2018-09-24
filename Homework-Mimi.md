@@ -189,3 +189,39 @@ Create a sketch that includes (all of these):
 ***
 ***
 
+## Week 4
+* RESOURCES FROM CLASS:
+   * [Loop counter](http://alpha.editor.p5js.org/mimi/sketches/HkizKLdq-)
+   * [Loop columns](http://alpha.editor.p5js.org/mimi/sketches/BJG29y1sb)
+   * [Spotlight](http://alpha.editor.p5js.org/mimi/sketches/H1vGbDd9W)
+   * [bounce()](http://alpha.editor.p5js.org/mimi/sketches/SJzbT7PT)
+
+* TEST YOURSELF
+   - Complete the [Quiz](https://docs.google.com/document/d/1JC2fFSox_e7cJTHsZvdkqBueQDRW0lsc6ULarTktC2M/edit?usp=sharing)
+
+* DO: The idea this week is to explore re-organizing your code.  It is 100% legitimate to turn in a version of a previous assignment where nothing changes for the end user, but the code has been restructured.  You may, however, choose to try a new experiment from scratch. Aim to keep `setup()` and `draw()` as clean as possible, and do everything (all calculations, drawing, etc.) in functions that you create yourself. Possibilities (choose one or more): 
+     - Reorganize "groups of variables" into objects.
+     - Break code out of `setup()` and `draw()` into functions.
+     - Use a function to draw a complex design multiple times with different arguments.
+     - If you are feeling ambitious, try embedding a function into an object.
+
+* READ / WATCH
+   - [Videos 6.1-6.11](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA)
+   - Getting Started with p5.js chapters 10-11
+
+* Examples
+   - [New object syntax](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Classes)
+   - [Video Examples for 6.1-6.11](https://github.com/CodingRainbow/Rainbow-Code/tree/master/p5.js)
+   - [Getting Started with p5.js Chapters 10-11](https://github.com/lmccart/gswp5.js-code)
+   - [Learning Processing examples Chapters 8-9](https://github.com/shiffman/LearningProcessing-p5.js)
+
+#### Questions ([example questions](Example-Questions))
+   * Your question here.
+   * How to initiate variables within a loop for use outside of the loop?  I would like to make several ball object-literals inside of a for loop.
+   * How to have objects interact with each other?  Will I slow down program by looping through an array within a loop through an array?  
+   * How to slice while looping? Do I need to update index? 
+   * Can an object perform functions on itself without being called? I.E. Could an object change its size if it approached a certain point?
+   * Is it possible to use the function mousePressed in objects?
+
+#### Homework Links
+   * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
