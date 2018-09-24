@@ -40,7 +40,7 @@ A big part of learning at ITP is learning from each other. So share your work an
    * Nianqi
    * Zhe
    * Clareese
-   * Yunze
+   * Yunze -- [Blog Post](Link to Blog Post), [Sketch with Zhe Wang](https://editor.p5js.org/Yunze/sketches/By1r8ASt7)
    * Bora
    * Jenny
    * Ashley
