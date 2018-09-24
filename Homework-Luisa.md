@@ -37,6 +37,8 @@ A big part of learning at ITP is learning from each other. So share your work an
    * Ada Jiang -- [W3 blog post](https://adajiang930018795.wordpress.com/2018/09/23/w3-sketch/), [W3 sketch](https://editor.p5js.org/ada10086/sketches/HJHOLHEFX)
    * Eva Philips -- [Blog Post](https://www.evaphilips.com/intro-to-computational-media/2018/9/23/week-3-moon-animation), [Moon Animation](https://editor.p5js.org/evapphilips/sketches/H1P8467K7)
    * Dana Elkis -- [Blog Post](https://pinkeey9.wixsite.com/danaelkisblog/blog/004-interface), [letterMaker](https://editor.p5js.org/danaelkis/sketches/SyxOSKBKQ)
+* Emily Lin -- [Blog Post](https://emilylinprocess.blog/2018/09/24/icm-wk3-moon-phases/), [Moon Animation](https://editor.p5js.org/elinsterz/sketches/rkmI7jHFm)
+
 
 ## Week 2
 1. TEST YOURSELF: 
