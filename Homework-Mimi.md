@@ -38,7 +38,7 @@ A big part of learning at ITP is learning from each other. So share your work an
    * Chenyu
    * Morgan
    * Nianqi
-   * Zhe
+   * Zhe -- [Blog Post](https://wp.nyu.edu/zw2043/2018/09/24/icm-week-3/), [Sketch with Yunze Shi](https://editor.p5js.org/zw2043/sketches/HJldgoLY7)
    * Clareese
    * Yunze -- [Blog Post](https://wp.nyu.edu/yunze/2018/09/24/icm-week3/), [Sketch with Zhe Wang](https://editor.p5js.org/Yunze/sketches/By1r8ASt7)
    * Bora
