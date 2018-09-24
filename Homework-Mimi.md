@@ -206,12 +206,12 @@ Create a sketch that includes (all of these):
      - If you are feeling ambitious, try embedding a function into an object.
 
 * READ / WATCH
-   - [Videos 6.1-6.11](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA)
+   - [Videos 6.1-6.3, 7.1-7.7, 16.4](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA)
    - Getting Started with p5.js chapters 10-11
 
 * Examples
    - [New object syntax](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Classes)
-   - [Video Examples for 6.1-6.11](https://github.com/CodingRainbow/Rainbow-Code/tree/master/p5.js)
+   - [Video Examples for Objects and Arrays](https://github.com/CodingRainbow/Rainbow-Code/tree/master/p5.js)
    - [Getting Started with p5.js Chapters 10-11](https://github.com/lmccart/gswp5.js-code)
    - [Learning Processing examples Chapters 8-9](https://github.com/shiffman/LearningProcessing-p5.js)
 
