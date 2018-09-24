@@ -41,7 +41,7 @@ A big part of learning at ITP is learning from each other. So share your work an
  
 #### Homework Links
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
-   * Veronica Alfaro -- [Blog] (https://www.veronica-alfaro.com/blog/2018/9/23/week-3-slider), [Sketch 1](https://editor.p5js.org/veroalfaro/sketches/SyGRslQtm), [Sketch 2](https://editor.p5js.org/veroalfaro/sketches/rJxsQAXetX) -- worked on the slider and the grid with Casey M Conchinha. 
+   * Veronica Alfaro -- [Blog](https://www.veronica-alfaro.com/blog/2018/9/23/week-3-slider), [Sketch 1](https://editor.p5js.org/veroalfaro/sketches/SyGRslQtm), [Sketch 2](https://editor.p5js.org/veroalfaro/sketches/rJxsQAXetX) -- worked on the slider and the grid with Casey M Conchinha. 
 
 ## Week 2
 
