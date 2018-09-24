@@ -42,7 +42,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 #### Homework Links
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
    * Veronica Alfaro -- [Blog](https://www.veronica-alfaro.com/blog/2018/9/23/week-3-slider), [Sketch 1](https://editor.p5js.org/veroalfaro/sketches/SyGRslQtm), [Sketch 2](https://editor.p5js.org/veroalfaro/sketches/rJxsQAXetX) -- worked on the slider and the grid with Casey M Conchinha. 
-   * Khensu-Ra Love EL -- [Blog](https://editor.p5js.org/Khensura25/sketches/ryZoK2LYX), [Button]-- Collaborated  with Dylan Dawkins. 
+   * Khensu-Ra Love EL -- [Blog](https://itpkloveel.wordpress.com/category/itp/icm/), [Button] (https://editor.p5js.org/Khensura25/sketches/ryZoK2LYX) -- Collaborated  with Dylan Dawkins. 
 ## Week 2
 
 * REVIEW
