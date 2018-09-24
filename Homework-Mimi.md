@@ -34,7 +34,7 @@ A big part of learning at ITP is learning from each other. So share your work an
    * Maya
    * Olivia
    * Nun
-   * Noah -- [Blog Post](https://itp.nopivnick.com/categories/icm/), [Sketch](https://editor.p5js.org/nopivnick/sketches/BkDS_fSK7]
+   * Noah -- [Blog Post](https://itp.nopivnick.com/categories/icm/), [Sketch](https://editor.p5js.org/nopivnick/sketches/BkDS_fSK7)
    * Chenyu
    * Morgan
    * Nianqi
