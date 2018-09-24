@@ -35,6 +35,8 @@ A big part of learning at ITP is learning from each other. So share your work an
 #### Homework Links
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
    * Ada Jiang -- [W3 blog post](https://adajiang930018795.wordpress.com/2018/09/23/w3-sketch/), [W3 sketch](https://editor.p5js.org/ada10086/sketches/HJHOLHEFX)
+   * Eva Philips -- [Blog Post](https://www.evaphilips.com/intro-to-computational-media/2018/9/23/week-3-moon-animation), [Moon Animation](https://editor.p5js.org/evapphilips/sketches/H1P8467K7)
+
 
 ## Week 2
 1. TEST YOURSELF: 
