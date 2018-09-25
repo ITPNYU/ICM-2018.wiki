@@ -32,7 +32,7 @@ A big part of learning at ITP is learning from each other. So share your work an
    * I think my question may be related to Nianqi's ... how does one make use of a `for` loop to generate a random distribution of drawn objects that are meant to stay fixed in place on the canvas (i.e., not continuously re-drawn in a new random distribution every frame)? - Noah
       * also, re: the Hover Panels exercise: would it not be easier to somehow define 'hovering' as the mouse being within the boundary of the object rather than using conditional logic to differentiate between the object and every other part of the canvas? - Noah
 * what's the difference between "var" / "let"? when to use which? - Nun 
-
+* Can we go over some more examples of how to animate an algorithmic design? Do you have to use a for loop to create the original design and then a separate loop to make it change/animate it? - Maya
  
 #### Homework Links
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
