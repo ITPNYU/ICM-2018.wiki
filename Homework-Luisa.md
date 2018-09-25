@@ -19,7 +19,7 @@ A big part of learning at ITP is learning from each other. So share your work an
      - Reorganize "groups of variables" into objects.
      - Break code out of `setup()` and `draw()` into functions.
      - Use a function to draw a complex design multiple times with different arguments.
-     - If you are feeling ambitious, try embedding a function into an object.
+     - If you are feeling ambitious, look ahead to classes in JavaScript and create a class with functions.
 
 * READ / WATCH
    - [Videos 6.1-6.3, 7.1-7.7, 16.4](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA)
