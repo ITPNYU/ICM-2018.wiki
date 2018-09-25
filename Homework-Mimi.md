@@ -45,7 +45,7 @@ A big part of learning at ITP is learning from each other. So share your work an
    * Clareese
    * Yunze -- [Blog Post](https://wp.nyu.edu/yunze/2018/09/24/icm-week3/), [Sketch with Zhe Wang](https://editor.p5js.org/Yunze/sketches/By1r8ASt7)
    * Bora -- [Blog Post](https://github.com/aydintugbora/itp_icm_blog/wiki/Week3-Assignment), [Sketch](https://editor.p5js.org/bora.aydintug@gmail.com/sketches/HkEylVwFQ)
-   * Jenny
+   * Jenny -- [Blog Post](https://www.jenny-lin.com/blog-1/first-pattern-control), [Sketch with Abi](https://editor.p5js.org/wcl341@nyu.edu/sketches/HkjLVBHFX)
    * Ashley -- [Blog Post](https://ashleyjanelewis.com/2018/09/25/a-coded-ode-to-cyrus-kabiru/), [Sketch](https://editor.p5js.org/ajl774@nyu.edu/sketches/B10BOGwt7)
    * Su--[Blog Post](https://medium.com/@sh5304/icm-week-3-6bc28d003243), [Sketch with Nianqi Zhang](https://editor.p5js.org/sh5304@nyu.edu/sketches/H1W55zDt7)
    * Abi -- [Blog Post](https://abimunozr.tumblr.com/post/178432425227/worked-with-jenny-to-create-an-algorithmic-pattern), [Sketch with Jenny](https://editor.p5js.org/wcl341@nyu.edu/sketches/HkjLVBHFX)
