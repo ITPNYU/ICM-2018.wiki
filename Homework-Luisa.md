@@ -72,6 +72,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Marcela -- [Conditionals and control](), [Connected Designs](https://editor.p5js.org/mardefronteira/sketches/H1T4BsUt7)
 * Winnie Yoe -- [Blog Post](http://www.winnieyoe.com/icm/icm-week-3), [Sketch](https://editor.p5js.org/wwy203@nyu.edu/sketches/S1fZbpXFQ)
 * Lillian Ritchie -- [Blog Post](https://wp.nyu.edu/lillianritchie/2018/09/25/icm-week-3-documentation/), [Connected Designs](https://editor.p5js.org/mardefronteira/sketches/H1T4BsUt7)
+* Sid Chou -- [Blog Post](https://sidchoublog.wordpress.com/category/visual-language/), [Fractal Tree](https://editor.p5js.org/sidchou/sketches/ryPwwZvtm)
 
 
 ## Week 2
