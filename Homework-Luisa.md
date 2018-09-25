@@ -76,6 +76,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Topher Blair [blog](https://www.topherblair.com/icm-blog/2018/9/24/week-three-documentation), [sketch](https://editor.p5js.org/topherbb/sketches/rJSsgOUKQ)
 * Carol Chen [Blog](https://wp.nyu.edu/jingjiechen/2018/09/25/icm-week-3/), [Final Sketch](https://editor.p5js.org/chenj232/sketches/HJ9GXXDYQ), [Initial Sketch](https://editor.p5js.org/chenj232/sketches/BJ5OoBZYm)
 * Anna Gudnason [Blog](https://wp.nyu.edu/annagudnason/2018/09/24/icm-using-loops-and-creating-custom-buttons/), [Sketch1 - me](https://editor.p5js.org/ag3439/sketches/BJnuYEBFQ),[Sketch2 - edits to Lydia's](https://editor.p5js.org/ag3439/sketches/r1QUwjLF7)
+* Joy Antwi [Blog](https://joyantwi-itp.tumblr.com/ICM)[Sketch](https://editor.p5js.org/joyantwi/sketches/HJYo7twFQ)
 ## Week 2
 1. TEST YOURSELF: 
 [Take this Quiz](https://docs.google.com/document/d/1riGqAzbsRdd-vAjFHcxuxV_dyKjxuRD92hrdEXP5798/edit#) Post a url to your sketch on the Google Doc.
