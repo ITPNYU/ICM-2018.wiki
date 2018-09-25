@@ -53,7 +53,7 @@ A big part of learning at ITP is learning from each other. So share your work an
    * Abi -- [Blog Post](https://abimunozr.tumblr.com/post/178432425227/worked-with-jenny-to-create-an-algorithmic-pattern), [Sketch with Jenny](https://editor.p5js.org/wcl341@nyu.edu/sketches/HkjLVBHFX)
    * Wenjing --[Blog Post](https://jingdezign.wordpress.com/2018/09/25/icm-wk3/), [Sketch](https://editor.p5js.org/Wenjingliu/sketches/H1TUWEDYX)
    * Helen
-   * Tündi -- [Sketch] (https://editor.p5js.org/sth364/sketches/SkO0C2PKm)
+   * Tündi -- [Sketch](https://editor.p5js.org/sth364/sketches/SkO0C2PKm)
 ***
 
 ## Week 2
