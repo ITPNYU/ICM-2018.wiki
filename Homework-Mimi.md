@@ -36,7 +36,7 @@ A big part of learning at ITP is learning from each other. So share your work an
  
 #### Homework Links
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
-   * Maya -- [Blog Post] (https://www.mayapruitt.com/icm/2018/9/25/week-three-checkerboardswitch), [Sketch] (https://editor.p5js.org/mpruitt/sketches/B1TOaHDKQ)
+   * Maya -- [Blog Post](https://www.mayapruitt.com/icm/2018/9/25/week-three-checkerboardswitch), [Sketch](https://editor.p5js.org/mpruitt/sketches/B1TOaHDKQ)
    * Olivia -- [Blog Post](https://oliviakung.com/blog/icm3), [Sketch](https://editor.p5js.org/ok550@nyu.edu/sketches/H1BNLZDtX)
    * Nun
    * Noah -- [Blog Post](https://itp.nopivnick.com/categories/icm/), [Sketch](https://editor.p5js.org/nopivnick/sketches/BkDS_fSK7)
