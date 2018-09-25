@@ -44,7 +44,7 @@ A big part of learning at ITP is learning from each other. So share your work an
    * Morgan -- [Blog Post](https://www.morganmueller.com/itp-blog/2018/9/24/vegas-lights), [Sketch](https://editor.p5js.org/morgan.muellerb@gmail.com/sketches/Byz0tbmKQ)
    * Nianqi -- [Blog Post](https://wp.nyu.edu/nianqi/2018/09/25/w3-loop/),[Sketch A](https://editor.p5js.org/Nianqi0802/sketches/H1fboyLKX), [Sketch B with Su](https://editor.p5js.org/sh5304@nyu.edu/sketches/H1W55zDt7)
    * Zhe -- [Blog Post](https://wp.nyu.edu/zw2043/2018/09/24/icm-week-3/), [Sketch with Yunze Shi](https://editor.p5js.org/zw2043/sketches/HJldgoLY7)
-   * Clareese
+   * Clareese -- [Blog Post] (https://clareesehillnyuitp.tumblr.com), [Sketch] (https://editor.p5js.org/cgh219@nyu.edu/sketches/HyIM3AIt7)
    * Yunze -- [Blog Post](https://wp.nyu.edu/yunze/2018/09/24/icm-week3/), [Sketch with Zhe Wang](https://editor.p5js.org/Yunze/sketches/By1r8ASt7)
    * Bora -- [Blog Post](https://github.com/aydintugbora/itp_icm_blog/wiki/Week3-Assignment), [Sketch](https://editor.p5js.org/bora.aydintug@gmail.com/sketches/HkEylVwFQ)
    * Jenny -- [Blog Post](https://www.jenny-lin.com/blog-1/first-pattern-control), [Sketch with Abi](https://editor.p5js.org/wcl341@nyu.edu/sketches/HkjLVBHFX)
