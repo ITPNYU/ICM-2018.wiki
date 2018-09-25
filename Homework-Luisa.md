@@ -7,6 +7,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 
 ## Week 4
 * RESOURCES FROM CLASS:
+   * [One possible solution to Quiz 3 challenge 3](https://editor.p5js.org/luisa/sketches/ryufJsAOm)
    * [Loop counter](http://alpha.editor.p5js.org/mimi/sketches/HkizKLdq-)
    * [Loop columns](http://alpha.editor.p5js.org/mimi/sketches/BJG29y1sb)
    * [Spotlight](http://alpha.editor.p5js.org/mimi/sketches/H1vGbDd9W)
