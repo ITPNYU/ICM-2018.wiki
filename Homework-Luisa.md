@@ -73,6 +73,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Sid Chou -- [Blog Post](https://wordpress.com/post/sidchoublog.wordpress.com/210), [Fractal Tree](https://editor.p5js.org/sidchou/sketches/ryPwwZvtm)
 * Lydia Jessup -- [Blog Post](https://lydiapjessup.tumblr.com/post/178433369870/icm-week-3-hw-partner-coding), [Sketch1 - me](https://editor.p5js.org/lpj234@nyu.edu/sketches/H1y8pmEtm), [Sketch2 - edits to Anna's](https://editor.p5js.org/lpj234@nyu.edu/sketches/rJ4do-PFX)
 * Hannah Tardie [blog](https://www.hannahtardie.com/itp/icmblog/2018/9/24/week-3-assignment-slides), [sketch](https://editor.p5js.org/wwy203@nyu.edu/sketches/S1fZbpXFQ)
+* Topher Blair [blog](https://www.topherblair.com/icm-blog/2018/9/24/week-three-documentation), [sketch](https://editor.p5js.org/topherbb/sketches/rJSsgOUKQ)
 ## Week 2
 1. TEST YOURSELF: 
 [Take this Quiz](https://docs.google.com/document/d/1riGqAzbsRdd-vAjFHcxuxV_dyKjxuRD92hrdEXP5798/edit#) Post a url to your sketch on the Google Doc.
