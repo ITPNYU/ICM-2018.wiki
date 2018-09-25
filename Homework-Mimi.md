@@ -44,7 +44,7 @@ A big part of learning at ITP is learning from each other. So share your work an
    * Bora -- [Blog Post](https://github.com/aydintugbora/itp_icm_blog/wiki/Week3-Assignment), [Sketch](https://editor.p5js.org/bora.aydintug@gmail.com/sketches/HkEylVwFQ)
    * Jenny
    * Ashley -- [Blog Post](https://ashleyjanelewis.com/2018/09/25/a-coded-ode-to-cyrus-kabiru/), [Sketch](https://editor.p5js.org/ajl774@nyu.edu/sketches/B10BOGwt7)
-   * Su--[Blog Post](https://medium.com/@sh5304/icm-week-3-6bc28d003243), [Sketch](https://editor.p5js.org/sh5304@nyu.edu/sketches/H1W55zDt7)
+   * Su--[Blog Post](https://medium.com/@sh5304/icm-week-3-6bc28d003243), [Sketch with Nianqi Zhang](https://editor.p5js.org/sh5304@nyu.edu/sketches/H1W55zDt7)
    * Abi -- [Blog Post](https://abimunozr.tumblr.com/post/178432425227/worked-with-jenny-to-create-an-algorithmic-pattern), [Sketch with Jenny](https://editor.p5js.org/wcl341@nyu.edu/sketches/HkjLVBHFX)
    * Wenjing --[Blog Post](https://jingdezign.wordpress.com/2018/09/25/icm-wk3/), [Sketch](https://editor.p5js.org/Wenjingliu/sketches/H1TUWEDYX)
    * Helen
