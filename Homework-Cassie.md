@@ -139,10 +139,10 @@ Assignments are due _before class_ each week. Even if you don't think it's finis
 
 ## Week 4
 * RESOURCES FROM CLASS:
-   * [Loop counter](https://editor.p5js.org/mimi/sketches/HkizKLdq-)
-   * [Loop columns](https://editor.p5js.org/mimi/sketches/BJG29y1sb)
-   * [Spotlight](https://editor.p5js.org/mimi/sketches/H1vGbDd9W)
-   * [bounce()](https://editor.p5js.org/mimi/sketches/SJzbT7PT)
+   * [10PRINT with for loop](https://editor.p5js.org/cassie/sketches/rytKJZdFQ)
+   * [10PRRINT with function](https://editor.p5js.org/cassie/sketches/rJmS-buKQ)
+   * [10PRINT with function parameters](https://editor.p5js.org/cassie/sketches/B1E6SZdKQ)
+   * [Bouncing Ball, Refactored](https://editor.p5js.org/cassie/sketches/Hy8pubdtm)
 
 * TEST YOURSELF
    - Complete the [Quiz](https://docs.google.com/document/d/1JC2fFSox_e7cJTHsZvdkqBueQDRW0lsc6ULarTktC2M/edit?usp=sharing)
