@@ -45,7 +45,7 @@ A big part of learning at ITP is learning from each other. So share your work an
    * Jenny
    * Ashley
    * Su
-   * Abi
+   * Abi -- [Blog Post](https://abimunozr.tumblr.com/post/178432425227/worked-with-jenny-to-create-an-algorithmic-pattern), [Sketch with Jenny](https://editor.p5js.org/wcl341@nyu.edu/sketches/HkjLVBHFX)
    * Wenjing
    * Helen
    * Tündi
