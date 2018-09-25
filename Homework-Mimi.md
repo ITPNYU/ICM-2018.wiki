@@ -28,6 +28,8 @@ A big part of learning at ITP is learning from each other. So share your work an
 
 #### Questions ([example questions](Example-Questions))
    * Your questions here.
+   * What can we do if part of the code should be displayed with the background（） in setup function while other part should be displayed with that in draw function? - Nianqi
+
  
 #### Homework Links
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
