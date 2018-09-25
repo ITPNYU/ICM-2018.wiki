@@ -32,7 +32,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 #### Homework Links
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
    * Maya
-   * Olivia
+   * Olivia -- [Blog Post] (https://oliviakung.com/blog/icm3), [sketch](https://editor.p5js.org/ok550@nyu.edu/sketches/H1BNLZDtX)
    * Nun
    * Noah -- [Blog Post](https://itp.nopivnick.com/categories/icm/), [Sketch](https://editor.p5js.org/nopivnick/sketches/BkDS_fSK7)
    * Chenyu
