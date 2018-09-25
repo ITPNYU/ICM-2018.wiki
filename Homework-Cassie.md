@@ -143,6 +143,7 @@ Assignments are due _before class_ each week. Even if you don't think it's finis
    * [10PRRINT with function](https://editor.p5js.org/cassie/sketches/rJmS-buKQ)
    * [10PRINT with function parameters](https://editor.p5js.org/cassie/sketches/B1E6SZdKQ)
    * [Bouncing Ball, Refactored](https://editor.p5js.org/cassie/sketches/Hy8pubdtm)
+   * [Generative Design](http://www.generative-gestaltung.de/2/)
 
 * TEST YOURSELF
    - Complete the [Quiz](https://docs.google.com/document/d/1JC2fFSox_e7cJTHsZvdkqBueQDRW0lsc6ULarTktC2M/edit?usp=sharing)
