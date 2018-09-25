@@ -29,7 +29,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 #### Questions ([example questions](Example-Questions))
    * Your questions here.
    * What can we do if part of the code should be displayed with the background（） in setup function while other part should be displayed with that in draw function? - Nianqi
-   * I think my question may be related to Nianqi's ... how does one use a `for` loop to generate a random distribution of drawn objects that are meant to stay fixed in place on the canvas (i.e., not continuously re-drawn in a new random distribution every frame)?
+   * I think my question may be related to Nianqi's ... how does one use a `for` loop to generate a random distribution of drawn objects that are meant to stay fixed in place on the canvas (i.e., not continuously re-drawn in a new random distribution every frame)? - Noah
 
  
 #### Homework Links
