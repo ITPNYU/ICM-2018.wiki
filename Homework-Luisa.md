@@ -10,7 +10,6 @@ A big part of learning at ITP is learning from each other. So share your work an
    * [Loop counter](http://alpha.editor.p5js.org/mimi/sketches/HkizKLdq-)
    * [Loop columns](http://alpha.editor.p5js.org/mimi/sketches/BJG29y1sb)
    * [Spotlight](http://alpha.editor.p5js.org/mimi/sketches/H1vGbDd9W)
-   * [bounce()](http://alpha.editor.p5js.org/mimi/sketches/SJzbT7PT)
 
 * TEST YOURSELF
    - Complete the [Quiz](https://docs.google.com/document/d/1MsgBgyhbcyJOQzccINj9Px3hQcieCpGTWVB75xCTpts/edit?usp=sharing)
