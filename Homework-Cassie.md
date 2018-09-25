@@ -18,7 +18,7 @@ Assignments are due _before class_ each week. Even if you don't think it's finis
 * RESOURCES FROM CLASS:
 
 * TEST YOURSELF:
-  * Complete [Quiz 3](https://docs.google.com/document/d/1y7vBucdZuOCMIabLZWHLbrSKCU5SuG-Es4Z9deO1h6E/edit?usp=sharing) (Optional, will go over in class)
+  * Complete [Quiz 3](https://docs.google.com/document/d/1Jmwouv8M7tljV5jnv2U0W-ijR3YdByxLnYXI4qioCJ0/edit) (Optional, will go over in class)
   * Another [Quiz 3](https://itpnyu.github.io/ICM-Quizzes/week3-conditionals-loops/), from last year (optional, will not go over in class unless y'all want me to)
 
 * DO: In general this week, you should work with rule-based animation, motion, and interaction.  You can use the ideas below or invent your own assignment.  Start by working in pairs as below.  Can you divide an idea into two parts and combine those parts?  Can you swap sketches and riff of of your partner's work? You can post together or break off and complete the assignment individually.
