@@ -60,8 +60,7 @@ A big part of learning at ITP is learning from each other. So share your work an
    * Your questions here.
    * When I try defining a color before setup, the console shows "color is not defined". Why is that? - Marcela
    * What does "let" mean? How is it different than "var"? - Marcela - Luisa: see [here](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/let)
-   * Can we go over question #3 of Quiz 3? - Emily - Luisa: see one possible solution [here](https://editor.p5js.org/luisa/sketches/ryufJsAOm)
- 
+  
 #### Homework Links
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
    * Ada Jiang -- [W3 blog post](https://adajiang930018795.wordpress.com/2018/09/23/w3-sketch/), [W3 sketch](https://editor.p5js.org/ada10086/sketches/HJHOLHEFX)
