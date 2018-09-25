@@ -70,6 +70,7 @@ A big part of learning at ITP is learning from each other. So share your work an
    * Dana Elkis -- [Blog Post](https://pinkeey9.wixsite.com/danaelkisblog/blog/004-interface), [letterMaker](https://editor.p5js.org/danaelkis/sketches/SyxOSKBKQ)
 * Emily Lin -- [Blog Post](https://emilylinprocess.blog/2018/09/24/icm-wk3-moon-phases/), [Moon Animation](https://editor.p5js.org/elinsterz/sketches/rkmI7jHFm)
 * Marcela -- [Conditionals and control](), [Connected Designs](https://editor.p5js.org/mardefronteira/sketches/H1T4BsUt7)
+* Winnie Yoe -- [Blog Post](http://www.winnieyoe.com/icm/icm-week-3), [Sketch](https://editor.p5js.org/wwy203@nyu.edu/sketches/S1fZbpXFQ)
 
 
 ## Week 2
