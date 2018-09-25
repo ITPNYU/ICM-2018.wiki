@@ -4,6 +4,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 1. Do the assignment.
 2. Contribute a question.
 3. Post documentation in the form of a blog post.  Ideally something visual, some written thoughts, and code.  If you are struggling with your sketch and can't get things to work, you should feel free to put your energy into writing about what didn't work (and vent any frustrations!).
+
 ## Week 3
 * RESOURCES FROM CLASS:
    * [Speed as a function of distance](https://editor.p5js.org/mimi/sketches/SkY0C60OX)
@@ -39,7 +40,7 @@ A big part of learning at ITP is learning from each other. So share your work an
    * Maya -- [Blog Post](https://www.mayapruitt.com/icm/2018/9/25/week-three-checkerboardswitch), [Sketch](https://editor.p5js.org/mpruitt/sketches/B1TOaHDKQ)
    * Olivia -- [Blog Post](https://oliviakung.com/blog/icm3), [Sketch](https://editor.p5js.org/ok550@nyu.edu/sketches/H1BNLZDtX)
    * Nun
-   * Noah -- [Blog Post](https://itp.nopivnick.com/categories/icm/), [Sketch](https://editor.p5js.org/nopivnick/sketches/BkDS_fSK7)
+   * Noah -- [Blog Post](https://itp.nopivnick.com/icm/p5js-sketch-week-3/), [Sketch](https://editor.p5js.org/nopivnick/sketches/BkDS_fSK7)
    * Chenyu -- [Blog Post](https://chenyusun.com/icm-week-2), [Sketch](https://editor.p5js.org/dreamysun/sketches/HyNNqDNtX)
    * Morgan -- [Blog Post](https://www.morganmueller.com/itp-blog/2018/9/24/vegas-lights), [Sketch](https://editor.p5js.org/morgan.muellerb@gmail.com/sketches/Byz0tbmKQ)
    * Nianqi -- [Blog Post](https://wp.nyu.edu/nianqi/2018/09/25/w3-loop/),[Sketch A](https://editor.p5js.org/Nianqi0802/sketches/H1fboyLKX), [Sketch B with Su](https://editor.p5js.org/sh5304@nyu.edu/sketches/H1W55zDt7)
