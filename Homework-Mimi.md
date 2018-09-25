@@ -46,7 +46,7 @@ A big part of learning at ITP is learning from each other. So share your work an
    * Ashley -- [Blog Post](https://ashleyjanelewis.com/2018/09/25/a-coded-ode-to-cyrus-kabiru/), [Sketch](https://editor.p5js.org/ajl774@nyu.edu/sketches/B10BOGwt7)
    * Su
    * Abi -- [Blog Post](https://abimunozr.tumblr.com/post/178432425227/worked-with-jenny-to-create-an-algorithmic-pattern), [Sketch with Jenny](https://editor.p5js.org/wcl341@nyu.edu/sketches/HkjLVBHFX)
-   * Wenjing --[Blog Post}(https://jingdezign.wordpress.com/2018/09/25/icm-wk3/), [Sketch](https://editor.p5js.org/Wenjingliu/sketches/H1TUWEDYX)
+   * Wenjing --[Blog Post](https://jingdezign.wordpress.com/2018/09/25/icm-wk3/), [Sketch](https://editor.p5js.org/Wenjingliu/sketches/H1TUWEDYX)
    * Helen
    * Tündi
 ***
