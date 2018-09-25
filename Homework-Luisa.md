@@ -67,7 +67,7 @@ A big part of learning at ITP is learning from each other. So share your work an
    * Eva Philips -- [Blog Post](https://www.evaphilips.com/intro-to-computational-media/2018/9/23/week-3-moon-animation), [Moon Animation](https://editor.p5js.org/evapphilips/sketches/H1P8467K7)
    * Dana Elkis -- [Blog Post](https://pinkeey9.wixsite.com/danaelkisblog/blog/004-interface), [letterMaker](https://editor.p5js.org/danaelkis/sketches/SyxOSKBKQ)
 * Emily Lin -- [Blog Post](https://emilylinprocess.blog/2018/09/24/icm-wk3-moon-phases/), [Moon Animation](https://editor.p5js.org/elinsterz/sketches/rkmI7jHFm)
-* Marcela -- [Conditionals and control](), [Connected Designs](https://editor.p5js.org/mardefronteira/sketches/H1T4BsUt7)
+* Marcela -- [Conditionals and control](https://mardefronteira.wordpress.com/2018/09/24/conditionals-and-control/), [Connected Designs](https://editor.p5js.org/mardefronteira/sketches/H1T4BsUt7)
 * Winnie Yoe -- [Blog Post](http://www.winnieyoe.com/icm/icm-week-3), [Sketch](https://editor.p5js.org/wwy203@nyu.edu/sketches/S1fZbpXFQ)
 * Lillian Ritchie -- [Blog Post](https://wp.nyu.edu/lillianritchie/2018/09/25/icm-week-3-documentation/), [Connected Designs](https://editor.p5js.org/mardefronteira/sketches/H1T4BsUt7)
 * Sid Chou -- [Blog Post](https://wordpress.com/post/sidchoublog.wordpress.com/210), [Fractal Tree](https://editor.p5js.org/sidchou/sketches/ryPwwZvtm)
