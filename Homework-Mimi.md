@@ -35,7 +35,7 @@ A big part of learning at ITP is learning from each other. So share your work an
    * Olivia -- [Blog Post](https://oliviakung.com/blog/icm3), [Sketch](https://editor.p5js.org/ok550@nyu.edu/sketches/H1BNLZDtX)
    * Nun
    * Noah -- [Blog Post](https://itp.nopivnick.com/categories/icm/), [Sketch](https://editor.p5js.org/nopivnick/sketches/BkDS_fSK7)
-   * Chenyu
+   * Chenyu -- [Blog Post](https://chenyusun.com/icm-week-2), [Sketch](https://editor.p5js.org/dreamysun/sketches/HyNNqDNtX)
    * Morgan -- [Blog Post](https://www.morganmueller.com/itp-blog/2018/9/24/vegas-lights), [Sketch](https://editor.p5js.org/morgan.muellerb@gmail.com/sketches/Byz0tbmKQ)
    * Nianqi
    * Zhe -- [Blog Post](https://wp.nyu.edu/zw2043/2018/09/24/icm-week-3/), [Sketch with Yunze Shi](https://editor.p5js.org/zw2043/sketches/HJldgoLY7)
