@@ -197,10 +197,9 @@ Create a sketch that includes (all of these):
 
 ## Week 4
 * RESOURCES FROM CLASS:
-   * [Loop counter](http://alpha.editor.p5js.org/mimi/sketches/HkizKLdq-)
-   * [Loop columns](http://alpha.editor.p5js.org/mimi/sketches/BJG29y1sb)
-   * [Spotlight](http://alpha.editor.p5js.org/mimi/sketches/H1vGbDd9W)
-   * [bounce()](http://alpha.editor.p5js.org/mimi/sketches/SJzbT7PT)
+   * [Grid](https://editor.p5js.org/mimi/sketches/Bkwdw-_FQ)
+   * [bounce]()
+   * [Ball](https://editor.p5js.org/mimi/sketches/S1xHAg_FQ)
 
 * TEST YOURSELF
    - Complete the [Quiz](https://docs.google.com/document/d/1JC2fFSox_e7cJTHsZvdkqBueQDRW0lsc6ULarTktC2M/edit?usp=sharing)
