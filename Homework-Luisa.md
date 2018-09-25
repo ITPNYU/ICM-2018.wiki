@@ -73,7 +73,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Winnie Yoe -- [Blog Post](http://www.winnieyoe.com/icm/icm-week-3), [Sketch](https://editor.p5js.org/wwy203@nyu.edu/sketches/S1fZbpXFQ)
 * Lillian Ritchie -- [Blog Post](https://wp.nyu.edu/lillianritchie/2018/09/25/icm-week-3-documentation/), [Connected Designs](https://editor.p5js.org/mardefronteira/sketches/H1T4BsUt7)
 * Sid Chou -- [Blog Post](https://wordpress.com/post/sidchoublog.wordpress.com/210), [Fractal Tree](https://editor.p5js.org/sidchou/sketches/ryPwwZvtm)
-
+* Lydia Jessup -- [Blog Post](https://lydiapjessup.tumblr.com/post/178433369870/icm-week-3-hw-partner-coding), [Sketch1](https://editor.p5js.org/lpj234@nyu.edu/sketches/H1y8pmEtm), [Sketch2] (https://editor.p5js.org/lpj234@nyu.edu/sketches/rJ4do-PFX)
 
 ## Week 2
 1. TEST YOURSELF: 
