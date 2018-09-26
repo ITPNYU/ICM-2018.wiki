@@ -80,7 +80,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Jacky Chen [my blog](http://blank), [my sketch](http://alpha.editor.p5js.org/projects/Hywk0Ews)
 * Stefan Skripak [my blog](https://www.stefanskripak.com/blog/2018/9/25/icm-week-3-cloud-view), [my sketch](https://editor.p5js.org/sskripak/sketches/BJgTmkXtm)
 * Tanic Nakpresha [my blog](http://blank), [my sketch](http://alpha.editor.p5js.org/projects/Hywk0Ews)
-* Tianyi Xie [my blog](http://blank), [my sketch](http://alpha.editor.p5js.org/projects/Hywk0Ews)
+* Tianyi Xie [my blog](http://tianyix.hosting.nyu.edu/blog/icm/week-3-if-statement/), [my sketch](https://editor.p5js.org/Skylarkroam/sketches/HkyDCYuYQ), [small project](https://editor.p5js.org/Skylarkroam/sketches/ryOJaPHFX)
 * Tsimafei Lobiak [my blog](https://wp.nyu.edu/tlobiak/2018/09/23/week-3-more-algorithmic-animation/), [my sketch](https://editor.p5js.org/Luxone/sketches/ryD2_8EK7), [collaboration with Tushar](https://editor.p5js.org/Luxone/sketches/HJOMMKxtX)
 * Tushar Goyal [my blog](https://wp.nyu.edu/tushargoyal/2018/09/26/algorithmic-compositions/), [my sketch](https://editor.p5js.org/asd0999/sketches/HkBLvnDtX)
 * Elvin Xingyu Ou [my blog](https://www.elvinou.info/blog/categories/computational-media), [my sketch](https://editor.p5js.org/elvinou/sketches/rJ-Ks9Ltm)
