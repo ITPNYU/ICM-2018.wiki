@@ -13,7 +13,33 @@ Assignments are due _before class_ each week. Even if you don't think it's finis
 
 [Homework Responses](https://docs.google.com/spreadsheets/d/1-_vrmrtfE49JQFXoiYOEa2F-0zz_J8Z53fKfYICuW3M/edit?usp=sharing)
 ***
+## Week 4
+* RESOURCES FROM CLASS:
+   * [10PRINT with for loop](https://editor.p5js.org/cassie/sketches/rytKJZdFQ)
+   * [10PRRINT with function](https://editor.p5js.org/cassie/sketches/rJmS-buKQ)
+   * [10PRINT with function parameters](https://editor.p5js.org/cassie/sketches/B1E6SZdKQ)
+   * [Bouncing Ball, Refactored](https://editor.p5js.org/cassie/sketches/Hy8pubdtm)
+   * [Generative Design](http://www.generative-gestaltung.de/2/)
 
+* TEST YOURSELF
+   - Complete the [Quiz](https://docs.google.com/document/d/1DT8ED7rwf7l67O2jahFVYpRYH32-ZngyuzPhEL1UX5A/edit?usp=sharing)
+
+* DO: The idea this week is to explore re-organizing your code.  It is 100% legitimate to turn in a version of a previous assignment where nothing changes for the end user, but the code has been restructured.  You may, however, choose to try a new experiment from scratch. Aim to keep `setup()` and `draw()` as clean as possible, and do everything (all calculations, drawing, etc.) in functions that you create yourself. Possibilities (choose one or more): 
+     - Reorganize "groups of variables" into objects.
+     - Break code out of `setup()` and `draw()` into functions.
+     - Use a function to draw a complex design multiple times with different arguments.
+     - If you are feeling ambitious, try embedding a function into an object.
+
+* READ / WATCH
+   - [Videos 6.1-6.3, 7.1-7.7, 16.4](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA)
+   - Getting Started with p5.js chapters 10-11
+
+* Examples
+   - [New object syntax](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Classes)
+   - [Video Examples for Objects and Arrays](https://github.com/CodingRainbow/Rainbow-Code/tree/master/p5.js)
+   - [Getting Started with p5.js Chapters 10-11](https://github.com/lmccart/gswp5.js-code)
+   - [Learning Processing examples Chapters 8-9](https://github.com/shiffman/LearningProcessing-p5.js)
+***
 ## Week 3
 * RESOURCES FROM CLASS:
 
@@ -134,32 +160,3 @@ Assignments are due _before class_ each week. Even if you don't think it's finis
    - *Watch before homework:* [Videos 1 - 7](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA) | *Watch after homework:* [Videos 2.1 - 2.3](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA) 
       - If YouTube bothers you, ask Daniel Shiffman for a link to videos on Google Drive.
    - If you prefer books, Chapters 1-3 of [Getting Started with p5.js](http://amzn.to/2ckixCW) cover the same material. Log into the NYU network [to read it for free](https://ebookcentral.proquest.com/lib/nyulibrary-ebooks/detail.action?docID=4333728).
-
-***
-
-## Week 4
-* RESOURCES FROM CLASS:
-   * [10PRINT with for loop](https://editor.p5js.org/cassie/sketches/rytKJZdFQ)
-   * [10PRRINT with function](https://editor.p5js.org/cassie/sketches/rJmS-buKQ)
-   * [10PRINT with function parameters](https://editor.p5js.org/cassie/sketches/B1E6SZdKQ)
-   * [Bouncing Ball, Refactored](https://editor.p5js.org/cassie/sketches/Hy8pubdtm)
-   * [Generative Design](http://www.generative-gestaltung.de/2/)
-
-* TEST YOURSELF
-   - Complete the [Quiz](https://docs.google.com/document/d/1JC2fFSox_e7cJTHsZvdkqBueQDRW0lsc6ULarTktC2M/edit?usp=sharing)
-
-* DO: The idea this week is to explore re-organizing your code.  It is 100% legitimate to turn in a version of a previous assignment where nothing changes for the end user, but the code has been restructured.  You may, however, choose to try a new experiment from scratch. Aim to keep `setup()` and `draw()` as clean as possible, and do everything (all calculations, drawing, etc.) in functions that you create yourself. Possibilities (choose one or more): 
-     - Reorganize "groups of variables" into objects.
-     - Break code out of `setup()` and `draw()` into functions.
-     - Use a function to draw a complex design multiple times with different arguments.
-     - If you are feeling ambitious, try embedding a function into an object.
-
-* READ / WATCH
-   - [Videos 6.1-6.3, 7.1-7.7, 16.4](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA)
-   - Getting Started with p5.js chapters 10-11
-
-* Examples
-   - [New object syntax](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Classes)
-   - [Video Examples for Objects and Arrays](https://github.com/CodingRainbow/Rainbow-Code/tree/master/p5.js)
-   - [Getting Started with p5.js Chapters 10-11](https://github.com/lmccart/gswp5.js-code)
-   - [Learning Processing examples Chapters 8-9](https://github.com/shiffman/LearningProcessing-p5.js)
