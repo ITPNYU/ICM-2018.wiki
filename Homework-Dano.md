@@ -217,6 +217,38 @@ Create a sketch that includes (all of these):
 
 ***
 
+## Week 4
+* RESOURCES FROM CLASS:
+   * [Grid](https://editor.p5js.org/mimi/sketches/Bkwdw-_FQ)
+   * [bounce](https://editor.p5js.org/mimi/sketches/BkAS_WOY7)
+   * [Ball](https://editor.p5js.org/mimi/sketches/S1xHAg_FQ)
+
+* TEST YOURSELF
+   - Complete the [Quiz](https://docs.google.com/document/d/1JC2fFSox_e7cJTHsZvdkqBueQDRW0lsc6ULarTktC2M/edit?usp=sharing)
+
+* DO: The idea this week is to explore re-organizing your code.  It is 100% legitimate to turn in a version of a previous assignment where nothing changes for the end user, but the code has been restructured.  You may, however, choose to try a new experiment from scratch. Aim to keep `setup()` and `draw()` as clean as possible, and do everything (all calculations, drawing, etc.) in functions that you create yourself. Possibilities (choose one or more): 
+     - Reorganize "groups of variables" into objects.
+     - Break code out of `setup()` and `draw()` into functions.
+     - Use a function to draw a complex design multiple times with different arguments.
+     - If you are feeling ambitious, try embedding a function into an object.
+
+* READ / WATCH
+   - [Videos 6.1-6.3, 7.1-7.7, 16.4](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA)
+   - Getting Started with p5.js chapters 10-11
+
+* Examples
+   - [New object syntax](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Classes)
+   - [Video Examples for Objects and Arrays](https://github.com/CodingRainbow/Rainbow-Code/tree/master/p5.js)
+   - [Getting Started with p5.js Chapters 10-11](https://github.com/lmccart/gswp5.js-code)
+   - [Learning Processing examples Chapters 8-9](https://github.com/shiffman/LearningProcessing-p5.js)
+
+#### Questions ([example questions](Example-Questions))
+   * Your question here.
+
+#### Homework Links
+   * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
+
+***
 
 Write a small message here explaining this change. (Optional)
 © 2018 GitHub, Inc.
