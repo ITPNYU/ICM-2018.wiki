@@ -78,7 +78,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Daniel Otero [my blog](https://wp.nyu.edu/danielsendas/2018/09/19/week-2/), [my sketch](http://alpha.editor.p5js.org/projects/Hywk0Ews)
 * Joseph Baker [my blog](https://joesintergalacticshoestore.blogspot.com/2018/09/coding-is-better-with-friends.html), [my sketch](https://editor.p5js.org/jbakeroats/sketches/HJ61Z-wKQ)
 * MaryAnn Talavera [my blog](https://maryanntalavera.wordpress.com/2018/09/26/making-an-ocean-week-2-3/), [my sketch](https://editor.p5js.org/maryannt/sketches/r1JyZgvFm)
-* Jacky Chen [my blog](http://blank), [my sketch](http://alpha.editor.p5js.org/projects/Hywk0Ews)
+* Jacky Chen [my blog](https://editor.p5js.org/Jackycqm/sketches/rJmGaSYFX), [my sketch](http://alpha.editor.p5js.org/projects/Hywk0Ews)
 * Stefan Skripak [my blog](https://www.stefanskripak.com/blog/2018/9/25/icm-week-3-cloud-view), [my sketch](https://editor.p5js.org/sskripak/sketches/BJgTmkXtm)
 * Tanic Nakpresha [my blog](http://blank), [my sketch](http://alpha.editor.p5js.org/projects/Hywk0Ews)
 * Tianyi Xie [my blog](http://tianyix.hosting.nyu.edu/blog/icm/week-3-if-statement/), [my sketch](https://editor.p5js.org/Skylarkroam/sketches/HkyDCYuYQ), [small project](https://editor.p5js.org/Skylarkroam/sketches/ryOJaPHFX)
