@@ -62,7 +62,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 #### Partners
 
 
-* Alizarin Waissberg  Daniel Otero )
+* Alizarin Waissberg  Daniel Otero
 * Joseph Baker  MaryAnn Talavera 
 * Jacky Chen  Stefan Skripak 
 * Tanic Nakpresha Tianyi Xie 
