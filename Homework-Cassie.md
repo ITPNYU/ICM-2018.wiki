@@ -15,6 +15,7 @@ Assignments are due _before class_ each week. Even if you don't think it's finis
 ***
 ## Week 4
 * RESOURCES FROM CLASS:
+   * [Random Color Sketch](https://editor.p5js.org/cassie/sketches/S1-kQftK7)
    * [10PRINT with for loop](https://editor.p5js.org/cassie/sketches/rytKJZdFQ)
    * [10PRRINT with function](https://editor.p5js.org/cassie/sketches/rJmS-buKQ)
    * [10PRINT with function parameters](https://editor.p5js.org/cassie/sketches/B1E6SZdKQ)
