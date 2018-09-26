@@ -41,7 +41,8 @@ A big part of learning at ITP is learning from each other. So share your work an
  
 #### Homework Links
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
-   * Veronica Alfaro -- [Blog](https://www.veronica-alfaro.com/blog/2018/9/23/week-3-slider), [Sketch 1](https://editor.p5js.org/veroalfaro/sketches/SyGRslQtm), [Sketch 2](https://editor.p5js.org/veroalfaro/sketches/rJxsQAXetX) -- worked on the slider and the grid with Casey M Conchinha. 
+   * Veronica Alfaro -- [Blog](https://www.veronica-alfaro.com/blog/2018/9/23/week-3-slider), [Sketch 1](https://editor.p5js.org/veroalfaro/sketches/SyGRslQtm), [Sketch 2](https://editor.p5js.org/veroalfaro/sketches/rJxsQAXetX) -- worked on the slider and the grid with Casey M Conchinha.
+   * Casey Conchinha -- [Blog](https://wp.nyu.edu/cconch/2018/09/26/icm-experiment-003/), [Base](https://editor.p5js.org/veroalfaro/sketches/SyGRslQtm), [Individual](https://editor.p5js.org/kcconch/sketches/Bk_zM4xYQ)
    * Khensu-Ra Love EL -- [Blog](https://itpkloveel.wordpress.com/category/itp/icm/), [Button](https://editor.p5js.org/Khensura25/sketches/ryZoK2LYX) -- Collaborated  with Dylan Dawkins. 
    *  Dylan Dawkins -- [Blog](https://dylandawkinsblog.wordpress.com/2018/09/24/intro-to-computational-media-week-03/), [Sketch](https://editor.p5js.org/dylandawk/sketches/ByGbXoLKX) -- Collaborated  with Kensu-Ra. 
    *  Ellie Lin -- [Blog](http://ellielin.com/blog/2018/09/24/coding-week-3-interactive-pattern-design/), [Sketch](https://editor.p5js.org/Ellie_Lin/sketches/H1pUoyItm) -- worked with Jasper Wang
