@@ -72,7 +72,6 @@ A big part of learning at ITP is learning from each other. So share your work an
 
 #### Homework Link
    
-* NAME -- [my blog](http://blank), [my sketch](http://alpha.editor.p5js.org/projects/Hywk0Ews)
 * Alizarin Waissberg [my blog](http://zroob.com/tag/computational-media/), [my sketch](http://alpha.editor.p5js.org/projects/Hywk0Ews)
 * Daniel Otero [my blog](https://wp.nyu.edu/danielsendas/2018/09/19/week-2/), [my sketch](http://alpha.editor.p5js.org/projects/Hywk0Ews)
 * Joseph Baker [my blog](https://joesintergalacticshoestore.blogspot.com/2018/09/coding-is-better-with-friends.html), [my sketch](https://editor.p5js.org/jbakeroats/sketches/HJ61Z-wKQ)
@@ -86,6 +85,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Billy Bennett [my blog](http://blank), [my sketch](http://alpha.editor.p5js.org/projects/Hywk0Ews)
 * Elvin Xingyu Ou [my blog](https://www.elvinou.info/blog/categories/computational-media), [my sketch](https://editor.p5js.org/elvinou/sketches/rJ-Ks9Ltm)
 * Yuanyuan Wang [my blog](https://wp.nyu.edu/yuanyuanwang/2018/09/19/icm-week-2-a-hurried-ramen/), [my sketch](https://editor.p5js.org/YuanyuanWang/sketches/H1jwLPyt7)
+* Hunter Thompson [my blog](http://blank), [my sketch](http://alpha.editor.p5js.org/projects/Hywk0Ews)
 
 ***
 
