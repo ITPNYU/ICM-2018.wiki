@@ -82,7 +82,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Tsimafei Lobiak [my blog](https://wp.nyu.edu/tlobiak/2018/09/23/week-3-more-algorithmic-animation/), [my sketch](https://editor.p5js.org/Luxone/sketches/ryD2_8EK7), [collaboration with Tushar](https://editor.p5js.org/Luxone/sketches/HJOMMKxtX)
 * Tushar Goyal [my blog](http://blank), [my sketch](http://alpha.editor.p5js.org/projects/Hywk0Ews)
 * Billy Bennett [my blog](http://blank), [my sketch](http://alpha.editor.p5js.org/projects/Hywk0Ews)
-* Elvin Xingyu Ou [my blog](https://www.elvinou.info/blog/categories/computational-media), [my sketch](https://editor.p5js.org/full/B1wllacOms)
+* Elvin Xingyu Ou [my blog](https://www.elvinou.info/blog/categories/computational-media), [my sketch](https://editor.p5js.org/elvinou/sketches/rJ-Ks9Ltm)
 * Yuanyuan Wang [my blog](https://wp.nyu.edu/yuanyuanwang/2018/09/19/icm-week-2-a-hurried-ramen/), [my sketch](https://editor.p5js.org/YuanyuanWang/sketches/H1jwLPyt7)
 
 ***
