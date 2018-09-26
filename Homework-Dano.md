@@ -55,6 +55,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 #### Questions ([example questions](Example-Questions))
    * Your questions here.
    * Any recommended materials on getting started with 3D Drawings in p5? Could it be also useful to download the desktop version to work in 3D?, Timothy
+   * How do I draw an shape within an if statement that will continue to exist (and move) even if that if statement is no longer true? -Stefan
 
  
 #### Partners
