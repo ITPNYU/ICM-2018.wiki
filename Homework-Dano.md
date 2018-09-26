@@ -45,6 +45,7 @@ A big part of learning at ITP is learning from each other. So share your work an
          - `button.mousePressed(callback);`
          - `style()` -- low key intro to CSS
          - [CSS Reference](http://www.blooberry.com/indexdot/css/propindex/all.htm)
+     - [Dancing Sliders](https://editor.p5js.org/projects/Hk8firTC)
 
 
 * RUN CODE
