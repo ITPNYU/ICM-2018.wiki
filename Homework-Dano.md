@@ -71,7 +71,8 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Yuanyuan Wang Hunter
 
 #### Homework Link
-   
+* Hunter Thompson [my blog](http://blank), [my sketch](https://editor.p5js.org/eek/sketches/BkrsvPvYQ)
+* Billy Bennett [my blog](https://billybennett.tv/icm), [my sketch](https://editor.p5js.org/billythemusical/sketches/rkWWuSuFm), [tandom work w Elvin](http://google.com)
 * Alizarin Waissberg [my blog](http://zroob.com/tag/computational-media/), [my sketch](http://alpha.editor.p5js.org/projects/Hywk0Ews)
 * Daniel Otero [my blog](https://wp.nyu.edu/danielsendas/2018/09/19/week-2/), [my sketch](http://alpha.editor.p5js.org/projects/Hywk0Ews)
 * Joseph Baker [my blog](https://joesintergalacticshoestore.blogspot.com/2018/09/coding-is-better-with-friends.html), [my sketch](https://editor.p5js.org/jbakeroats/sketches/HJ61Z-wKQ)
@@ -82,10 +83,9 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Tianyi Xie [my blog](http://blank), [my sketch](http://alpha.editor.p5js.org/projects/Hywk0Ews)
 * Tsimafei Lobiak [my blog](https://wp.nyu.edu/tlobiak/2018/09/23/week-3-more-algorithmic-animation/), [my sketch](https://editor.p5js.org/Luxone/sketches/ryD2_8EK7), [collaboration with Tushar](https://editor.p5js.org/Luxone/sketches/HJOMMKxtX)
 * Tushar Goyal [my blog](https://wp.nyu.edu/tushargoyal/2018/09/26/algorithmic-compositions/), [my sketch](https://editor.p5js.org/asd0999/sketches/HkBLvnDtX)
-* Billy Bennett [my blog](https://billybennett.tv/icm), [my sketch](https://editor.p5js.org/billythemusical/sketches/rkWWuSuFm), [tandom work w Elvin](http://google.com)
 * Elvin Xingyu Ou [my blog](https://www.elvinou.info/blog/categories/computational-media), [my sketch](https://editor.p5js.org/elvinou/sketches/rJ-Ks9Ltm)
 * Yuanyuan Wang [my blog](https://wp.nyu.edu/yuanyuanwang/2018/09/19/icm-week-2-a-hurried-ramen/), [my sketch](https://editor.p5js.org/eek/sketches/BkrsvPvYQ)
-* Hunter Thompson [my blog](http://blank), [my sketch](https://editor.p5js.org/eek/sketches/BkrsvPvYQ)
+
 
 ***
 
