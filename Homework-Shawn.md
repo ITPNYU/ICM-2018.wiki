@@ -161,3 +161,4 @@ Create a sketch that includes (all of these):
 * Suzanne Li -- [my blog](https://medium.com/suzanne-blog/week-1-29dcab5da740), [my sketch](https://editor.p5js.org/sl7211/sketches/r1W_JcedX)
 * Gilad Dor -- [my blog](https://www.giladdor.com/itpblog/?category=ICM), [my sketch](https://editor.p5js.org/gdor/sketches/SkshGcxdX)
 * Jasper Wang -- [my blog](https://medium.com/rui-wang/prison-break-cb90c4c13dc0), [my sketch](https://editor.p5js.org/full/B1D2fqt_X)
+* Shiyu Chen -- [my blog](https://medium.com/shiyu-chen),[my sketch](https://editor.p5js.org/shiiiiiyu_chen/sketches/rkQ_OYuYX) Worked with Julia and Yuguang
