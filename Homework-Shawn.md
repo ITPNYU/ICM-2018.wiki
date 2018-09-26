@@ -45,6 +45,7 @@ A big part of learning at ITP is learning from each other. So share your work an
    * Khensu-Ra Love EL -- [Blog](https://itpkloveel.wordpress.com/category/itp/icm/), [Button](https://editor.p5js.org/Khensura25/sketches/ryZoK2LYX) -- Collaborated  with Dylan Dawkins. 
    *  Dylan Dawkins -- [Blog](https://dylandawkinsblog.wordpress.com/2018/09/24/intro-to-computational-media-week-03/), [Sketch](https://editor.p5js.org/dylandawk/sketches/ByGbXoLKX) -- Collaborated  with Kensu-Ra. 
    *  Ellie Lin -- [Blog](http://ellielin.com/blog/2018/09/24/coding-week-3-interactive-pattern-design/), [Sketch](https://editor.p5js.org/Ellie_Lin/sketches/H1pUoyItm) -- worked with Jasper Wang
+   *  S.J. -- [Sketch1](https://editor.p5js.org/sjzhang/sketches/HksmffdY7), [Sketch2](https://editor.p5js.org/sjzhang/sketches/BkNXzX_KX) -- worked with Manu
 ## Week 2
 
 * REVIEW
