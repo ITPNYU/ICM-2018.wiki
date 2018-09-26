@@ -84,8 +84,8 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Tushar Goyal [my blog](https://wp.nyu.edu/tushargoyal/2018/09/26/algorithmic-compositions/), [my sketch](https://editor.p5js.org/asd0999/sketches/HkBLvnDtX)
 * Billy Bennett [my blog](https://billybennett.tv/icm), [my sketch](https://editor.p5js.org/billythemusical/sketches/rkWWuSuFm), [tandom work w Elvin](http://google.com)
 * Elvin Xingyu Ou [my blog](https://www.elvinou.info/blog/categories/computational-media), [my sketch](https://editor.p5js.org/elvinou/sketches/rJ-Ks9Ltm)
-* Yuanyuan Wang [my blog](https://wp.nyu.edu/yuanyuanwang/2018/09/19/icm-week-2-a-hurried-ramen/), [my sketch](https://editor.p5js.org/eek/sketches/rkN4Fett7)
-* Hunter Thompson [my blog](http://blank), [my sketch](http://alpha.editor.p5js.org/projects/Hywk0Ews)
+* Yuanyuan Wang [my blog](https://wp.nyu.edu/yuanyuanwang/2018/09/19/icm-week-2-a-hurried-ramen/), [my sketch](https://editor.p5js.org/eek/sketches/BkrsvPvYQ)
+* Hunter Thompson [my blog](http://blank), [my sketch](https://editor.p5js.org/eek/sketches/BkrsvPvYQ)
 
 ***
 
