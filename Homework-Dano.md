@@ -36,7 +36,6 @@ A big part of learning at ITP is learning from each other. So share your work an
    * DOM STUFF
       - [All video tutorials](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6bI1SlcCRfLH79HZrFAtBvX)
       - [Tutorial: Beyond the Canvas, using p5.dom](https://github.com/processing/p5.js/wiki/Beyond-the-canvas)
-      - [Tutorial: Intro to HTML/CSS basics](https://github.com/processing/p5.js/wiki/Intro-to-HTML-and-CSS#css)
       - DOM elements - [p5.dom reference](http://p5js.org/reference/#/libraries/p5.dom)
          - `createP()`
          - `createButton()`
