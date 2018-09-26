@@ -79,7 +79,7 @@ A big part of learning at ITP is learning from each other. So share your work an
    * Manu Jain -- [Blog](https://wp.nyu.edu/manu/2018/09/26/circles/), [Sketch](https://editor.p5js.org/ManuJain/sketches/rkn_DkOYX) -- Collaborated with S.J.
    * Shiyu Chen -- [my blog](https://medium.com/shiyu-chen),[sketch](https://editor.p5js.org/viztopia/sketches/HJRdE-FKX) Worked with Julia and Yuguang
 * Suzanne Li -- [Blog](https://medium.com/suzanne-blog/week-3-of-icm-e038549c9a52),[Sketch](https://editor.p5js.org/sl7211/sketches/BJHqKCdK7) -- worked with Gilad
-* Gilad Dor --[Blog](), [Sketch](https://editor.p5js.org/gdor/sketches/Syrg1lDtQ) -- worked with Suzanne
+* Gilad Dor --[Blog](https://www.giladdor.com/itpblog/2018/9/21/icm-week-4), [Sketch](https://editor.p5js.org/gdor/sketches/Syrg1lDtQ) -- worked with Suzanne
  * Bilal Sehgol -- [Blog](http://104.248.57.65/jekyll/update/2018/09/26/icm-week-3.html),[Sketch](https://editor.p5js.org/bsehgol/sketches/S1EDtVuYQ) feat. great man Antonio
 
    
