@@ -204,7 +204,7 @@ Create a sketch that includes (all of these):
 
 * Jacky Chen [my blog](https://editor.p5js.org/full/ryGUNGxFX), [my sketch](https://editor.p5js.org/Jackycqm/sketches/ryGUNGxFX)
 * Stefan Skripak [my blog](https://www.stefanskripak.com/blog/2018/9/18/icm-week-2-vector-reticle), [my sketch](https://editor.p5js.org/sskripak/sketches/rk7nIZJFX)
-* Tanic Nakpresha [my blog](http://blank), [my sketch](https://editor.p5js.org/full/rJWPrbgFX)
+*Tanic Nakpresha  [my sketch]  https://editor.p5js.org/nicktanic/sketches/ByGiJ8uF7
 * Tianyi Xie [my blog](http://tianyix.hosting.nyu.edu/blog/icm/week-2-variables/), [my sketch](https://editor.p5js.org/Skylarkroam/sketches/SkoANV1tQ), [strugglings](https://editor.p5js.org/Skylarkroam/sketches/SJbHAZxYX)
 * Tsimafei Lobiak [my blog](https://wp.nyu.edu/tlobiak/2018/09/16/week-2-a-bit-of-animation/), [my sketch](https://editor.p5js.org/Luxone/sketches/rkiiKjcdm)
 * Tushar Goyal [my blog](https://wp.nyu.edu/tushargoyal/2018/09/18/p5-variables-and-animation/), [portrait improv](https://editor.p5js.org/asd0999/sketches/HJ41-Ssum), [my sketch](), [game](https://editor.p5js.org/asd0999/sketches/r16GMf5dQ)
