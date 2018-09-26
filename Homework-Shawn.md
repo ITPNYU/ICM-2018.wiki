@@ -46,6 +46,8 @@ A big part of learning at ITP is learning from each other. So share your work an
    *  Dylan Dawkins -- [Blog](https://dylandawkinsblog.wordpress.com/2018/09/24/intro-to-computational-media-week-03/), [Sketch](https://editor.p5js.org/dylandawk/sketches/ByGbXoLKX) -- Collaborated  with Kensu-Ra. 
    *  Ellie Lin -- [Blog](http://ellielin.com/blog/2018/09/24/coding-week-3-interactive-pattern-design/), [Sketch](https://editor.p5js.org/Ellie_Lin/sketches/H1pUoyItm) -- worked with Jasper Wang
    *  S.J. -- [Sketch1](https://editor.p5js.org/sjzhang/sketches/HksmffdY7), [Sketch2](https://editor.p5js.org/sjzhang/sketches/BkNXzX_KX) -- worked with Manu
+   * Shiyu Chen -- [my blog](https://medium.com/shiyu-chen),[my sketch](https://editor.p5js.org/shiiiiiyu_chen/sketches/rkQ_OYuYX) Worked with Julia and Yuguang
+   
 ## Week 2
 
 * REVIEW
@@ -161,4 +163,3 @@ Create a sketch that includes (all of these):
 * Suzanne Li -- [my blog](https://medium.com/suzanne-blog/week-1-29dcab5da740), [my sketch](https://editor.p5js.org/sl7211/sketches/r1W_JcedX)
 * Gilad Dor -- [my blog](https://www.giladdor.com/itpblog/?category=ICM), [my sketch](https://editor.p5js.org/gdor/sketches/SkshGcxdX)
 * Jasper Wang -- [my blog](https://medium.com/rui-wang/prison-break-cb90c4c13dc0), [my sketch](https://editor.p5js.org/full/B1D2fqt_X)
-* Shiyu Chen -- [my blog](https://medium.com/shiyu-chen),[my sketch](https://editor.p5js.org/shiiiiiyu_chen/sketches/rkQ_OYuYX) Worked with Julia and Yuguang
