@@ -46,8 +46,10 @@ A big part of learning at ITP is learning from each other. So share your work an
    *  Dylan Dawkins -- [Blog](https://dylandawkinsblog.wordpress.com/2018/09/24/intro-to-computational-media-week-03/), [Sketch](https://editor.p5js.org/dylandawk/sketches/ByGbXoLKX) -- Collaborated  with Kensu-Ra. 
    *  Ellie Lin -- [Blog](http://ellielin.com/blog/2018/09/24/coding-week-3-interactive-pattern-design/), [Sketch](https://editor.p5js.org/Ellie_Lin/sketches/H1pUoyItm) -- worked with Jasper Wang
    *  S.J. -- [Sketch1](https://editor.p5js.org/sjzhang/sketches/HksmffdY7), [Sketch2](https://editor.p5js.org/sjzhang/sketches/BkNXzX_KX) -- worked with Manu
+   * Manu Jain -- [blog](https://wp.nyu.edu/manu/2018/09/26/circles/), [sketch](https://editor.p5js.org/ManuJain/sketches/rkn_DkOYX) -- worked with S.J.
    * Shiyu Chen -- [my blog](https://medium.com/shiyu-chen),[sketch](https://editor.p5js.org/shiiiiiyu_chen/sketches/rkQ_OYuYX) Worked with Julia and Yuguang
  * Bilal Sehgol -- [Blog](http://104.248.57.65/jekyll/update/2018/09/26/icm-week-3.html),[Sketch](https://editor.p5js.org/bsehgol/sketches/S1EDtVuYQ) feat. great man Antonio
+
    
 ## Week 2
 
