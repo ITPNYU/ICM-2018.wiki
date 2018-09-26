@@ -75,7 +75,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 #### Homework Link
 * Hunter Thompson [my blog](http://blank), [my sketch](https://editor.p5js.org/eek/sketches/BkrsvPvYQ)
 * Billy Bennett [my blog](https://billybennett.tv/icm), [my sketch](https://editor.p5js.org/billythemusical/sketches/rkWWuSuFm), [tandom work w Elvin](http://google.com)
-* Daniel Otero [my blog](https://wp.nyu.edu/danielsendas/2018/09/19/week-2/), [my sketch](https://editor.p5js.org/AlizarinZ/sketches/BkoGASKFX)
+* Daniel Otero [my blog](), [my sketch](https://editor.p5js.org/AlizarinZ/sketches/BkoGASKFX)
 * Joseph Baker [my blog](https://joesintergalacticshoestore.blogspot.com/2018/09/coding-is-better-with-friends.html), [my sketch](https://editor.p5js.org/jbakeroats/sketches/HJ61Z-wKQ)
 * MaryAnn Talavera [my blog](https://maryanntalavera.wordpress.com/2018/09/26/making-an-ocean-week-2-3/), [my sketch](https://editor.p5js.org/maryannt/sketches/r1JyZgvFm)
 * Jacky Chen [my blog](https://editor.p5js.org/Jackycqm/sketches/rJmGaSYFX), [my sketch](http://alpha.editor.p5js.org/projects/Hywk0Ews)
