@@ -74,7 +74,6 @@ A big part of learning at ITP is learning from each other. So share your work an
 #### Homework Link
 * Hunter Thompson [my blog](http://blank), [my sketch](https://editor.p5js.org/eek/sketches/BkrsvPvYQ)
 * Billy Bennett [my blog](https://billybennett.tv/icm), [my sketch](https://editor.p5js.org/billythemusical/sketches/rkWWuSuFm), [tandom work w Elvin](http://google.com)
-* Alizarin Waissberg [my blog](http://zroob.com/tag/computational-media/), [my sketch](http://alpha.editor.p5js.org/projects/Hywk0Ews)
 * Daniel Otero [my blog](https://wp.nyu.edu/danielsendas/2018/09/19/week-2/), [my sketch](http://alpha.editor.p5js.org/projects/Hywk0Ews)
 * Joseph Baker [my blog](https://joesintergalacticshoestore.blogspot.com/2018/09/coding-is-better-with-friends.html), [my sketch](https://editor.p5js.org/jbakeroats/sketches/HJ61Z-wKQ)
 * MaryAnn Talavera [my blog](https://maryanntalavera.wordpress.com/2018/09/26/making-an-ocean-week-2-3/), [my sketch](https://editor.p5js.org/maryannt/sketches/r1JyZgvFm)
@@ -86,6 +85,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Tushar Goyal [my blog](https://wp.nyu.edu/tushargoyal/2018/09/26/algorithmic-compositions/), [my sketch](https://editor.p5js.org/asd0999/sketches/HkBLvnDtX)
 * Elvin Xingyu Ou [my blog](https://www.elvinou.info/blog/categories/computational-media), [my sketch](https://editor.p5js.org/elvinou/sketches/rJ-Ks9Ltm)
 * Yuanyuan Wang [my blog](https://wp.nyu.edu/yuanyuanwang/2018/09/19/icm-week-2-a-hurried-ramen/), [my sketch](https://editor.p5js.org/eek/sketches/BkrsvPvYQ)
+* Alizarin Waissberg [my blog](http://zroob.com/tag/computational-media/), [my sketch](http://alpha.editor.p5js.org/projects/Hywk0Ews)
 
 
 ***
