@@ -153,8 +153,6 @@ Allison's notes:
 * [Arrays and objects](http://creative-coding.decontextualize.com/arrays-and-objects/)
 * [Functions](http://creative-coding.decontextualize.com/functions-continued/)
 
-From Shiffman: Videos TK
-
 ### Assignment
 
 Re-work an existing assignment, using functions to compartmentalize your code. Write at least one function that takes parameters and one function that has a return value. If your existing assignments already make use of functions, or if you don't want to build on existing work, feel free to make a new experiment from scratch. Goals and things to try:
@@ -167,10 +165,15 @@ Re-work an existing assignment, using functions to compartmentalize your code. W
 
 ### Read and watch for next week
 
-Nothing required, read or watch what you find most helpful. Suggestions: 
+* [Videos 6.1-6.3, 7.1-7.7, 16.4](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA)
+* Getting Started with p5.js chapters 10-11
 
-* Videos 6.1 through 6.11
-* Getting Started with p5.js chapters 9-10 (see e-mail re: PDF)
+Examples:
+
+* [New object syntax](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Classes)
+* [Video Examples for Objects and Arrays](https://github.com/CodingRainbow/Rainbow-Code/tree/master/p5.js)
+* [Getting Started with p5.js Chapters 10-11](https://github.com/lmccart/gswp5.js-code)
+* [Learning Processing examples Chapters 8-9](https://github.com/shiffman/LearningProcessing-p5.js)
 
 ## Week 5: Objects and arrays
 
