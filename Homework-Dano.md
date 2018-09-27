@@ -48,7 +48,25 @@ A big part of learning at ITP is learning from each other. So share your work an
 
 #### Homework Links
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
-Tanic Nakpresha  https://editor.p5js.org/nicktanic/sketches/ByGiJ8uF7
+* Hunter Thompson [my blog](http://blank), [my sketch](https://)
+* Billy Bennett [my blog](https://), [my sketch](https://)
+* Daniel Otero [my blog](), [my sketch]()
+* Joseph Baker [my blog](), [my sketch](https://)
+* MaryAnn Talavera [my blog](https://), [my sketch](https://)
+* Jacky Chen [my blog](https://), [my sketch](http://)
+* Stefan Skripak [my blog](https://), [my sketch](https://)
+* Tanic Nakpresha [my blog](http://b), [my sketch](http://)
+* Tianyi Xie [my blog](http://), [my sketch](https://)
+* Tsimafei Lobiak [my blog](https://), [my sketch](https://)
+* Tushar Goyal [my blog](https:///), [my sketch](https://)
+* Elvin Xingyu Ou [my blog](https://), [my sketch](https://)
+* Yuanyuan Wang [my blog](https://), [my sketch](https://)
+* Alizarin Waissberg [my blog](http://), [my sketch](https://)
+
+
+
+
+
 ***
 
 
