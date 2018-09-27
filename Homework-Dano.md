@@ -20,9 +20,9 @@ A big part of learning at ITP is learning from each other. So share your work an
 
 ## Week 4
 * RESOURCES FROM CLASS:
-   * [Grid](https://editor.p5js.org/mimi/sketches/Bkwdw-_FQ)
-   * [bounce](https://editor.p5js.org/mimi/sketches/BkAS_WOY7)
-   * [Ball](https://editor.p5js.org/mimi/sketches/S1xHAg_FQ)
+   * [Self Moving Slider](https://editor.p5js.org/)
+   * [Bounce With Reused Functions](https://editor.p5js.org/dano/sketches/SJ8py9cK7)
+   
 
 * TEST YOURSELF
    - Complete the [Quiz](https://docs.google.com/document/d/1JC2fFSox_e7cJTHsZvdkqBueQDRW0lsc6ULarTktC2M/edit?usp=sharing)
