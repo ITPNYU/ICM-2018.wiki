@@ -58,7 +58,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Stefan Skripak [my blog](https://), [my sketch](https://)
 * Tanic Nakpresha [my blog](http://b), [my sketch](http://)
 * Tianyi Xie [my blog](http://), [my sketch](https://)
-* Tsimafei Lobiak [my blog](https://), [my sketch](https://)
+* Tsimafei Lobiak [my blog](https://wp.nyu.edu/tlobiak/2018/09/30/week-4-clean-coding-and-a-bit-of-experimenting/), [my sketch](https://editor.p5js.org/Luxone/sketches/ryD2_8EK7)
 * Tushar Goyal [my blog](https:///), [my sketch](https://)
 * Elvin Xingyu Ou [my blog](https://), [my sketch](https://)
 * Yuanyuan Wang [my blog](https://), [my sketch](https://)
