@@ -39,6 +39,8 @@ A big part of learning at ITP is learning from each other. So share your work an
 
 #### Homework Links
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
+   * Lillian -- [Blog Post](https://wp.nyu.edu/lillianritchie/2018/09/30/icm-week-4-reorganizing-code/), [Working Sketch](https://editor.p5js.org/lillianr/sketches/H1INh4Td7), [Broken Sketch](https://editor.p5js.org/lillianr/sketches/BJW-FcWtQ)
+
 
 ## Week 3
 * RESOURCES FROM CLASS:
