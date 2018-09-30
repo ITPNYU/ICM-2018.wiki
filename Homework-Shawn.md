@@ -66,8 +66,7 @@ A big part of learning at ITP is learning from each other. So share your work an
    - [Learning Processing examples ported to p5.js Chapters 7-8](https://github.com/shiffman/LearningProcessing-p5.js)
 
 #### Questions ([example questions](Example-Questions))
-   * Your questions here.
- 
+   * I still don't understand boolean conditions fully. I found this: http://www.lukefabish.com/javascript-if-then-else/. But would like more practice using "if" statements. Is there another way to understand them? -Suzanne Li
 #### Homework Links
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
    * Veronica Alfaro -- [Blog](https://www.veronica-alfaro.com/blog/2018/9/23/week-3-slider), [Sketch 1](https://editor.p5js.org/veroalfaro/sketches/SyGRslQtm), [Sketch 2](https://editor.p5js.org/veroalfaro/sketches/rJxsQAXetX) -- worked on the slider and the grid with Casey M Conchinha.
