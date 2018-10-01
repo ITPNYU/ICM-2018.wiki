@@ -247,6 +247,7 @@ Create a sketch that includes (all of these):
 
 ## Week 5
 ### RESOURCES FROM CLASS
+   * [Week 5 in the Syllabus](https://github.com/ITPNYU/ICM-2018/blob/master/weeks/05_objects.md)
    * Arrays in JavaScript | [Documentation](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array)
 
 ### TEST YOURSELF
