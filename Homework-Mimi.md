@@ -249,7 +249,7 @@ Create a sketch that includes (all of these):
 ### RESOURCES FROM CLASS
 
 ### TEST YOURSELF
-   * Complete the [Quiz](https://docs.google.com/document/d/1sXaY15zeynh_xmoIZFTVmNayjI3IagvUubSIClQ6VVg/edit)
+   * Complete the [Quiz](https://docs.google.com/document/d/181V3jSRS3abfbzatzaVajpLNSmg1lRL5i_ed6qu8SJc/edit?usp=sharing)
 
 ### DO: 
    * Design a sketch in an object-oriented fashion. Follow these steps and see how far you get (even just doing the first couple steps is ok!)
@@ -287,7 +287,7 @@ function draw() {
       * [CSS Reference](http://www.blooberry.com/indexdot/css/propindex/all.htm)
 
 ### Examples
-   * [Video Examples for 8.1-8.16](https://github.com/CodingRainbow/Rainbow-Code/tree/master/p5.js)
+   * [Video Examples for 8.1-8.16](https://github.com/CodingRainbow/Rainbow-Code/tree/master/p5.js) - Focus on videos 8.1-8.9.
    * [Getting Started with p5.js Chapters 13_05 + 13_06](https://github.com/lmccart/gswp5.js-code/tree/master/13_Extend)
 
 #### Questions ([example questions](Example-Questions))
