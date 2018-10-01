@@ -279,7 +279,7 @@ function draw() {
 ```
 
 ### READ / WATCH
-   * [Videos 8.1-8.16](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6bI1SlcCRfLH79HZrFAtBvX)
+   * [Videos 8.1-8.16](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6bI1SlcCRfLH79HZrFAtBvX) - Focus on videos 8.1-8.9.
    * p5.dom section of Chapter 13 in Getting Started with P5.js
    * Additional Resources
       * [Tutorial: Beyond the Canvas in P5](https://github.com/processing/p5.js/wiki/Beyond-the-canvas)
@@ -287,7 +287,7 @@ function draw() {
       * [CSS Reference](http://www.blooberry.com/indexdot/css/propindex/all.htm)
 
 ### Examples
-   * [Video Examples for 8.1-8.16](https://github.com/CodingRainbow/Rainbow-Code/tree/master/p5.js) - Focus on videos 8.1-8.9.
+   * [Video Examples are actually labeled 7.1 to 7.14](https://github.com/CodingRainbow/Rainbow-Code/tree/master/p5.js)
    * [Getting Started with p5.js Chapters 13_05 + 13_06](https://github.com/lmccart/gswp5.js-code/tree/master/13_Extend)
 
 #### Questions ([example questions](Example-Questions))
