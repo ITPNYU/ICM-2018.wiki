@@ -36,7 +36,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 
 #### Homework Links
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
-   * Maya - [Blog](https://www.mayapruitt.com/icm/2018/10/1/week-four-reorganizing-code), [Sketch] (https://editor.p5js.org/mpruitt/sketches/S1KTNJx57)
+   * Maya - [Blog](https://www.mayapruitt.com/icm/2018/10/1/week-four-reorganizing-code),[Sketch](https://editor.p5js.org/mpruitt/sketches/S1KTNJx57)
    * Olivia
    * Nun -- [Clean & Organized Codes (I Think)](https://hellonun.blog/2018/10/01/re-organizing-codes-object-oriented-programming/), [Sketch](https://editor.p5js.org/nt1475@nyu.edu/sketches/SkSSGc0F7)
    * Noah
