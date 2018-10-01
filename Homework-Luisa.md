@@ -42,7 +42,7 @@ A big part of learning at ITP is learning from each other. So share your work an
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
    * Lillian -- [Blog Post](https://wp.nyu.edu/lillianritchie/2018/09/30/icm-week-4-reorganizing-code/), [Working Sketch](https://editor.p5js.org/lillianr/sketches/H1INh4Td7), [Broken Sketch](https://editor.p5js.org/lillianr/sketches/BJW-FcWtQ)
    * Anna -- [Blog Post](https://wp.nyu.edu/annagudnason/2018/10/01/icm-using-functions-and-loops/), [Sketch](https://editor.p5js.org/full/r1I-vqAFm)
-   * Eva -- [Blog Post](https://www.evaphilips.com/intro-to-computational-media/2018/9/28/week-4-grid-pattern-animation). [Sketch](https://editor.p5js.org/evapphilips/sketches/HJY8IWuYX)
+   * Eva -- [Blog Post](https://www.evaphilips.com/intro-to-computational-media/2018/9/28/week-4-grid-pattern-animation), [Sketch](https://editor.p5js.org/evapphilips/sketches/HJY8IWuYX)
 
 
 ## Week 3
