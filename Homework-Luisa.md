@@ -44,7 +44,7 @@ A big part of learning at ITP is learning from each other. So share your work an
    * Anna -- [Blog Post](https://wp.nyu.edu/annagudnason/2018/10/01/icm-using-functions-and-loops/), [Sketch](https://editor.p5js.org/full/r1I-vqAFm)
    * Eva -- [Blog Post](https://www.evaphilips.com/intro-to-computational-media/2018/9/28/week-4-grid-pattern-animation), [Sketch](https://editor.p5js.org/evapphilips/sketches/HJY8IWuYX)
    * Ada -- [Blog Post](https://adajiang930018795.wordpress.com/2018/10/01/w4-wave-sketch/), [sketch](https://editor.p5js.org/ada10086/sketches/rJIWWa1qQ), [interact](https://editor.p5js.org/full/rJIWWa1qQ)
-   * Emily Lin -- [Blog Post](https://emilylinprocess.blog/2018/09/28/icm-wk-4-functions/), [sketch](https://editor.p5js.org/elinsterz/sketches/rkzj_z1qm), [sketch in progress](https://editor.p5js.org/elinsterz/sketches/rJceunk5X)
+   * Emily -- [Blog Post](https://emilylinprocess.blog/2018/09/28/icm-wk-4-functions/), [sketch](https://editor.p5js.org/elinsterz/sketches/rkzj_z1qm), [sketch in progress](https://editor.p5js.org/elinsterz/sketches/rJceunk5X)
 
 
 ## Week 3
