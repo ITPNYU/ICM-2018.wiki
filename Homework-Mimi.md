@@ -247,6 +247,7 @@ Create a sketch that includes (all of these):
 
 ## Week 5
 ### RESOURCES FROM CLASS
+   * Arrays in JavaScript | [Documentation](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array)
 
 ### TEST YOURSELF
    * Complete the [Quiz](https://docs.google.com/document/d/181V3jSRS3abfbzatzaVajpLNSmg1lRL5i_ed6qu8SJc/edit?usp=sharing)
