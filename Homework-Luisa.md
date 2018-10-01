@@ -35,8 +35,7 @@ A big part of learning at ITP is learning from each other. So share your work an
    * Your question here.
    * On some of the newer coding train videos he started using Atom instead of the p5.js web editor. I'm thinking about switching over to re-organize my code this week. Has anyone else used Atom? Is it worthwhile? Are there good tutorials? - Topher
    * what is the difference of creating an object with Class myObject{} vs creating an object with function myObject{}? - Ada
-   * How can I have many objects that are draggable independently from one another? I tried to create a version of this with multiple objects, but they all ended up dragging together. 
-Reference: https://github.com/ITPNYU/ICM-2015/blob/master/03_interaction/GUI/draggable/sketch.js - Emily
+   * How can I have many objects that are draggable independently from one another? Tried to create a version of this code: https://github.com/ITPNYU/ICM-2015/blob/master/03_interaction/GUI/draggable/sketch.js , but with multiple objects. However, they ended up dragging/moving all together. - Emily
 
 
 #### Homework Links
