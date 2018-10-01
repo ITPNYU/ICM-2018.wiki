@@ -47,7 +47,7 @@ A big part of learning at ITP is learning from each other. So share your work an
    * Emily -- [Blog Post](https://emilylinprocess.blog/2018/09/28/icm-wk-4-functions/), [sketch](https://editor.p5js.org/elinsterz/sketches/rkzj_z1qm), [sketch in progress](https://editor.p5js.org/elinsterz/sketches/rJceunk5X)
   * Topher -- [Class Sliders Sketch](https://editor.p5js.org/topherbb/sketches/B1Qz07ecQ), [Rainbow Balls Sketch](https://editor.p5js.org/topherbb/sketches/S1l3RXeq7)
   * Lydia -- [Blog Post](https://lydiapjessup.tumblr.com/post/178649466615/icm-week-4-hw-restructuring-code), 
- [Sketch](https://editor.p5js.org/lpj234@nyu.edu/sketches/HJvF5d6Km) -- any other comments
+ [Sketch](https://editor.p5js.org/lpj234@nyu.edu/sketches/HJvF5d6Km) 
 
 ## Week 3
 * RESOURCES FROM CLASS:
