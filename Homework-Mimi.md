@@ -36,7 +36,23 @@ A big part of learning at ITP is learning from each other. So share your work an
 
 #### Homework Links
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
-* Nun -- [Clean & Organized Codes (I Think)] (https://hellonun.blog/2018/10/01/re-organizing-codes-object-oriented-programming/), [Sketch](https://editor.p5js.org/nt1475@nyu.edu/sketches/SkSSGc0F7)
+   * Maya
+   * Olivia
+   * Nun -- [Clean & Organized Codes (I Think)](https://hellonun.blog/2018/10/01/re-organizing-codes-object-oriented-programming/), [Sketch](https://editor.p5js.org/nt1475@nyu.edu/sketches/SkSSGc0F7)
+   * Noah
+   * Chenyu
+   * Morgan
+   * Nianqi
+   * Zhe
+   * Clareese
+   * Yunze
+   * Bora
+   * Jenny
+   * Ashley
+   * Su
+   * Abi
+   * Wenjing
+   * Helen
 ***
 
 ## Week 3
