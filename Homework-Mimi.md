@@ -287,7 +287,6 @@ function draw() {
       * [CSS Reference](http://www.blooberry.com/indexdot/css/propindex/all.htm)
 
 ### Examples
-   * [Week 5 Examples](https://github.com/ITPNYU/ICM-2018/blob/master/weeks/06_dom.md)
    * [Video Examples for 8.1-8.16](https://github.com/CodingRainbow/Rainbow-Code/tree/master/p5.js) - Focus on videos 8.1-8.9.
    * [Getting Started with p5.js Chapters 13_05 + 13_06](https://github.com/lmccart/gswp5.js-code/tree/master/13_Extend)
 
