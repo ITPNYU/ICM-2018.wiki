@@ -42,6 +42,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 #### Homework Links
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
    *  Ellie Lin -- [Blog](https://ellielin.com/blog/2018/09/30/coding-week-4-shooting-game/), [Sketch](https://editor.p5js.org/Ellie_Lin/sketches/rJVVSuTt7)
+  * Julia Rich -- [sketch](https://editor.p5js.org/juliarichdotcom/sketches/SyosmLFtX), [blog](https://juliarichdotcom.tumblr.com/post/178642670432/icm-week-4)
 ## Week 3
 * EXAMPLES FROM CLASS:
   * [===](https://editor.p5js.org/shawn/sketches/H1k2ngxYQ)
