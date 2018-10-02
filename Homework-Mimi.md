@@ -251,7 +251,7 @@ Create a sketch that includes (all of these):
 ### RESOURCES FROM CLASS
    * [Week 5 in the Syllabus](https://github.com/ITPNYU/ICM-2018/blob/master/weeks/05_objects.md)
    * Arrays in JavaScript | [Documentation](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array)
-   * Examples TBD
+   * [balls that can sense](https://editor.p5js.org/mimi/sketches/SkfhdQZ57)
 
 ### TEST YOURSELF
    * Complete the [Quiz](https://docs.google.com/document/d/181V3jSRS3abfbzatzaVajpLNSmg1lRL5i_ed6qu8SJc/edit?usp=sharing)
