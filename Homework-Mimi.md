@@ -32,7 +32,7 @@ A big part of learning at ITP is learning from each other. So share your work an
    - [Learning Processing examples Chapters 8-9](https://github.com/shiffman/LearningProcessing-p5.js)
 
 #### Questions ([example questions](Example-Questions))
-   * How do you embed a function into an object? - Jenny
+   * How do you embed a function into an object? (I don't quite understand the meaning of it) - Jenny
 
 #### Homework Links
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
