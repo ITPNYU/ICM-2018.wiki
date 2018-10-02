@@ -46,6 +46,7 @@ function draw() {
 ### READ / WATCH
    * [Videos 8.1-8.16](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6bI1SlcCRfLH79HZrFAtBvX) - Focus on videos 8.1-8.9.
    * p5.dom section of Chapter 13 in Getting Started with P5.js
+   * [Serial Communication Lab](https://itp.nyu.edu/physcomp/labs/labs-serial-communication/lab-serial-input-to-the-p5-js-ide/)
    * Additional Resources
       * [Intro to HTML](https://developer.mozilla.org/en-US/docs/Learn/HTML/Introduction_to_HTML/Getting_started)
       * [Intro to CSS](https://developer.mozilla.org/en-US/docs/Learn/Getting_started_with_the_web/CSS_basics)
