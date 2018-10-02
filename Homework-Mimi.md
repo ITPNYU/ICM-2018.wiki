@@ -43,7 +43,7 @@ A big part of learning at ITP is learning from each other. So share your work an
    * Chenyu
    * Morgan -- [Blog Post](https://www.morganmueller.com/itp-blog/2018/10/1/reimagining-john-whitney), [Sketch](https://editor.p5js.org/morgan.muellerb@gmail.com/sketches/Syvi7j15Q)
    * Nianqi
-   * Zhe
+   * Zhe --[Blog Post](https://wp.nyu.edu/zw2043/2018/10/02/dimsum-neon/), [Sketch with Nianqi](https://editor.p5js.org/zw2043/sketches/r1Qmnf197)
    * Clareese
    * Yunze
    * Bora
