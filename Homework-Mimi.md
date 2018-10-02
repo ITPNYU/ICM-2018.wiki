@@ -44,7 +44,7 @@ A big part of learning at ITP is learning from each other. So share your work an
    * Morgan -- [Blog Post](https://www.morganmueller.com/itp-blog/2018/10/1/reimagining-john-whitney), [Sketch](https://editor.p5js.org/morgan.muellerb@gmail.com/sketches/Syvi7j15Q)
    * Nianqi -- [Blog Post]( http://wp.nyu.edu/nianqi/2018/10/02/w4-cantonese-neon/ ), [Sketch with Zhe](https://editor.p5js.org/Nianqi0802/sketches/SJKkUYatX)
    * Zhe --[Blog Post](https://wp.nyu.edu/zw2043/2018/10/02/dimsum-neon/), [Sketch with Nianqi](https://editor.p5js.org/zw2043/sketches/r1Qmnf197)
-   * Clareese
+   * Clareese -- [Blog Post] (https://clareesehillnyuitp.tumblr.com/post/178666350124/week-5-learning-slowly) [Sketch] (https://editor.p5js.org/cgh219@nyu.edu/sketches/SJAu3-g97)
    * Yunze --[Blog Post](https://wp.nyu.edu/yunze/2018/10/02/icm-blog-4/), [Sketch](https://editor.p5js.org/Yunze/sketches/Hkdh5kx57)
    * Bora -- [Circular Motion & Assignment 4](https://github.com/aydintugbora/itp_icm_blog/wiki/Circular-Motion-&-Assignment-4), [Sketch](https://editor.p5js.org/bora.aydintug@gmail.com/sketches/SJtp_Lec7)
    * Jenny -- [Blog Post](https://www.jenny-lin.com/blog-1/creative-clock), [Sketch](https://editor.p5js.org/wcl341@nyu.edu/sketches/HJbxNfg97)
