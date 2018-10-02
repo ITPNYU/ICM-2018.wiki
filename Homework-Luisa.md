@@ -110,6 +110,7 @@ function draw() {
  [Sketch](https://editor.p5js.org/chenj232/sketches/SJIwaJlq7) 
 * Winnie -- [Blog Post](http://www.winnieyoe.com/icm/icm-week-4), [Sketch](https://editor.p5js.org/wwy203@nyu.edu/sketches/rylGixjtX)
 * Hannah -- [blog](https://www.hannahtardie.com/itp/icmblog/2018/10/1/week-4-assignment-functions), [sketch](https://editor.p5js.org/hannahtardie/sketches/Hy1LNccYQ)
+* Sid -- [bloh]() , [sketch](https://editor.p5js.org/sidchou/sketches/SyFjanPF7)
 
 
 ## Week 3
