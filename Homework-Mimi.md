@@ -54,7 +54,7 @@ A big part of learning at ITP is learning from each other. So share your work an
    * Su--[Blog Post](https://medium.com/@sh5304/icm-week-4-992a85fbb77f), [Sketch](https://editor.p5js.org/sh5304@nyu.edu/sketches/SJSrEigq7)
    * Abi -- [Blog Post](https://abimunozr.tumblr.com/post/178657475707/w4-objects-and-classes-attempt-1), [Sketch](https://editor.p5js.org/abimunoz/sketches/S18bJtl5Q)
    * Wenjing -- [Blog Post](https://jingdezign.wordpress.com/2018/10/02/wk4-icm/), [Sketch](https://editor.p5js.org/yt1559@nyu.edu/sketches/HJ-P1Ie57)
-   * Helen
+   * Helen -- [Blog Post](http://helentang.hosting.nyu.edu/intro-to-comp-media/week-04-icm-pizza/)[Sketch](https://editor.p5js.org/yt1559@nyu.edu/sketches/HJ-P1Ie57)
 ***
 
 ## Week 3
