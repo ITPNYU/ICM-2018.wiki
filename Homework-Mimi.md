@@ -41,7 +41,7 @@ A big part of learning at ITP is learning from each other. So share your work an
    * Nun -- [Clean & Organized Codes (I Think)](https://hellonun.blog/2018/10/01/re-organizing-codes-object-oriented-programming/), [Sketch](https://editor.p5js.org/nt1475@nyu.edu/sketches/SkSSGc0F7)
    * Noah
    * Chenyu
-   * Morgan
+   * Morgan -- [Blog Post](https://www.morganmueller.com/itp-blog/2018/10/1/reimagining-john-whitney), [Sketch](https://editor.p5js.org/morgan.muellerb@gmail.com/sketches/Syvi7j15Q)
    * Nianqi
    * Zhe
    * Clareese
