@@ -46,7 +46,7 @@ A big part of learning at ITP is learning from each other. So share your work an
    * Zhe --[Blog Post](https://wp.nyu.edu/zw2043/2018/10/02/dimsum-neon/), [Sketch with Nianqi](https://editor.p5js.org/zw2043/sketches/r1Qmnf197)
    * Clareese
    * Yunze
-   * Bora
+   * Bora -- [Circular Motion & Assignment 4](https://github.com/aydintugbora/itp_icm_blog/wiki/Circular-Motion-&-Assignment-4), [Sketch](https://editor.p5js.org/bora.aydintug@gmail.com/sketches/SJtp_Lec7)
    * Jenny
    * Ashley
    * Su
