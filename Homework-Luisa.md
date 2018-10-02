@@ -49,6 +49,8 @@ A big part of learning at ITP is learning from each other. So share your work an
   * Lydia -- [Blog Post](https://lydiapjessup.tumblr.com/post/178649466615/icm-week-4-hw-restructuring-code), 
  [Sketch](https://editor.p5js.org/lpj234@nyu.edu/sketches/HJvF5d6Km) 
 * Dana -- [Keyboard Graphics](https://editor.p5js.org/danaelkis/sketches/H19SJTyqQ)
+  * Carol -- [Blog Post](https://wp.nyu.edu/jingjiechen/2018/10/02/icm-week-4/), 
+ [Sketch](https://editor.p5js.org/chenj232/sketches/SJIwaJlq7) 
 
 ## Week 3
 * RESOURCES FROM CLASS:
