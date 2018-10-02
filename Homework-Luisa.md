@@ -5,6 +5,63 @@ A big part of learning at ITP is learning from each other. So share your work an
 2. Contribute a question.
 3. Post documentation in the form of a blog post.  Ideally something visual, some written thoughts, and code.  If you are struggling with your sketch and can't get things to work, you should feel free to put your energy into writing about what didn't work (and vent any frustrations!).
 
+## Week 5
+### RESOURCES FROM CLASS
+   * [Week 5 in the Syllabus](https://github.com/ITPNYU/ICM-2018/blob/master/weeks/05_objects.md)
+   * Arrays in JavaScript | [Documentation](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array)
+   * Examples TBD
+
+### TEST YOURSELF
+   * Complete the [Quiz](https://docs.google.com/document/d/1UB2BVzYUAGCP-YRMrZpHHduYSqkV1jSfj3GDDNj8b6g/edit)
+
+### DO: 
+   * Design a sketch in an object-oriented fashion. Follow these steps and see how far you get (even just doing the first couple steps is ok!)
+      1. Make one single object with just variables.
+      1. Put one or more functions in the object.
+      1. Try manually making two objects.
+      1. Duplicate the object using an array and make as many as you like!
+   * If you are already working with classes/objects and arrays:
+      1. Re-organize / break-down your classes into the "smallest functional units" possible.
+      1. Try different ways to have your objects "communicate" with each other in some way.
+   * In the end the goal is to have code in `draw()` that only makes calls to objects.  Something like:
+
+```javascript
+function draw() {
+  background(0);
+  
+  // A single object
+  apple.chop();
+  // Another object
+  orange.peel();
+  
+  // Calling a function on all of the objects in an array
+  for (var i = 0; i < grapes.length; i++) {
+    grapes[i].pluck();
+  }
+}
+```
+
+### READ / WATCH
+   * [Videos 8.1-8.16](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6bI1SlcCRfLH79HZrFAtBvX) - Focus on videos 8.1-8.9.
+   * p5.dom section of Chapter 13 in Getting Started with P5.js
+   * Additional Resources
+      * [Intro to HTML](https://developer.mozilla.org/en-US/docs/Learn/HTML/Introduction_to_HTML/Getting_started)
+      * [Intro to CSS](https://developer.mozilla.org/en-US/docs/Learn/Getting_started_with_the_web/CSS_basics)
+      * [Tutorial: Beyond the Canvas in P5](https://github.com/processing/p5.js/wiki/Beyond-the-canvas)
+      * [p5.js DOM Reference](http://p5js.org/reference/#/libraries/p5.dom)
+      * [CSS Reference](http://www.blooberry.com/indexdot/css/propindex/all.htm)
+
+### Examples
+   * [Video Examples are actually labeled 7.1 to 7.14](https://github.com/CodingRainbow/Rainbow-Code/tree/master/p5.js)
+   * [Getting Started with p5.js Chapters 13_05 + 13_06](https://github.com/lmccart/gswp5.js-code/tree/master/13_Extend)
+
+#### Questions ([example questions](Example-Questions))
+   * Your question here.
+ 
+#### Homework Links
+   * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
+
+
 ## Week 4
 * RESOURCES FROM CLASS:
    * [One possible solution to Quiz 3 challenge 3](https://editor.p5js.org/luisa/sketches/ryufJsAOm)
