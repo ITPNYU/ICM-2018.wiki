@@ -108,6 +108,7 @@ function draw() {
 * Dana -- [Keyboard Graphics](https://editor.p5js.org/danaelkis/sketches/H19SJTyqQ), [MyBlog](https://pinkeey9.wixsite.com/danaelkisblog/blog/a-z-keyboard-experiment)
  * Carol -- [Blog Post](https://wp.nyu.edu/jingjiechen/2018/10/02/icm-week-4/), 
  [Sketch](https://editor.p5js.org/chenj232/sketches/SJIwaJlq7) 
+* Winnie -- [Blog Post](http://www.winnieyoe.com/icm/icm-week-4), [Sketch](https://editor.p5js.org/wwy203@nyu.edu/sketches/rylGixjtX)
 
 ## Week 3
 * RESOURCES FROM CLASS:
