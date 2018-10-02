@@ -330,8 +330,7 @@ function draw() {
  
 #### Homework Links
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
-
-*Joseph Baker [my blog](https://joesintergalacticshoestore.blogspot.com/2018/10/clean-up.html)
+* Joseph Baker [my blog](https://joesintergalacticshoestore.blogspot.com/2018/10/clean-up.html)
 
 ***
 
