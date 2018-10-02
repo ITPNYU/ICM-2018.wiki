@@ -41,7 +41,7 @@ A big part of learning at ITP is learning from each other. So share your work an
    * Maya - [Blog](https://www.mayapruitt.com/icm/2018/10/1/week-four-reorganizing-code), [Sketch](https://editor.p5js.org/mpruitt/sketches/S1KTNJx57)
    * Olivia -- [Blog](https://oliviakung.com/blog/icm4), [Sketch with Chenyu](https://editor.p5js.org/ok550@nyu.edu/sketches/B1zpCBecX)
    * Nun -- [Clean & Organized Codes (I Think)](https://hellonun.blog/2018/10/01/re-organizing-codes-object-oriented-programming/), [Sketch](https://editor.p5js.org/nt1475@nyu.edu/sketches/SkSSGc0F7)
-   * Noah
+   * Noah -- [Blog Post](https://itp.nopivnick.com/icm/p5js-sketch-week-4/), [Sketch](https://editor.p5js.org/nopivnick/sketches/r1p1qu6tm)
    * Chenyu -- [Blog Post](https://www.chenyusun.com/icm-week-4), [Sketch with Olivia](https://editor.p5js.org/dreamysun/sketches/BJ6nE0JqX)
    * Morgan -- [Blog Post](https://www.morganmueller.com/itp-blog/2018/10/1/reimagining-john-whitney), [Sketch](https://editor.p5js.org/morgan.muellerb@gmail.com/sketches/Syvi7j15Q)
    * Nianqi -- [Blog Post]( http://wp.nyu.edu/nianqi/2018/10/02/w4-cantonese-neon/ ), [Sketch with Zhe](https://editor.p5js.org/Nianqi0802/sketches/SJKkUYatX)
