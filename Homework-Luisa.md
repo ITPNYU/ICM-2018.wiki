@@ -9,7 +9,9 @@ A big part of learning at ITP is learning from each other. So share your work an
 ### RESOURCES FROM CLASS
    * [Week 5 in the Syllabus](https://github.com/ITPNYU/ICM-2018/blob/master/weeks/05_objects.md)
    * Arrays in JavaScript | [Documentation](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array)
-   * Examples TBD
+   * [Bubble plain](https://editor.p5js.org/luisa/sketches/SkX3MG-97), [Bubble functions](https://editor.p5js.org/luisa/sketches/ByzczzZ9X), [Bubble class](https://editor.p5js.org/luisa/sketches/Sym8MMZcX)
+   * [splice example](https://editor.p5js.org/luisa/sketches/ByK-fMWcQ)
+   * [Bubbles + arrays + click + hover](https://editor.p5js.org/luisa/sketches/BJ-hWz-9Q) code
 
 ### TEST YOURSELF
    * Complete the [Quiz](https://docs.google.com/document/d/1UB2BVzYUAGCP-YRMrZpHHduYSqkV1jSfj3GDDNj8b6g/edit)
