@@ -42,7 +42,7 @@ A big part of learning at ITP is learning from each other. So share your work an
    * Noah
    * Chenyu -- [Blog Post](https://www.chenyusun.com/icm-week-4), [Sketch with Olivia](https://editor.p5js.org/dreamysun/sketches/BJ6nE0JqX)
    * Morgan -- [Blog Post](https://www.morganmueller.com/itp-blog/2018/10/1/reimagining-john-whitney), [Sketch](https://editor.p5js.org/morgan.muellerb@gmail.com/sketches/Syvi7j15Q)
-   * Nianqi
+   * Nianqi -- [Blog Post]( http://wp.nyu.edu/nianqi/2018/10/02/w4-cantonese-neon/ ), [Sketch with Zhe](https://editor.p5js.org/Nianqi0802/sketches/SJKkUYatX)
    * Zhe --[Blog Post](https://wp.nyu.edu/zw2043/2018/10/02/dimsum-neon/), [Sketch with Nianqi](https://editor.p5js.org/zw2043/sketches/r1Qmnf197)
    * Clareese
    * Yunze
