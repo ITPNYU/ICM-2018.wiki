@@ -55,7 +55,7 @@ function draw() {
       * [CSS Reference](http://www.blooberry.com/indexdot/css/propindex/all.htm)
 
 ### Examples
-   * [Video Examples are actually labeled 7.1 to 7.14](https://github.com/CodingRainbow/Rainbow-Code/tree/master/p5.js)
+   * [Video Examples](https://github.com/CodingTrain/website/tree/master/Tutorials/P5JS/p5.js/08)
    * [Getting Started with p5.js Chapters 13_05 + 13_06](https://github.com/lmccart/gswp5.js-code/tree/master/13_Extend)
 
 #### Questions ([example questions](Example-Questions))
