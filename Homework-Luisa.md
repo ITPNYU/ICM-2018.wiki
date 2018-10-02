@@ -48,7 +48,7 @@ A big part of learning at ITP is learning from each other. So share your work an
   * Topher -- [Class Sliders Sketch](https://editor.p5js.org/topherbb/sketches/B1Qz07ecQ), [Rainbow Balls Sketch](https://editor.p5js.org/topherbb/sketches/S1l3RXeq7), [Blog](https://www.topherblair.com/icm-blog/)
   * Lydia -- [Blog Post](https://lydiapjessup.tumblr.com/post/178649466615/icm-week-4-hw-restructuring-code), 
  [Sketch](https://editor.p5js.org/lpj234@nyu.edu/sketches/HJvF5d6Km) 
-* Dana -- [Keyboard Graphics](https://editor.p5js.org/danaelkis/sketches/H19SJTyqQ)
+* Dana -- [Keyboard Graphics](https://editor.p5js.org/danaelkis/sketches/H19SJTyqQ), [MyBlog](https://pinkeey9.wixsite.com/danaelkisblog/blog/a-z-keyboard-experiment)
  * Carol -- [Blog Post](https://wp.nyu.edu/jingjiechen/2018/10/02/icm-week-4/), 
  [Sketch](https://editor.p5js.org/chenj232/sketches/SJIwaJlq7) 
 
