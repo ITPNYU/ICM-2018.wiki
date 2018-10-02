@@ -50,7 +50,7 @@ A big part of learning at ITP is learning from each other. So share your work an
    * Jenny
    * Ashley
    * Su
-   * Abi
+   * Abi -- [Blog Post](https://abimunozr.tumblr.com/post/178657475707/objects-and-classes-shiffmans-videos-really), [Sketch](https://editor.p5js.org/abimunoz/sketches/BJLUSul5X)
    * Wenjing
    * Helen
 ***
