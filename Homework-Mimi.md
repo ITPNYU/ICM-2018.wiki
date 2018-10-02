@@ -34,7 +34,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 #### Questions ([example questions](Example-Questions))
    * How do you embed a function into an object? (I don't quite understand the meaning of it) - Jenny
    * I had some trouble controlling the uniformity of my function. Is there a methodology that is not in the video that might help? -Clareese
-   * What determines when an object has become sufficiently optimized? Presumably as it becomes more complex a greater number of it's properties can be extrapolated as objects in and of themselves and I get that object-oriented coding facilitates modularity and re-use but are there performance gains and if so, is there a point of diminishing returns? - Noah
+   * What determines when an object has become sufficiently object-ified? Presumably as it becomes more complex a greater number of it's properties can be extrapolated as objects in and of themselves and I get that object-oriented coding facilitates modularity and re-use but are there performance gains and if so, is there a point of diminishing returns? - Noah
 
 #### Homework Links
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
