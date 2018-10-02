@@ -171,7 +171,7 @@ Assignments are due _before class_ each week. Even if you don't think it's finis
    * Examples TBD
 
 ### TEST YOURSELF
-   * Complete the [Quiz](https://docs.google.com/document/d/1xA4YbQzfgOB2mhr7lfWbNraD738Et8pOvRaVGGxHQ9U/edit?usp=sharing)
+   * Complete the optional [Quiz](https://docs.google.com/document/d/1xA4YbQzfgOB2mhr7lfWbNraD738Et8pOvRaVGGxHQ9U/edit?usp=sharing)
 
 ### DO: 
    * Design a sketch in an object-oriented fashion. Follow these steps and see how far you get (even just doing the first couple steps is ok!)
@@ -213,3 +213,4 @@ function draw() {
 ### Examples
    * [Video Examples](https://github.com/CodingTrain/website/tree/master/Tutorials/P5JS/p5.js/08)
    * [Getting Started with p5.js Chapters 13_05 + 13_06](https://github.com/lmccart/gswp5.js-code/tree/master/13_Extend)
+   * [Casey Reas - Software Structures](http://artport.whitney.org/commissions/softwarestructures2016/map.html) - Commissioned by the Whitney
