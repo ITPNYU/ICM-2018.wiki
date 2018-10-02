@@ -47,7 +47,7 @@ A big part of learning at ITP is learning from each other. So share your work an
    * Clareese
    * Yunze
    * Bora -- [Circular Motion & Assignment 4](https://github.com/aydintugbora/itp_icm_blog/wiki/Circular-Motion-&-Assignment-4), [Sketch](https://editor.p5js.org/bora.aydintug@gmail.com/sketches/SJtp_Lec7)
-   * Jenny -- [Blog Post](), [Sketch](https://editor.p5js.org/wcl341@nyu.edu/sketches/HJbxNfg97)
+   * Jenny -- [Blog Post](https://www.jenny-lin.com/blog-1/creative-clock), [Sketch](https://editor.p5js.org/wcl341@nyu.edu/sketches/HJbxNfg97)
    * Ashley -- [Blog Post](https://ashleyjanelewis.com/2018/10/02/updated-code-with-objects-functions/), [Sketch](https://editor.p5js.org/ajl774@nyu.edu/sketches/H14LIKeq7)
    * Su
    * Abi -- [Blog Post](https://abimunozr.tumblr.com/post/178657475707/objects-and-classes-shiffmans-videos-really), [Sketch](https://editor.p5js.org/abimunoz/sketches/BJLUSul5X)
