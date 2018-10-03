@@ -107,7 +107,7 @@ function draw() {
 * Casey Conchinha -- [Blog](https://wp.nyu.edu/cconch/2018/10/03/icm-experiment-004/), [Sketch](https://editor.p5js.org/kcconch/sketches/BknM3EG57)
 * Manu Jain -- [Sketch](https://editor.p5js.org/ManuJain/sketches/BkAWCqadQ)
 * Khensu-Ra Love El -- [Sketch](https://editor.p5js.org/Khensura25/sketches/Skb0C6J9X)
-
+* Bilal Sehgol -- [Sketch](https://editor.p5js.org/bsehgol/sketches/rJcsIegqQ)
 ## Week 3
 * EXAMPLES FROM CLASS:
   * [===](https://editor.p5js.org/shawn/sketches/H1k2ngxYQ)
