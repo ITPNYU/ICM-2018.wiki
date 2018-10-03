@@ -105,6 +105,7 @@ function draw() {
 * Shijie Zhang (SJ) -- [my blog](https://www.s-j-zhang.com/icm), [my sketch](https://editor.p5js.org/sjzhang/sketches/Sy6C7rKtm)
 * Suzanne Li -- [Blog](https://medium.com/suzanne-blog/week-4-of-icm-44155505eb1d), [Sketch](https://editor.p5js.org/sl7211/sketches/rJgR33tWcm)
 * Casey Conchinha -- [Blog](https://wp.nyu.edu/cconch/2018/10/03/icm-experiment-004/), [Sketch](https://editor.p5js.org/kcconch/sketches/BknM3EG57)
+* Manu Jain -- [Sketch](https://editor.p5js.org/ManuJain/sketches/BkAWCqadQ)
 
 ## Week 3
 * EXAMPLES FROM CLASS:
