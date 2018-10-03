@@ -46,8 +46,8 @@ A big part of learning at ITP is learning from each other. So share your work an
 
 #### Questions ([example questions](Example-Questions))
    * Your question here.
-   * Is there a way of passing a custom caller ID when setting a callback function?, Timothy
-   * How to apply a function a onto a function b but not onto a function c?
+   * Is there a way of passing a custom caller ID when setting a callback function?, Answer: Not with DOM library callbacks but you can with objects and with a fancy thing called closure .Timothy
+   * How to apply a function a onto a function b but not onto a function c  Answer:  Sorry don't understand the question.?
 
 
 #### Homework Links
