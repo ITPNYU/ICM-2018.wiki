@@ -61,7 +61,6 @@ function draw() {
    * [Getting Started with p5.js Chapters 13_05 + 13_06](https://github.com/lmccart/gswp5.js-code/tree/master/13_Extend)
 
 #### Questions ([example questions](Example-Questions))
-   * Your question here.
  
 #### Homework Links
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
@@ -93,7 +92,7 @@ function draw() {
    - [Learning Processing examples Chapters 8-9](https://github.com/shiffman/LearningProcessing-p5.js)
 
 #### Questions ([example questions](Example-Questions))
-   * Your question here.
+   * How can I embed a function into an object for my code? Are there examples? This question isn't brilliant. -Suzanne Li
 
 #### Homework Links
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
@@ -104,6 +103,7 @@ function draw() {
   *  Veronica Alfaro -- [Blog](https://www.veronica-alfaro.com/blog/2018/10/2/week-4-lines-mirror), [Sketch](https://editor.p5js.org/veroalfaro/sketches/r1fKtGy5m)
  *  Jasper Wang -- [Blog](https://medium.com/rui-wang/create-an-apple-watch-6978d33cdaba), [Sketch](https://editor.p5js.org/SORYONE/sketches/Skahxi-cQ)
 * Shijie Zhang (SJ) -- [my blog](https://www.s-j-zhang.com/icm), [my sketch](https://editor.p5js.org/sjzhang/sketches/Sy6C7rKtm)
+* Suzanne Li -- [Blog](https://medium.com/suzanne-blog/week-4-of-icm-44155505eb1d), [Sketch](https://editor.p5js.org/sl7211/sketches/rJgR33tWcm)
 ## Week 3
 * EXAMPLES FROM CLASS:
   * [===](https://editor.p5js.org/shawn/sketches/H1k2ngxYQ)
