@@ -45,6 +45,7 @@ A big part of learning at ITP is learning from each other. So share your work an
   * Julia Rich -- [sketch](https://editor.p5js.org/juliarichdotcom/sketches/SyosmLFtX), [blog](https://juliarichdotcom.tumblr.com/post/178642670432/icm-week-4)
   * Dylan Dawkins [sketch](https://editor.p5js.org/dylandawk/sketches/rJiUCbkqX), [blog](https://dylandawkinsblog.wordpress.com/2018/10/01/intro-to-computational-media-week-04/)
   * YG Zhang [sketch](https://editor.p5js.org/viztopia/sketches/H1FKh-g5X), [blog](https://)
+  *  Veronica Alfaro -- [Blog](https://www.veronica-alfaro.com/blog/2018/10/2/week-4-lines-mirror), [Sketch](https://editor.p5js.org/veroalfaro/sketches/r1fKtGy5m)
 ## Week 3
 * EXAMPLES FROM CLASS:
   * [===](https://editor.p5js.org/shawn/sketches/H1k2ngxYQ)
