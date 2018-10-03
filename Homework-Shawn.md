@@ -47,6 +47,7 @@ A big part of learning at ITP is learning from each other. So share your work an
   * YG Zhang [sketch](https://editor.p5js.org/viztopia/sketches/H1FKh-g5X), [blog](http://viztopia.hosting.nyu.edu/itpblog/icm/icm-visual-language-week-4-palette-of-me-image-editor/)
   *  Veronica Alfaro -- [Blog](https://www.veronica-alfaro.com/blog/2018/10/2/week-4-lines-mirror), [Sketch](https://editor.p5js.org/veroalfaro/sketches/r1fKtGy5m)
  *  Jasper Wang -- [Blog](https://medium.com/rui-wang/create-an-apple-watch-6978d33cdaba), [Sketch](https://editor.p5js.org/SORYONE/sketches/Skahxi-cQ)
+* Shijie Zhang (SJ) -- [my blog](https://www.s-j-zhang.com/icm), [my sketch](https://editor.p5js.org/sjzhang/sketches/Sy6C7rKtm)
 ## Week 3
 * EXAMPLES FROM CLASS:
   * [===](https://editor.p5js.org/shawn/sketches/H1k2ngxYQ)
