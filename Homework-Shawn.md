@@ -109,6 +109,7 @@ function draw() {
 * Khensu-Ra Love El -- [Sketch](https://editor.p5js.org/Khensura25/sketches/Skb0C6J9X)
 * Bilal Sehgol -- [Sketch](https://editor.p5js.org/bsehgol/sketches/rJcsIegqQ)
 * Shiyu Chen -- [Sketch](https://editor.p5js.org/shiiiiiyu_chen/sketches/HJva1PRFX)
+* Gilad Dor -- [Blog](https://www.giladdor.com/itpblog/2018/10/3/icm-week-4-reorganizing-a-code), [Sketch](https://editor.p5js.org/gdor/sketches/HkSw54Z9m)
 ## Week 3
 * EXAMPLES FROM CLASS:
   * [===](https://editor.p5js.org/shawn/sketches/H1k2ngxYQ)
