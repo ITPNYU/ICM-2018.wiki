@@ -68,7 +68,10 @@ function draw() {
 
 ## Week 4
 * RESOURCES FROM CLASS:
-   * Soon!
+   * [Dist Function Example](https://editor.p5js.org/shawn/sketches/HkhacEFF7)
+   * [Functional Bouncing Ball](https://editor.p5js.org/shawn/sketches/Skgo1StFm)
+   * [Objective Bouncing Ball](https://editor.p5js.org/shawn/sketches/S1DkKBYK7)
+   * [Recursion](https://editor.p5js.org/shawn/sketches/SJXYgUKKX)
 
 * TEST YOURSELF
    - Complete the [Quiz](https://docs.google.com/document/d/1JC2fFSox_e7cJTHsZvdkqBueQDRW0lsc6ULarTktC2M/edit?usp=sharing)
