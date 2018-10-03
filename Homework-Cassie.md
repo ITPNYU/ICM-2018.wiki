@@ -17,7 +17,8 @@ Assignments are due _before class_ each week. Even if you don't think it's finis
 ### RESOURCES FROM CLASS
    * [Week 5 in the Syllabus](https://github.com/ITPNYU/ICM-2018/blob/master/weeks/05_objects.md)
    * Arrays in JavaScript | [Documentation](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array)
-   * Examples TBD
+   * [OOP Balls](https://editor.p5js.org/cassie/sketches/BytzeLzc7)
+   * [Cosine Array](https://editor.p5js.org/cassie/sketches/BJfRkDf5Q)
 
 ### TEST YOURSELF
    * Complete the optional [Quiz](https://docs.google.com/document/d/1xA4YbQzfgOB2mhr7lfWbNraD738Et8pOvRaVGGxHQ9U/edit?usp=sharing)
