@@ -276,12 +276,11 @@ Create a sketch that includes (all of these):
 * MaryAnn Talavera [my blog](http://blank), [my sketch](http://alpha.editor.p5js.org/projects/Hywk0Ews)
 
 ***
-
 ## Week 5
 ### RESOURCES FROM CLASS
    * [Week 5 in the Syllabus](https://github.com/ITPNYU/ICM-2018/blob/master/weeks/05_objects.md)
    * Arrays in JavaScript | [Documentation](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array)
-   * Examples TBD
+   * [balls that can sense](https://editor.p5js.org/mimi/sketches/SkfhdQZ57)
 
 ### TEST YOURSELF
    * Complete the [Quiz](https://docs.google.com/document/d/181V3jSRS3abfbzatzaVajpLNSmg1lRL5i_ed6qu8SJc/edit?usp=sharing)
@@ -317,8 +316,6 @@ function draw() {
    * [Videos 8.1-8.16](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6bI1SlcCRfLH79HZrFAtBvX) - Focus on videos 8.1-8.9.
    * p5.dom section of Chapter 13 in Getting Started with P5.js
    * Additional Resources
-      * [Intro to HTML](https://developer.mozilla.org/en-US/docs/Learn/HTML/Introduction_to_HTML/Getting_started)
-      * [Intro to CSS](https://developer.mozilla.org/en-US/docs/Learn/Getting_started_with_the_web/CSS_basics)
       * [Tutorial: Beyond the Canvas in P5](https://github.com/processing/p5.js/wiki/Beyond-the-canvas)
       * [p5.js DOM Reference](http://p5js.org/reference/#/libraries/p5.dom)
       * [CSS Reference](http://www.blooberry.com/indexdot/css/propindex/all.htm)
@@ -329,11 +326,6 @@ function draw() {
 
 #### Questions ([example questions](Example-Questions))
    * Your question here.
- 
-#### Homework Links
-   * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
-
-
 ***
 
 Write a small message here explaining this change. (Optional)
