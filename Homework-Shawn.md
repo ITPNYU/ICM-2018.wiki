@@ -108,6 +108,7 @@ function draw() {
 * Manu Jain -- [Blog](https://wp.nyu.edu/manu/2018/10/03/functions/), [Sketch](https://editor.p5js.org/ManuJain/sketches/BkAWCqadQ)
 * Khensu-Ra Love El -- [Sketch](https://editor.p5js.org/Khensura25/sketches/Skb0C6J9X)
 * Bilal Sehgol -- [Sketch](https://editor.p5js.org/bsehgol/sketches/rJcsIegqQ)
+* Shiyu Chen -- [Sketch](https://editor.p5js.org/shiiiiiyu_chen/sketches/HJva1PRFX)
 ## Week 3
 * EXAMPLES FROM CLASS:
   * [===](https://editor.p5js.org/shawn/sketches/H1k2ngxYQ)
