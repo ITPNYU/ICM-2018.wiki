@@ -47,6 +47,8 @@ A big part of learning at ITP is learning from each other. So share your work an
 #### Questions ([example questions](Example-Questions))
    * Your question here.
    * Is there a way of passing a custom caller ID when setting a callback function?, Timothy
+   * How to apply a function a onto a function b but not onto a function c?
+
 
 #### Homework Links
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
@@ -63,7 +65,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Tushar Goyal [my blog](https:///), [my sketch](https://editor.p5js.org/asd0999/sketches/rkylTD2YQ)
 * Elvin Xingyu Ou [my blog](https://), [my sketch](https://editor.p5js.org/elvinou/sketches/SyTFvKZcX)
 * Yuanyuan Wang [my blog](https://), [my sketch](https://)
-* Alizarin Waissberg [my blog](http://), [my sketch](https://)
+* Alizarin Waissberg [my blog](http://zroob.com/we-built-this-city/), [my sketch](https://editor.p5js.org/AlizarinZ/sketches/r1EcH8gc7)
 
 
 
