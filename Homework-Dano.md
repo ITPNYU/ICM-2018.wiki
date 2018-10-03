@@ -52,7 +52,6 @@ A big part of learning at ITP is learning from each other. So share your work an
 
 #### Homework Links
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
-* Hunter Thompson [my blog](http://blank), [my sketch](https://)
 * Billy Bennett [my blog](https://), [my sketch](https://)
 * Daniel Otero [my blog](), [my sketch](https://editor.p5js.org/danielsendas/sketches/rkbkrDKYm)
 * Joseph Baker [my blog](https://joesintergalacticshoestore.blogspot.com/2018/10/clean-up.html), [my sketch](https://editor.p5js.org/jbakeroats/sketches/HJ61Z-wKQ)
@@ -66,6 +65,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Elvin Xingyu Ou [my blog](https://), [my sketch](https://editor.p5js.org/elvinou/sketches/SyTFvKZcX)
 * Yuanyuan Wang [my blog](https://), [my sketch](https://editor.p5js.org/YuanyuanWang2/sketches/HyqForM57)
 * Alizarin Waissberg [my blog](http://zroob.com/we-built-this-city/), [my sketch](https://editor.p5js.org/AlizarinZ/sketches/r1EcH8gc7)
+* Hunter Thompson [my blog](http://blank), [my sketch](https://)
 
 
 
