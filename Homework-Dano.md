@@ -56,7 +56,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Daniel Otero [my blog](), [my sketch](https://editor.p5js.org/danielsendas/sketches/rkbkrDKYm)
 * Joseph Baker [my blog](https://joesintergalacticshoestore.blogspot.com/2018/10/clean-up.html), [my sketch](https://editor.p5js.org/jbakeroats/sketches/HJ61Z-wKQ)
 * MaryAnn Talavera [my blog](https://), [my sketch](https://editor.p5js.org/maryannt/sketches/SkeT6rf9X//)
-* Jacky Chen [my blog](https://), [my sketch](http://)
+* Jacky Chen [my blog](https://), [my sketch](https://editor.p5js.org/Jackycqm/sketches/Sy_QyAatm)
 * Stefan Skripak [my blog](https://), [my sketch](https://)
 * Tanic Nakpresha [my blog](https://www.nicktanic.com/blog/2018/10/4/icm-w4-catcher-in-the-lie-v2), [my sketch](https://editor.p5js.org/nicktanic/sketches/BJ6ghFf9Q)
 * Tianyi Xie [my blog](http://), [my sketch](https://)
