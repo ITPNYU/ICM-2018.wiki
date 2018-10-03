@@ -104,6 +104,8 @@ function draw() {
  *  Jasper Wang -- [Blog](https://medium.com/rui-wang/create-an-apple-watch-6978d33cdaba), [Sketch](https://editor.p5js.org/SORYONE/sketches/Skahxi-cQ)
 * Shijie Zhang (SJ) -- [my blog](https://www.s-j-zhang.com/icm), [my sketch](https://editor.p5js.org/sjzhang/sketches/Sy6C7rKtm)
 * Suzanne Li -- [Blog](https://medium.com/suzanne-blog/week-4-of-icm-44155505eb1d), [Sketch](https://editor.p5js.org/sl7211/sketches/rJgR33tWcm)
+* Casey Conchinha -- [Blog](https://wp.nyu.edu/cconch/2018/10/03/icm-experiment-004/), [Sketch](https://editor.p5js.org/kcconch/sketches/BknM3EG57)
+
 ## Week 3
 * EXAMPLES FROM CLASS:
   * [===](https://editor.p5js.org/shawn/sketches/H1k2ngxYQ)
