@@ -314,8 +314,8 @@ function draw() {
 
 ### READ / WATCH
    * [Videos 8.1-8.16](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6bI1SlcCRfLH79HZrFAtBvX) - Focus on videos 8.1-8.9.
-   * p5.dom section of Chapter 13 in Getting Started with P5.js
-   * Additional Resources
+   * p5.dom section of Chapter 13 in Getting Started with P5.js (You have probably already done this) 
+   * Additional Resources (You have probably already done this) 
       * [Tutorial: Beyond the Canvas in P5](https://github.com/processing/p5.js/wiki/Beyond-the-canvas)
       * [p5.js DOM Reference](http://p5js.org/reference/#/libraries/p5.dom)
       * [CSS Reference](http://www.blooberry.com/indexdot/css/propindex/all.htm)
