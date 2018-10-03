@@ -57,7 +57,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Joseph Baker [my blog](https://joesintergalacticshoestore.blogspot.com/2018/10/clean-up.html), [my sketch](https://editor.p5js.org/jbakeroats/sketches/HJ61Z-wKQ)
 * MaryAnn Talavera [my blog](https://), [my sketch](https://editor.p5js.org/maryannt/sketches/SkeT6rf9X//)
 * Jacky Chen [my blog](https://), [my sketch](https://editor.p5js.org/Jackycqm/sketches/Sy_QyAatm)
-* Stefan Skripak [my blog](https://), [my sketch](https://)
+* Stefan Skripak [my blog](https://www.stefanskripak.com/blog/2018/10/2/icm-week-4-drawing-windows-vl-cross-over), [my sketch](https://editor.p5js.org/sskripak/sketches/Skpb8Zbc7)
 * Tanic Nakpresha [my blog](https://www.nicktanic.com/blog/2018/10/4/icm-w4-catcher-in-the-lie-v2), [my sketch](https://editor.p5js.org/nicktanic/sketches/BJ6ghFf9Q)
 * Tianyi Xie [my blog](http://), [my sketch](https://)
 * Tsimafei Lobiak [my blog](https://wp.nyu.edu/tlobiak/2018/09/30/week-4-clean-coding-and-a-bit-of-experimenting/), [my sketch](https://editor.p5js.org/Luxone/sketches/ryD2_8EK7)
