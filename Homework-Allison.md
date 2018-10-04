@@ -184,12 +184,8 @@ Examples:
 Allison's notes:
 
 * [Arrays and objects](http://creative-coding.decontextualize.com/arrays-and-objects/)
-* [Objects with methods](http://creative-coding.decontextualize.com/objects-with-methods/) 
-
-See also:
-
-* Videos TK
-* Getting Started with p5.js, chapters 10 and 11.
+* [Objects with methods](http://creative-coding.decontextualize.com/objects-with-methods/)
+* [Classes as object factories](https://creative-coding.decontextualize.com/object-factories/)
 
 ### Assignment
 
@@ -202,7 +198,7 @@ the scene (and potentially to remove them later). Your sketch should use an
 
 ### Read and watch for next week
 
-* Videos TK
+* [Videos 8.1-8.16](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6bI1SlcCRfLH79HZrFAtBvX) (Focus on videos 8.1-8.9.)
 * p5.dom section of Chapter 13 in Getting Started with P5.js
 * [Tutorial: Beyond the Canvas in P5](https://github.com/processing/p5.js/wiki/Beyond-the-canvas)
 
