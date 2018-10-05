@@ -37,21 +37,6 @@ A big part of learning at ITP is learning from each other. So share your work an
       1. Try different ways to have your objects "communicate" with each other in some way.
    * In the end the goal is to have code in `draw()` that only makes calls to objects.  Something like:
 
-```javascript
-function draw() {
-  background(0);
-  
-  // A single object
-  apple.chop();
-  // Another object
-  orange.peel();
-  
-  // Calling a function on all of the objects in an array
-  for (var i = 0; i < grapes.length; i++) {
-    grapes[i].pluck();
-  }
-}
-```
 
 ### READ / WATCH
    * [Videos 8.1-8.16](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6bI1SlcCRfLH79HZrFAtBvX) - Focus on videos 8.1-8.9.
