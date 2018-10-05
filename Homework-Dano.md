@@ -16,6 +16,78 @@ A big part of learning at ITP is learning from each other. So share your work an
 
 ## [Randomizer](http://shiffman.github.io/randomizer/)
 
+***
+## Week 5
+### RESOURCES FROM CLASS
+   * [Week 5 in the Syllabus](https://github.com/ITPNYU/ICM-2018/blob/master/weeks/05_objects.md)
+   * Arrays in JavaScript | [Documentation](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array)
+   * [in class fish](https://editor.p5js.org/dano/sketches/HkfZ3jf9Q)
+
+### TEST YOURSELF
+   * Complete the [Quiz](https://docs.google.com/document/d/181V3jSRS3abfbzatzaVajpLNSmg1lRL5i_ed6qu8SJc/edit?usp=sharing)
+
+### DO: 
+   * Design a sketch in an object-oriented fashion. Follow these steps and see how far you get (even just doing the first couple steps is ok!)
+      1. Make one single object with just variables.
+      1. Put one or more functions in the object.
+      1. Try manually making two objects.
+      1. Duplicate the object using an array and make as many as you like!
+   * If you are already working with classes/objects and arrays:
+      1. Re-organize / break-down your classes into the "smallest functional units" possible.
+      1. Try different ways to have your objects "communicate" with each other in some way.
+   * In the end the goal is to have code in `draw()` that only makes calls to objects.  Something like:
+
+```javascript
+function draw() {
+  background(0);
+  
+  // A single object
+  apple.chop();
+  // Another object
+  orange.peel();
+  
+  // Calling a function on all of the objects in an array
+  for (var i = 0; i < grapes.length; i++) {
+    grapes[i].pluck();
+  }
+}
+```
+
+### READ / WATCH
+   * [Videos 8.1-8.16](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6bI1SlcCRfLH79HZrFAtBvX) - Focus on videos 8.1-8.9.
+   * p5.dom section of Chapter 13 in Getting Started with P5.js (You have probably already done this) 
+   * Additional Resources (You have probably already done this) 
+      * [Tutorial: Beyond the Canvas in P5](https://github.com/processing/p5.js/wiki/Beyond-the-canvas)
+      * [p5.js DOM Reference](http://p5js.org/reference/#/libraries/p5.dom)
+      * [CSS Reference](http://www.blooberry.com/indexdot/css/propindex/all.htm)
+      * [Since you already looked at DOM try serial between p5 and Arduino](https://itp.nyu.edu/physcomp/labs/labs-serial-communication/lab-serial-input-to-the-p5-js-ide/)
+
+### Examples
+   * [Video Examples](https://github.com/CodingTrain/website/tree/master/Tutorials/P5JS/p5.js/08)
+   * [Getting Started with p5.js Chapters 13_05 + 13_06](https://github.com/lmccart/gswp5.js-code/tree/master/13_Extend)
+
+
+#### Homework Links
+   * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
+* Billy Bennett 
+* Daniel Otero 
+* Joseph Baker 
+* MaryAnn Talavera 
+* Jacky Chen 
+* Stefan Skripak 
+* Tanic Nakpresha 
+* Tianyi Xie 
+* Tsimafei Lobiak 
+* Tushar Goyal 
+* Elvin Xingyu Ou 
+* Yuanyuan Wang 
+* Alizarin Waissberg 
+* Hunter Thompson 
+
+
+
+
+***
 
 
 ## Week 4
@@ -275,58 +347,6 @@ Create a sketch that includes (all of these):
 * Joseph Baker [my blog](https://joesintergalacticshoestore.blogspot.com/2018/09/icm-week-two.html), [my sketch](https://editor.p5js.org/jbakeroats/sketches/HJnaF-vdQ)
 * MaryAnn Talavera [my blog](http://blank), [my sketch](http://alpha.editor.p5js.org/projects/Hywk0Ews)
 
-***
-## Week 5
-### RESOURCES FROM CLASS
-   * [Week 5 in the Syllabus](https://github.com/ITPNYU/ICM-2018/blob/master/weeks/05_objects.md)
-   * Arrays in JavaScript | [Documentation](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array)
-   * [balls that can sense](https://editor.p5js.org/mimi/sketches/SkfhdQZ57)
-
-### TEST YOURSELF
-   * Complete the [Quiz](https://docs.google.com/document/d/181V3jSRS3abfbzatzaVajpLNSmg1lRL5i_ed6qu8SJc/edit?usp=sharing)
-
-### DO: 
-   * Design a sketch in an object-oriented fashion. Follow these steps and see how far you get (even just doing the first couple steps is ok!)
-      1. Make one single object with just variables.
-      1. Put one or more functions in the object.
-      1. Try manually making two objects.
-      1. Duplicate the object using an array and make as many as you like!
-   * If you are already working with classes/objects and arrays:
-      1. Re-organize / break-down your classes into the "smallest functional units" possible.
-      1. Try different ways to have your objects "communicate" with each other in some way.
-   * In the end the goal is to have code in `draw()` that only makes calls to objects.  Something like:
-
-```javascript
-function draw() {
-  background(0);
-  
-  // A single object
-  apple.chop();
-  // Another object
-  orange.peel();
-  
-  // Calling a function on all of the objects in an array
-  for (var i = 0; i < grapes.length; i++) {
-    grapes[i].pluck();
-  }
-}
-```
-
-### READ / WATCH
-   * [Videos 8.1-8.16](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6bI1SlcCRfLH79HZrFAtBvX) - Focus on videos 8.1-8.9.
-   * p5.dom section of Chapter 13 in Getting Started with P5.js (You have probably already done this) 
-   * Additional Resources (You have probably already done this) 
-      * [Tutorial: Beyond the Canvas in P5](https://github.com/processing/p5.js/wiki/Beyond-the-canvas)
-      * [p5.js DOM Reference](http://p5js.org/reference/#/libraries/p5.dom)
-      * [CSS Reference](http://www.blooberry.com/indexdot/css/propindex/all.htm)
-      * [Since you already looked at DOM try serial between p5 and Arduino](https://itp.nyu.edu/physcomp/labs/labs-serial-communication/lab-serial-input-to-the-p5-js-ide/)
-
-### Examples
-   * [Video Examples](https://github.com/CodingTrain/website/tree/master/Tutorials/P5JS/p5.js/08)
-   * [Getting Started with p5.js Chapters 13_05 + 13_06](https://github.com/lmccart/gswp5.js-code/tree/master/13_Extend)
-
-#### Questions ([example questions](Example-Questions))
-   * Your question here.
 ***
 
 Write a small message here explaining this change. (Optional)
