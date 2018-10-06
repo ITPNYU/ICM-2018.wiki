@@ -66,6 +66,7 @@ function draw() {
  
 #### Homework Links
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
+   * Julia Rich -- [Sketch](https://editor.p5js.org/juliarichdotcom/sketches/H1RAuYHq7) 
 
 ## Week 4
 * RESOURCES FROM CLASS:
