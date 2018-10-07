@@ -55,6 +55,7 @@ function draw() {
 
 #### Questions ([example questions](Example-Questions))
    * why is there no mention of the `constructor` in either the Getting Started with P5.js text or the [object-related Examples](https://p5js.org/examples/) on the P5.js website? is using `constructor` in a `Class` a stylistic choice? - Noah
+   * when making the `move()` function, why not create variables for both `speed` and `direction`? - Noah
  
 #### Homework Links
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
