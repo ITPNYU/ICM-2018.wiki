@@ -1,5 +1,4 @@
-#### APIs that might be interesting
-
+## APIs that might be interesting
 * [ProgrammableWeb](http://www.programmableweb.com/)
 * http://en.wikipedia.org/wiki/List_of_open_APIs
 * https://gist.github.com/afeld/4952991
@@ -30,7 +29,7 @@
 * [OECD](https://data.oecd.org/api/)
 * [Global Health Observatory data repository](http://apps.who.int/gho/data/node.home)
 
-#### Where to find interesting (non-API) data sets
+## Downloadable Datasets
 * [Kaggle: Open Datasets for Any Project](https://www.kaggle.com/)
 * [Datasets Subreddit](https://www.reddit.com/r/datasets/)
 * [Awesome Public Datasets](https://github.com/caesar0301/awesome-public-datasets)
