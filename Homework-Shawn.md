@@ -19,6 +19,7 @@ A big part of learning at ITP is learning from each other. So share your work an
    * Arrays in JavaScript | [Documentation](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array)
    * [Objective Bouncing Ball Array](https://editor.p5js.org/shawn/sketches/rypGUrfcQ)
    * [Array of DOM Buttons](https://editor.p5js.org/shawn/sketches/ryHmlIz9m)
+   * [How to use SimpleHTTPServer](https://www.pythonforbeginners.com/modules-in-python/how-to-use-simplehttpserver/)
 
 ### TEST YOURSELF
    * Complete the [Quiz](https://docs.google.com/document/d/181V3jSRS3abfbzatzaVajpLNSmg1lRL5i_ed6qu8SJc/edit?usp=sharing)
