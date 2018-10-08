@@ -321,14 +321,7 @@ Create a sketch that includes (all of these):
 ***
 ## Week 6
 *  IN-CLASS:
-      * [Turning Red](http://alpha.editor.p5js.org/mimi/sketches/rJKyIvZ3W)
-      * [Toggle Red](http://alpha.editor.p5js.org/mimi/sketches/BkZTgUKjW)
-      * [Splicing](http://alpha.editor.p5js.org/mimi/sketches/HJzO3uq2Z)
-      * [DOM + CSS](http://alpha.editor.p5js.org/mimi/sketches/ryuwR552-)
-      * [Create Element](http://alpha.editor.p5js.org/mimi/sketches/S1QYGwYn-)
-      * [DOM Callbacks on MousePressed](http://alpha.editor.p5js.org/mimi/sketches/SkfpMvt3-)
-      * [DOM Slider](http://alpha.editor.p5js.org/mimi/sketches/HytZ7wF2b)
-
+   - TBD
 * TEST YOURSELF
    - Complete the [Quiz](https://docs.google.com/document/d/11fIchXqy3GeKJ43BsVxjI2j3QstJt2DmBgl9zbD6UdA/edit)
 
