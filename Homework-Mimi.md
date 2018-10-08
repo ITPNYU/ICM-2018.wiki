@@ -56,7 +56,7 @@ function draw() {
 #### Questions ([example questions](Example-Questions))
    * why is there no mention of the `constructor` in either the Getting Started with P5.js text or the [object-related Examples](https://p5js.org/examples/) on the P5.js website? is using `constructor` in a `Class` a stylistic choice? - Noah
    * when making the `move()` function, why not create variables for both `speed` and `direction`? - Noah
-   * In Dan's videos it says the for loop could be `for (b of bubbles)`, but Mimi said in class that it should be `for (let b in bubbles)`, has the syntax changed? - Jenny
+   * In Dan's videos it says the for loop could be `for (b of bubbles) {b.show();}`, but Mimi said in class that it should be `for (let b in bubbles) {bubbles[b].show();}`, has the syntax changed? - Jenny
  
 #### Homework Links
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
