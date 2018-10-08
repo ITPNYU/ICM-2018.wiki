@@ -370,9 +370,7 @@ Create a sketch that includes (all of these):
    - [Getting Started with p5.js Chapters 12](https://github.com/lmccart/gswp5.js-code/tree/master/12_Data)
 
 #### Questions ([example questions](Example-Questions))
-     * Can you nest DOM elements in p5.js?
-     * What does "break();" do? 
-     * How do file paths work for the p5 DOM library? 
+  * Your question here
 
  
 #### Homework Links
