@@ -62,6 +62,7 @@ function draw() {
    * Your question here.
    * In "Bubbles + arrays + click + hover", isOver is a function or a variable? Is that a philosophical question?  Marcela
    * Is there a shortcut such as += or -- to multiply and divide the variable's value? Marcela
+* In the 3rd question of the quiz, I did [this](https://editor.p5js.org/mardefronteira/sketches/rkwvjJY9Q), and in one version I forgot to put () after IsOver. That caused the sketch to delete all my bubbles in a weird order. Why is that? Marcela
  
 #### Homework Links
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
