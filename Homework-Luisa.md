@@ -63,9 +63,11 @@ function draw() {
    * In "Bubbles + arrays + click + hover", isOver is a function or a variable? Is that a philosophical question?  Marcela
    * Is there a shortcut such as += or -- to multiply and divide the variable's value? Marcela
 * In the 3rd question of the quiz, I did [this](https://editor.p5js.org/mardefronteira/sketches/rkwvjJY9Q), and in one version I forgot to put () after IsOver. That caused the sketch to delete all my bubbles in a weird order. Why is that? Marcela
+* Is there an easy way to rotate an instance of a class without affecting other instances? Eva
  
 #### Homework Links
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
+   * Eva Philips -- [Snowfall Blog Post](https://www.evaphilips.com/intro-to-computational-media/2018/10/8/week-5-snowfall), [Snowfall](https://editor.p5js.org/evapphilips/sketches/H1dYSJF9X)
 
 
 ## Week 4
