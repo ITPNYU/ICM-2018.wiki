@@ -69,7 +69,7 @@ function draw() {
    * Nianqi -- [Blog Post](https://wp.nyu.edu/nianqi/2018/10/09/w5-updates-of-cantonese-neon/), [Sketch with Zhe](https://editor.p5js.org/Nianqi0802/sketches/Hyr7Ss8c7)
    * Zhe -- [Blog Post](https://wp.nyu.edu/zw2043/2018/10/09/week5-update/), [Sketch with Nianqi](https://editor.p5js.org/zw2043/sketches/ByO1EhY9X)
    * Clareese
-   * Yunze
+   * Yunze --[Blog Post](https://wp.nyu.edu/yunze/2018/10/09/icm-blog5/), [Sketch](https://editor.p5js.org/Yunze/sketches/rkIOZNucX)
    * Bora
    * Jenny -- [Blog Post](https://www.jenny-lin.com/blog-1/communication-between-diamonds), [Sketch](https://editor.p5js.org/wcl341@nyu.edu/sketches/SJYC5rOqm)
    * Ashley
