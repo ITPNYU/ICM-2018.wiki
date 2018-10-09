@@ -350,5 +350,29 @@ Blog
 About
 Press h to open a hovercard with more details.
 
+```
+#include <Servo.h>      // include the servo library
 
-https://editor.p5js.org/nicktanic/sketches/BJ6ghFf9Q
+int incomingByte = 0;
+Servo servoMotor;       // creates an instance of the servo object to control a servo
+
+void setup() {
+  Serial.begin(9600);       // initialize serial communications
+  servoMotor.attach(2);  // attaches the servo on pin 2 to the servo object
+}
+
+void loop()
+{
+  int analogValue = analogRead(A0); // read the analog input
+  Serial.println(analogValue);      // print it
+ 
+  // if your sensor's range is less than 0 to 1023, you'll need to
+  // modify the map() function to use the values you discovered:
+  incomingByte = Serial.read();
+  int servoAngle = map(incomingByte, 0, 255, 0, 179);
+  //Serial.println(servoAngle);
+
+  // move the servo using the angle from the sensor:
+  servoMotor.write(servoAngle);
+}
+```
