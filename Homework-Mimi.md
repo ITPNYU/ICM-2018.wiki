@@ -63,7 +63,7 @@ function draw() {
    * Nun
    * Noah -- [Blog Post](), [Sketch](https://editor.p5js.org/nopivnick/sketches/rydyCzKqm)
    * Chenyu
-   * Morgan
+   * Morgan -- [Blog Post](https://www.morganmueller.com/itp-blog/2018/10/8/more-animation-fun), [Sketch](https://editor.p5js.org/morgan.muellerb@gmail.com/sketches/B1QW4ft9Q)
    * Nianqi
    * Zhe
    * Clareese
