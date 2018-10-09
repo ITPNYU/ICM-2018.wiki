@@ -72,7 +72,7 @@ function draw() {
    * Yunze --[Blog Post](https://wp.nyu.edu/yunze/2018/10/09/icm-blog5/), [Sketch](https://editor.p5js.org/Yunze/sketches/rkIOZNucX)
    * Bora
    * Jenny -- [Blog Post](https://www.jenny-lin.com/blog-1/communication-between-diamonds), [Sketch](https://editor.p5js.org/wcl341@nyu.edu/sketches/SJYC5rOqm)
-   * Ashley
+   * Ashley -- [Blog Post](https://ashleyjanelewis.com/2018/10/09/a-virus/), [Sketch](https://editor.p5js.org/ajl774@nyu.edu/sketches/H1XN06Fcm)
    * Su -- [Blog Post](https://medium.com/@sh5304/icm-week-5-5621a8e7c3f8), [Sketch](https://editor.p5js.org/sh5304@nyu.edu/sketches/rkFIzED57)
    * Abi -- [Blog Post](https://abimunozr.tumblr.com/post/178875064032/2001-a-space-odyssey-film-screenshots), [Sketch](https://editor.p5js.org/abimunoz/sketches/Sys4CqYq7)
    * Wenjing -- [Blog Post](https://jingdezign.wordpress.com/2018/10/09/wk5-countless-bugs/), [Sketch](https://editor.p5js.org/Wenjingliu/sketches/S1kkHmeqX)
