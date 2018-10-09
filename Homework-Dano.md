@@ -37,6 +37,15 @@ A big part of learning at ITP is learning from each other. So share your work an
       1. Try different ways to have your objects "communicate" with each other in some way.
    * In the end the goal is to have code in `draw()` that only makes calls to objects.  Something like:
 
+#### Questions ([example questions](Example-Questions))
+   * Your question here.
+   * Is there a way of passing a custom caller ID when setting a callback function?, Answer: Not with DOM library callbacks but you can with objects and with a fancy thing called closure .Timothy
+   * How to apply a function a onto a function b but not onto a function c  Answer:  Sorry don't understand the question.?
+
+#### Questions ([example questions](Example-Questions))
+   * Your question here.
+
+
 
 ### READ / WATCH
    * [Videos 8.1-8.16](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6bI1SlcCRfLH79HZrFAtBvX) - Focus on videos 8.1-8.9.
