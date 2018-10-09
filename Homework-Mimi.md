@@ -321,7 +321,12 @@ Create a sketch that includes (all of these):
 ***
 ## Week 6
 *  IN-CLASS:
-   - TBD
+   * [List of Elements](https://developer.mozilla.org/en-US/docs/Web/HTML/Element)
+   * [Element Reference Page](https://developer.mozilla.org/en-US/docs/Web/HTML/Element)
+   * [element.animate()](https://developer.mozilla.org/en-US/docs/Web/API/Element/animate)
+   * [CSS Reference](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference)
+   * [p5 DOM Library Reference](https://p5js.org/reference/#/libraries/p5.dom)
+
 * TEST YOURSELF
    - Complete the [Quiz](https://docs.google.com/document/d/11fIchXqy3GeKJ43BsVxjI2j3QstJt2DmBgl9zbD6UdA/edit)
 
@@ -347,16 +352,8 @@ Create a sketch that includes (all of these):
    - [Pick 1 of the APIs to learn about from videos 10.8 to 10.12](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6a-SQiI4RtIwuOrLJGnel0r)
    - Chapter 12 in Getting Started with P5.js
    - Additional Resources
-      * In class
-         * [List of Elements](https://developer.mozilla.org/en-US/docs/Web/HTML/Element)
-         * [Element Reference Page](https://developer.mozilla.org/en-US/docs/Web/HTML/Element)
-         * [element.animate()](https://developer.mozilla.org/en-US/docs/Web/API/Element/animate)
-         * [CSS Reference](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference)
-         * [p5 DOM Library Reference](https://p5js.org/reference/#/libraries/p5.dom)
-      - [Tutorial about data 1](https://github.com/processing/p5.js/wiki/Loading-external-files:-AJAX,-XML,-JSON)
-      - [Tutorial about data 2](http://shiffman.github.io/A2Z-F15/week4/notes.html) - this one comes from the A to Z class and has some materials out of scope of our class.
-      - [Art and the API](http://blog.blprnt.com/blog/blprnt/art-and-the-api), Jer Thorp 
-      - [The Anxieties of Big Data](http://thenewinquiry.com/essays/the-anxieties-of-big-data/), Kate Crawford
+      - [Week 7: Data](https://github.com/ITPNYU/ICM-2018/blob/master/weeks/07_data.md)
+      - [Data Sources](https://github.com/ITPNYU/ICM-2018/wiki/Data-Sources)
 
 * Examples + Resources
    - [Video Examples for Video Chapter 10](https://github.com/CodingTrain/website/tree/master/Tutorials/P5JS/p5.js/10)
