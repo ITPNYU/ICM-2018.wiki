@@ -45,7 +45,7 @@ A big part of learning at ITP is learning from each other. So share your work an
       * [Tutorial: Beyond the Canvas in P5](https://github.com/processing/p5.js/wiki/Beyond-the-canvas)
       * [p5.js DOM Reference](http://p5js.org/reference/#/libraries/p5.dom)
       * [CSS Reference](http://www.blooberry.com/indexdot/css/propindex/all.htm)
-      * [Since you already looked at DOM try serial between p5 and Arduino](https://itp.nyu.edu/physcomp/labs/labs-serial-communication/lab-serial-input-to-the-p5-js-ide/)
+      * [Since you already looked at DOM try serial between p5 and Arduino](https://github.com/ITPNYU/ICM-2018/blob/master/weeks/06_serial.md) or on [the PComp site](https://itp.nyu.edu/physcomp/labs/labs-serial-communication/lab-serial-input-to-the-p5-js-ide/) 
 
 ### Examples
    * [Video Examples](https://github.com/CodingTrain/website/tree/master/Tutorials/P5JS/p5.js/08)
