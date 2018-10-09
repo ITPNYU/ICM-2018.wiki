@@ -63,7 +63,7 @@ function draw() {
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
    * Maya -- [Blog](https://www.mayapruitt.com/icm/2018/10/9/week-five-arrays-save-the-day), [Sketch](https://editor.p5js.org/mpruitt/sketches/B12W45KqX) 
    * Olivia -- [Blog Post](https://oliviakung.com/blog/icm5), [Sketch](https://editor.p5js.org/ok550@nyu.edu/sketches/rk6axKtcm)
-   * Nun -- [Blog Post] (https://hellonun.blog/2018/10/09/flower-object-communication/), [Sketch] (https://editor.p5js.org/nt1475@nyu.edu/sketches/rk9nyrKcm)
+ * Nun -- [Blog Post](https://hellonun.blog/2018/10/09/flower-object-communication/), [Sketch](https://editor.p5js.org/nt1475@nyu.edu/sketches/rk9nyrKcm)
    * Noah -- [Blog Post](https://gist.github.com/nopivnick/d667e823dbad1aa4693d542c94029a2f), [Sketch](https://editor.p5js.org/nopivnick/sketches/rydyCzKqm)
    * Chenyu
    * Morgan -- [Blog Post](https://www.morganmueller.com/itp-blog/2018/10/8/more-animation-fun), [Sketch](https://editor.p5js.org/morgan.muellerb@gmail.com/sketches/B1QW4ft9Q)
