@@ -71,7 +71,7 @@ function draw() {
    * Clareese
    * Yunze
    * Bora
-   * Jenny
+   * Jenny -- [Blog Post](https://www.jenny-lin.com/blog-1/communication-between-diamonds), [Sketch](https://editor.p5js.org/wcl341@nyu.edu/sketches/SJYC5rOqm)
    * Ashley
    * Su
    * Abi -- [Blog Post](https://abimunozr.tumblr.com/post/178875064032/2001-a-space-odyssey-film-screenshots), [Sketch](https://editor.p5js.org/abimunoz/sketches/Sys4CqYq7)
