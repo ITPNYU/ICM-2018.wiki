@@ -54,14 +54,14 @@ function draw() {
    * [Getting Started with p5.js Chapters 13_05 + 13_06](https://github.com/lmccart/gswp5.js-code/tree/master/13_Extend)
 
 #### Questions ([example questions](Example-Questions))
-   * Your question here.
+   * why is there no mention of the constructor in either the Getting Started with P5.js text or the object-related Examples on the P5.js website? is using constructor in a Class a stylistic choice? - Noah
  
 #### Homework Links
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
    * Maya
    * Olivia
    * Nun
-   * Noah
+   * Noah -- [Blog Post](), [Sketch](https://editor.p5js.org/nopivnick/sketches/rydyCzKqm)
    * Chenyu
    * Morgan
    * Nianqi
