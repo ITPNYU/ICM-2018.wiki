@@ -57,6 +57,7 @@ function draw() {
    * why is there no mention of the constructor in either the Getting Started with P5.js text or the object-related Examples on the P5.js website? is using constructor in a Class a stylistic choice? - Noah
    * In Dan's videos, it says `for (b of bubbles){ b.show();}`, but Mimi says `for (let b in bubbles){ bubbles[b].show();}`. Has the syntax changed? - Jenny
    * When making the balls and deleting them if they collide with each other, how could the code successfully run half way, then an error appears? Also, how to delete both balls instead of just one of them when two balls collide? - Jenny
+   * Is `' '` the same as `" "` for DOM elements? I tried both and the result seemed to be the same. - Jenny
  
 #### Homework Links
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
