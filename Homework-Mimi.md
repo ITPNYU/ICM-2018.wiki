@@ -55,6 +55,7 @@ function draw() {
 
 #### Questions ([example questions](Example-Questions))
    * why is there no mention of the constructor in either the Getting Started with P5.js text or the object-related Examples on the P5.js website? is using constructor in a Class a stylistic choice? - Noah
+   * In Dan's videos, it says `for (b of bubbles){ b.show();}, but Mimi says `for (let b in bubbles){ bubbles[b].show();}. Has the syntax changed? - Jenny
  
 #### Homework Links
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
