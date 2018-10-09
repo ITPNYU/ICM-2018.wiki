@@ -67,7 +67,7 @@ function draw() {
    * Chenyu
    * Morgan -- [Blog Post](https://www.morganmueller.com/itp-blog/2018/10/8/more-animation-fun), [Sketch](https://editor.p5js.org/morgan.muellerb@gmail.com/sketches/B1QW4ft9Q)
    * Nianqi -- [Blog Post](https://wp.nyu.edu/nianqi/2018/10/09/w5-updates-of-cantonese-neon/), [Sketch with Zhe](https://editor.p5js.org/Nianqi0802/sketches/Hyr7Ss8c7)
-   * Zhe
+   * Zhe -- [Blog Post](https://wp.nyu.edu/zw2043/2018/10/09/week5-update/), [Sketch with Nianqi](https://editor.p5js.org/zw2043/sketches/ByO1EhY9X)
    * Clareese
    * Yunze
    * Bora
