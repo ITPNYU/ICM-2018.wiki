@@ -432,4 +432,18 @@ void loop()
  
 #### Homework Links
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
- 
+   * Billy Bennett 
+   * Daniel Otero 
+   * Joseph Baker [my sketch](https://editor.p5js.org/jbakeroats/sketches/Skxdc2z5m)
+   * MaryAnn Talavera 
+   * Jacky Chen 
+   * Stefan Skripak 
+   * Tanic Nakpresha 
+   * Tianyi Xie 
+   * Tsimafei Lobiak 
+   * Tushar Goyal 
+   * Elvin Xingyu Ou 
+   * Yuanyuan Wang 
+   * Alizarin Waissberg 
+   * Hunter Thompson 
+***
