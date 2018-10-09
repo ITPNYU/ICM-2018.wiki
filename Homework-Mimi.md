@@ -75,7 +75,7 @@ function draw() {
    * Ashley
    * Su -- [Blog Post](https://medium.com/@sh5304/icm-week-5-5621a8e7c3f8), [Sketch](https://editor.p5js.org/sh5304@nyu.edu/sketches/rkFIzED57)
    * Abi -- [Blog Post](https://abimunozr.tumblr.com/post/178875064032/2001-a-space-odyssey-film-screenshots), [Sketch](https://editor.p5js.org/abimunoz/sketches/Sys4CqYq7)
-   * Wenjing
+   * Wenjing -- [Blog Post](), [Sketch](https://editor.p5js.org/Wenjingliu/sketches/S1kkHmeqX)
    * Helen
 
 ***
