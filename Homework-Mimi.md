@@ -59,7 +59,7 @@ function draw() {
 #### Homework Links
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
    * Maya
-   * Olivia -- [Blog](https://oliviakung.com/blog/icm5), [Sketch](https://editor.p5js.org/ok550@nyu.edu/sketches/rk6axKtcm)
+   * Olivia -- [Blog Post](https://oliviakung.com/blog/icm5), [Sketch](https://editor.p5js.org/ok550@nyu.edu/sketches/rk6axKtcm)
    * Nun
    * Noah -- [Blog Post](https://gist.github.com/nopivnick/d667e823dbad1aa4693d542c94029a2f), [Sketch](https://editor.p5js.org/nopivnick/sketches/rydyCzKqm)
    * Chenyu
