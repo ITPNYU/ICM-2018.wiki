@@ -71,7 +71,7 @@ function draw() {
    * Zhe -- [Blog Post](https://wp.nyu.edu/zw2043/2018/10/09/week5-update/), [Sketch with Nianqi](https://editor.p5js.org/zw2043/sketches/ByO1EhY9X)
    * Clareese
    * Yunze --[Blog Post](https://wp.nyu.edu/yunze/2018/10/09/icm-blog5/), [Sketch](https://editor.p5js.org/Yunze/sketches/rkIOZNucX)
-   * Bora
+   * Bora -- [Sketch](https://editor.p5js.org/bora.aydintug@gmail.com/sketches/rJGUDEq9m)
    * Jenny -- [Blog Post](https://www.jenny-lin.com/blog-1/communication-between-diamonds), [Sketch](https://editor.p5js.org/wcl341@nyu.edu/sketches/SJYC5rOqm)
    * Ashley -- [Blog Post](https://ashleyjanelewis.com/2018/10/09/a-virus/), [Sketch](https://editor.p5js.org/ajl774@nyu.edu/sketches/H1XN06Fcm)
    * Su -- [Blog Post](https://medium.com/@sh5304/icm-week-5-5621a8e7c3f8), [Sketch](https://editor.p5js.org/sh5304@nyu.edu/sketches/rkFIzED57)
