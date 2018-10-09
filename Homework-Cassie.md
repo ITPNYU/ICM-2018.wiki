@@ -224,9 +224,6 @@ function draw() {
    * [CSS Reference](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference)
    * [p5 DOM Library Reference](https://p5js.org/reference/#/libraries/p5.dom)
 
-* TEST YOURSELF
-   - Complete the [Quiz](https://docs.google.com/document/d/11fIchXqy3GeKJ43BsVxjI2j3QstJt2DmBgl9zbD6UdA/edit)
-
 * DO: 
    - Create your own HTML page with the following:
       - Pre-defined HTML Elements
