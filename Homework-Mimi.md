@@ -61,7 +61,7 @@ function draw() {
    * Maya
    * Olivia
    * Nun
-   * Noah -- [Blog Post](), [Sketch](https://editor.p5js.org/nopivnick/sketches/rydyCzKqm)
+   * Noah -- [Blog Post](https://gist.github.com/nopivnick/d667e823dbad1aa4693d542c94029a2f), [Sketch](https://editor.p5js.org/nopivnick/sketches/rydyCzKqm)
    * Chenyu
    * Morgan -- [Blog Post](https://www.morganmueller.com/itp-blog/2018/10/8/more-animation-fun), [Sketch](https://editor.p5js.org/morgan.muellerb@gmail.com/sketches/B1QW4ft9Q)
    * Nianqi
