@@ -58,7 +58,7 @@ function draw() {
  
 #### Homework Links
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
-   * Maya
+   * Maya -- [Blog](https://www.mayapruitt.com/icm/2018/10/9/week-five-arrays-save-the-day), [Sketch](https://editor.p5js.org/mpruitt/sketches/B12W45KqX) 
    * Olivia -- [Blog Post](https://oliviakung.com/blog/icm5), [Sketch](https://editor.p5js.org/ok550@nyu.edu/sketches/rk6axKtcm)
    * Nun
    * Noah -- [Blog Post](https://gist.github.com/nopivnick/d667e823dbad1aa4693d542c94029a2f), [Sketch](https://editor.p5js.org/nopivnick/sketches/rydyCzKqm)
