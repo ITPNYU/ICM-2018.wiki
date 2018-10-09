@@ -77,7 +77,7 @@ function draw() {
    * Su -- [Blog Post](https://medium.com/@sh5304/icm-week-5-5621a8e7c3f8), [Sketch](https://editor.p5js.org/sh5304@nyu.edu/sketches/rkFIzED57)
    * Abi -- [Blog Post](https://abimunozr.tumblr.com/post/178875064032/2001-a-space-odyssey-film-screenshots), [Sketch](https://editor.p5js.org/abimunoz/sketches/Sys4CqYq7)
    * Wenjing -- [Blog Post](https://jingdezign.wordpress.com/2018/10/09/wk5-countless-bugs/), [Sketch](https://editor.p5js.org/Wenjingliu/sketches/BkDo2gqcQ)
-   * Helen -- [Blog Post](https://jingdezign.wordpress.com/2018/10/09/wk5-countless-bugs/), [Sketch](https://editor.p5js.org/Wenjingliu/sketches/BkDo2gqcQ)
+   * Helen -- [Blog Post](http://helentang.hosting.nyu.edu/uncategorized/week-05-icm/), [Sketch](https://editor.p5js.org/Wenjingliu/sketches/BkDo2gqcQ)
 
 ***
 
