@@ -72,7 +72,7 @@ function draw() {
    * Jenny
    * Ashley
    * Su
-   * Abi
+   * Abi -- [Blog Post](https://abimunozr.tumblr.com/post/178875064032/2001-a-space-odyssey-film-screenshots), [Sketch](https://editor.p5js.org/abimunoz/sketches/Sys4CqYq7)
    * Wenjing
    * Helen
 
