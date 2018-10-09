@@ -41,6 +41,7 @@ A big part of learning at ITP is learning from each other. So share your work an
    * Your question here.
    * Is there a way of passing a custom caller ID when setting a callback function?, Answer: Not with DOM library callbacks but you can with objects and with a fancy thing called closure .Timothy
    * How to apply a function a onto a function b but not onto a function c  Answer:  Sorry don't understand the question.?
+* what's the best method of using "Splice" to remove an object that's clicked on?
 
 #### Questions ([example questions](Example-Questions))
    * Your question here.
@@ -76,7 +77,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Tushar Goyal 
 * Elvin Xingyu Ou 
 * Yuanyuan Wang 
-* Alizarin Waissberg 
+* Alizarin Waissberg [my blog](http://zroob.com/destruction/), [my sketch](https://editor.p5js.org/AlizarinZ/sketches/SJGdDtFc7/)
 * Hunter Thompson 
 
 
