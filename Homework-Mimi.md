@@ -324,11 +324,17 @@ Create a sketch that includes (all of these):
 ***
 ## Week 6
 *  IN-CLASS:
+   * [for...in versus for...of](https://editor.p5js.org/mimi/sketches/ByOh7Kqq7)
    * [List of Elements](https://developer.mozilla.org/en-US/docs/Web/HTML/Element)
    * [Element Reference Page](https://developer.mozilla.org/en-US/docs/Web/HTML/Element)
-   * [element.animate()](https://developer.mozilla.org/en-US/docs/Web/API/Element/animate)
    * [CSS Reference](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference)
    * [p5 DOM Library Reference](https://p5js.org/reference/#/libraries/p5.dom)
+   * Examples
+      * [Create Element](https://editor.p5js.org/mimi/sketches/S1QYGwYn-)
+      * [Mouse Events](https://editor.p5js.org/mimi/sketches/SkfpMvt3-)
+      * [Slider](https://editor.p5js.org/mimi/sketches/HytZ7wF2b)
+      * [Mouse Controlled Face](https://editor.p5js.org/mimi/sketches/Bk9zx-N0)
+      * [Simple Serial](https://editor.p5js.org/mimi/sketches/HyCQH3Xpb)
 
 * TEST YOURSELF
    - Complete the [Quiz](https://docs.google.com/document/d/11fIchXqy3GeKJ43BsVxjI2j3QstJt2DmBgl9zbD6UdA/edit)
