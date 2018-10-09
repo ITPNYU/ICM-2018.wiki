@@ -77,7 +77,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Tushar Goyal 
 * Elvin Xingyu Ou 
 * Yuanyuan Wang 
-* Alizarin Waissberg [my blog](http://zroob.com/destruction/), [my sketch](https://editor.p5js.org/AlizarinZ/sketches/SJGdDtFc7/)
+* Alizarin Waissberg [my blog](http://zroob.com/destruction/), [my sketch](https://editor.p5js.org/AlizarinZ/sketches/SJGdDtFc7)
 * Hunter Thompson 
 
 
