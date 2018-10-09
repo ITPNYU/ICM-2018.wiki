@@ -65,7 +65,7 @@ function draw() {
    * Olivia -- [Blog Post](https://oliviakung.com/blog/icm5), [Sketch](https://editor.p5js.org/ok550@nyu.edu/sketches/rk6axKtcm)
    * Nun -- [Blog Post](https://hellonun.blog/2018/10/09/flower-object-communication/), [Sketch](https://editor.p5js.org/nt1475@nyu.edu/sketches/rk9nyrKcm)
    * Noah -- [Blog Post](https://gist.github.com/nopivnick/d667e823dbad1aa4693d542c94029a2f), [Sketch](https://editor.p5js.org/nopivnick/sketches/rydyCzKqm)
-   * Chenyu
+   * Chenyu -- [Blog Post](), [Sketch](https://editor.p5js.org/dreamysun/sketches/SJ5d_hycm)
    * Morgan -- [Blog Post](https://www.morganmueller.com/itp-blog/2018/10/8/more-animation-fun), [Sketch](https://editor.p5js.org/morgan.muellerb@gmail.com/sketches/B1QW4ft9Q)
    * Nianqi -- [Blog Post](https://wp.nyu.edu/nianqi/2018/10/09/w5-updates-of-cantonese-neon/), [Sketch with Zhe](https://editor.p5js.org/Nianqi0802/sketches/Hyr7Ss8c7)
    * Zhe -- [Blog Post](https://wp.nyu.edu/zw2043/2018/10/09/week5-update/), [Sketch with Nianqi](https://editor.p5js.org/zw2043/sketches/ByO1EhY9X)
