@@ -69,6 +69,7 @@ function draw() {
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
    * Julia Rich -- [Sketch](https://editor.p5js.org/juliarichdotcom/sketches/H1RAuYHq7) 
    * Veronica Alfaro -- [Sketch](https://editor.p5js.org/veroalfaro/sketches/Byp40i5q7), [Blog](https://www.veronica-alfaro.com/blog/2018/10/9/week-5-drawing-with-arrays)
+   * Ellie Lin -- [Sketch](https://editor.p5js.org/Ellie_Lin/sketches/S1nniVF5Q), [Blog](http://ellielin.com/blog/2018/10/09/coding-week-5-mr-bread/) -- Worked with Yuguang
 
 ## Week 4
 * RESOURCES FROM CLASS:
