@@ -68,7 +68,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Billy Bennett [my blog](https://billybennett.tv/icm), [my sketch](https://github.com/billythemusical/fun_projects) 
 * Daniel Otero 
 * Joseph Baker [my blog](https://joesintergalacticshoestore.blogspot.com/2018/10/bee-lieve-in-yourself/), [my sketch](https://editor.p5js.org/jbakeroats/sketches/Skxdc2z5m)
-* MaryAnn Talavera [mysketch](https://editor.p5js.org/maryannt/sketches/r18X-3j5Q)
+* MaryAnn Talavera [my sketch](https://editor.p5js.org/maryannt/sketches/r18X-3j5Q)
 * Jacky Chen 
 * Stefan Skripak [my blog](https://www.stefanskripak.com/blog/2018/10/9/icm-week-5-interactive-itp-show-poster/), [my sketch](https://editor.p5js.org/sskripak/sketches/S1XS-H59m)
 * Tanic Nakpresha [my blog](https://www.nicktanic.com/blog/2018/10/4/icm-w4-catcher-in-the-lie-v2/) ,[my sketch](https://editor.p5js.org/nicktanic/sketches/BJ6ghFf9Q) 
