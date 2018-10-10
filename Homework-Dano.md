@@ -75,7 +75,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Tianyi Xie [my blog](),[my sketch1](https://editor.p5js.org/Skylarkroam/sketches/Byql6ijqQ),[my sketch2](https://editor.p5js.org/Skylarkroam/sketches/H1eqvMr97)
 * Tsimafei Lobiak [my blog](https://wp.nyu.edu/tlobiak/2018/10/09/week-5-even-more-classes/), [my sketch](https://editor.p5js.org/Luxone/sketches/HkmjEiM5X)
 * Tushar Goyal [my sketch](https://editor.p5js.org/asd0999/sketches/HJFhjqB97) [my sketch2](https://editor.p5js.org/asd0999/sketches/BJdcjB71G)
-* Elvin Xingyu Ou  [my blog](https://www.elvinou.info/blog/categories/computational-media), [my sketch](https://editor.p5js.org/elvinou/sketches/S1dd5QuqX)
+* Elvin Xingyu Ou  [my blog](https://www.elvinou.info/blog/attempt-to-animate-4), [my sketch](https://editor.p5js.org/elvinou/sketches/S1dd5QuqX)
 * Yuanyuan Wang [my sketch](https://editor.p5js.org/YuanyuanWang2/sketches/rJU1K5j5X)
 * Alizarin Waissberg [my blog](http://zroob.com/destruction/), [my sketch](https://editor.p5js.org/AlizarinZ/sketches/SJGdDtFc7)
 * Hunter Thompson [my blog](https://imgur.com/a/BHHb0W7), [my sketch](https://editor.p5js.org/eek/sketches/SkRKJKo57)
