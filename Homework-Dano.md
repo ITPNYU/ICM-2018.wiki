@@ -19,6 +19,9 @@ A big part of learning at ITP is learning from each other. So share your work an
 ***
 ## Week 6
 *  IN-CLASS:
+   * [Anonymous Function](https://editor.p5js.org/dano/sketches/Hk-h5129Q)
+   * [Kill Off Fish with backward for loop and "return" in function](https://editor.p5js.org/dano/sketches/HkfZ3jf9Q)
+   * SERIAL:
       * [Download And Run SerialControl Program](https://github.com/vanevery/p5.serialcontrol/releases) which relays messages back and forth from USB por to P5.
       * [Simple Read/Write for p5](https://editor.p5js.org/dano/sketches/SJq0FKc97) works with arduino code below
       * The code below is for the arduino.
@@ -48,16 +51,6 @@ void loop()
   }
 }
 ```
-   * [Anonymous Function](https://editor.p5js.org/dano/sketches/Hk-h5129Q)
-   * [Kill Off Fish with backward for loop and "return" in function](https://editor.p5js.org/dano/sketches/HkfZ3jf9Q)
-   * [CSS Reference](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference)
-   * [p5 DOM Library Reference](https://p5js.org/reference/#/libraries/p5.dom)
-   * Examples
-      * [Create Element](https://editor.p5js.org/mimi/sketches/S1QYGwYn-)
-      * [Mouse Events](https://editor.p5js.org/mimi/sketches/SkfpMvt3-)
-      * [Slider](https://editor.p5js.org/mimi/sketches/HytZ7wF2b)
-      * [Mouse Controlled Face](https://editor.p5js.org/mimi/sketches/Bk9zx-N0)
-      * [Simple Serial](https://editor.p5js.org/mimi/sketches/HyCQH3Xpb)
 
 * TEST YOURSELF
    - Complete the [Quiz](https://docs.google.com/document/d/11fIchXqy3GeKJ43BsVxjI2j3QstJt2DmBgl9zbD6UdA/edit)
