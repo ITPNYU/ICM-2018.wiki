@@ -73,6 +73,7 @@ function draw() {
    * Ellie Lin -- [Sketch](https://editor.p5js.org/Ellie_Lin/sketches/S1nniVF5Q), [Blog](http://ellielin.com/blog/2018/10/09/coding-week-5-mr-bread/) -- Worked with Yuguang
 * Suzanne Li -- [Please don't click on my Sketch](https://editor.p5js.org/sl7211/sketches/BJ1b5uocX), [Blog](https://medium.com/@sl7211/week-5-of-icm-9665e4e79a5)
 * Dylan Dawkins - [Sketch](https://editor.p5js.org/dylandawk/sketches/B1BgbP8cX), [Blog](https://dylandawkinsblog.wordpress.com/2018/10/10/intro-to-computational-media-week-05/)
+* Casey Conchinha - [Sketch](https://editor.p5js.org/kcconch/sketches/rJZtjIjc7), [Blog](https://wp.nyu.edu/cconch/2018/10/10/icm-experiment-005-clocks/)
 
 ## Week 4
 * RESOURCES FROM CLASS:
