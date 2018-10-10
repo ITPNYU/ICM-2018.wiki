@@ -380,16 +380,16 @@ void setup() {
 void loop()
 {
   int analogValue = analogRead(A0); // read the analog input
-  Serial.println(analogValue);      // print it
- 
+  Serial.println(analogValue); //send it to p5    
+  // println lines up with readline or readstringUntil(10) in p5
   // if your sensor's range is less than 0 to 1023, you'll need to
   // modify the map() function to use the values you discovered:
   incomingByte = Serial.read();
-  int servoAngle = map(incomingByte, 0, 255, 0, 179);
-  //Serial.println(servoAngle);
-
-  // move the servo using the angle from the sensor:
-  servoMotor.write(servoAngle);
+  if (incomingByte != -1){
+    int servoAngle = map(incomingByte, 0, 255, 0, 179);
+    // move the servo using the angle from the sensor:
+    servoMotor.write(servoAngle);
+  }
 }
 ```
    * [for...in versus for...of](https://editor.p5js.org/mimi/sketches/ByOh7Kqq7)
