@@ -78,7 +78,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Elvin Xingyu Ou  [my blog](https://www.elvinou.info/blog/categories/computational-media), [my sketch](https://editor.p5js.org/elvinou/sketches/S1dd5QuqX)
 * Yuanyuan Wang [my sketch](https://editor.p5js.org/YuanyuanWang2/sketches/rJU1K5j5X)
 * Alizarin Waissberg [my blog](http://zroob.com/destruction/), [my sketch](https://editor.p5js.org/AlizarinZ/sketches/SJGdDtFc7)
-* Hunter Thompson [★temporary blog photo in sketch★], [my sketch](https://editor.p5js.org/eek/sketches/SkRKJKo57)
+* Hunter Thompson [https://imgur.com/a/BHHb0W7], [my sketch](https://editor.p5js.org/eek/sketches/SkRKJKo57)
 
 
 
