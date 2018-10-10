@@ -76,6 +76,8 @@ function draw() {
 * Manu -- [Sketch](https://editor.p5js.org/ManuJain/sketches/Hk90wysc7)
 * Casey Conchinha - [Sketch](https://editor.p5js.org/kcconch/sketches/rJZtjIjc7), [Blog](https://wp.nyu.edu/cconch/2018/10/10/icm-experiment-005-clocks/)
 * Shiyu -- [My game doesn't work](https://editor.p5js.org/shiiiiiyu_chen/sketches/HJva1PRFX）
+* Bilal  -- [Sketch](https://editor.p5js.org/bsehgol/sketches/Sy4vo8rqm)
+
 ## Week 4
 * RESOURCES FROM CLASS:
    * [Dist Function Example](https://editor.p5js.org/shawn/sketches/HkhacEFF7)
