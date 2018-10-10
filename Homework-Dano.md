@@ -19,7 +19,9 @@ A big part of learning at ITP is learning from each other. So share your work an
 ***
 ## Week 6
 *  IN-CLASS:
-      * [Simple Read/Write p5](https://editor.p5js.org/dano/sketches/SJq0FKc97) works with arduino code below
+      * [Download And Run SerialControl Program](https://github.com/vanevery/p5.serialcontrol/releases) which relays messages back and forth from USB por to P5.
+      * [Simple Read/Write for p5](https://editor.p5js.org/dano/sketches/SJq0FKc97) works with arduino code below
+      * The code below is for the arduino.
 ```
 #include <Servo.h>      // include the servo library
 
@@ -46,9 +48,7 @@ void loop()
   }
 }
 ```
-   * [for...in versus for...of](https://editor.p5js.org/mimi/sketches/ByOh7Kqq7)
-   * [List of Elements](https://developer.mozilla.org/en-US/docs/Web/HTML/Element)
-   * [Element Reference Page](https://developer.mozilla.org/en-US/docs/Web/HTML/Element)
+
    * [CSS Reference](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference)
    * [p5 DOM Library Reference](https://p5js.org/reference/#/libraries/p5.dom)
    * Examples
