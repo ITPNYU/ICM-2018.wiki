@@ -71,7 +71,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * MaryAnn Talavera 
 * Jacky Chen 
 * Stefan Skripak [my blog](https://www.stefanskripak.com/blog/2018/10/9/icm-week-5-interactive-itp-show-poster/), [my sketch](https://editor.p5js.org/sskripak/sketches/S1XS-H59m)
-* Tanic Nakpresha [my blog]((https://www.nicktanic.com/blog/2018/10/4/icm-w4-catcher-in-the-lie-v2/)[my sketch] (https://editor.p5js.org/nicktanic/sketches/BJ6ghFf9Q)
+* Tanic Nakpresha [my blog](https://www.nicktanic.com/blog/2018/10/4/icm-w4-catcher-in-the-lie-v2/) ,[my sketch] (https://editor.p5js.org/nicktanic/sketches/BJ6ghFf9Q)
 * Tianyi Xie 
 * Tsimafei Lobiak [my blog](https://wp.nyu.edu/tlobiak/2018/10/09/week-5-even-more-classes/), [my sketch](https://editor.p5js.org/Luxone/sketches/HkmjEiM5X)
 * Tushar Goyal [my sketch](https://editor.p5js.org/asd0999/sketches/HJFhjqB97) [my sketch2](https://editor.p5js.org/asd0999/sketches/BJdcjB71G)
