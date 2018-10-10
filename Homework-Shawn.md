@@ -64,12 +64,14 @@ function draw() {
    * [Getting Started with p5.js Chapters 13_05 + 13_06](https://github.com/lmccart/gswp5.js-code/tree/master/13_Extend)
 
 #### Questions ([example questions](Example-Questions))
+   * How to work with class files. Suzanne Li
  
 #### Homework Links
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
    * Julia Rich -- [Sketch](https://editor.p5js.org/juliarichdotcom/sketches/H1RAuYHq7) 
    * Veronica Alfaro -- [Sketch](https://editor.p5js.org/veroalfaro/sketches/Byp40i5q7), [Blog](https://www.veronica-alfaro.com/blog/2018/10/9/week-5-drawing-with-arrays)
    * Ellie Lin -- [Sketch](https://editor.p5js.org/Ellie_Lin/sketches/S1nniVF5Q), [Blog](http://ellielin.com/blog/2018/10/09/coding-week-5-mr-bread/) -- Worked with Yuguang
+* Suzanne Li -- [Please don't click on my Sketch](https://editor.p5js.org/sl7211/sketches/BJ1b5uocX), [Blog](https://medium.com/@sl7211/week-5-of-icm-9665e4e79a5)
 
 ## Week 4
 * RESOURCES FROM CLASS:
