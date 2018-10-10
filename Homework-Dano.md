@@ -49,6 +49,7 @@ void loop()
 }
 ```
    * [Anonymous Function](https://editor.p5js.org/dano/sketches/Hk-h5129Q)
+   * [Kill Off Fish with backward for loop and "return" in function](https://editor.p5js.org/dano/sketches/HkfZ3jf9Q)
    * [CSS Reference](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference)
    * [p5 DOM Library Reference](https://p5js.org/reference/#/libraries/p5.dom)
    * Examples
