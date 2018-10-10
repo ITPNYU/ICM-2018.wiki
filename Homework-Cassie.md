@@ -20,6 +20,7 @@ Assignments are due _before class_ each week. Even if you don't think it's finis
    * [element.animate()](https://developer.mozilla.org/en-US/docs/Web/API/Element/animate)
    * [CSS Reference](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference)
    * [p5 DOM Library Reference](https://p5js.org/reference/#/libraries/p5.dom)
+   * [Slider Dance](https://editor.p5js.org/cassie/sketches/HyLR5cjcm)
 
 * DO: 
    - Create your own HTML page with the following:
