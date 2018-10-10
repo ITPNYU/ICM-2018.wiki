@@ -68,6 +68,7 @@ function draw() {
 #### Homework Links
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
    * Julia Rich -- [Sketch](https://editor.p5js.org/juliarichdotcom/sketches/H1RAuYHq7) 
+   * Veronica Alfaro -- [Sketch](https://editor.p5js.org/veroalfaro/sketches/Byp40i5q7), [Blog](https://www.veronica-alfaro.com/blog/2018/10/9/week-5-drawing-with-arrays)
 
 ## Week 4
 * RESOURCES FROM CLASS:
