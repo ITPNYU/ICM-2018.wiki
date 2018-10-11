@@ -38,13 +38,14 @@ void setup() {
 
 void loop()
 {
+  //OUTPUT FROM ARDUINO TO P5
   int analogValue = analogRead(A0); // read the analog input
   Serial.println(analogValue); //send it to p5    
-  // println lines up with readline or readstringUntil(10) in p5
-  // if your sensor's range is less than 0 to 1023, you'll need to
-  // modify the map() function to use the values you discovered:
+  // println corresponds with readline or readstringUntil(‘\r\n’) in p5 
+  
+  //INPUT FROM P5 TO ARDUINO (less commmon)
   incomingByte = Serial.read();
-  if (incomingByte != -1){
+  if (incomingByte != -1){ //-1 Means nothing came in from p5
     int servoAngle = map(incomingByte, 0, 255, 0, 179);
     // move the servo using the angle from the sensor:
     servoMotor.write(servoAngle);
