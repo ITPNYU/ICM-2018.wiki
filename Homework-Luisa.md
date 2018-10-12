@@ -66,6 +66,7 @@ function draw() {
 * Is there an easy way to rotate an instance of a class without affecting other instances? Eva
 * Is there is a way to create a grid with arrays, instead of for loops ? If so, then is it better practice to use arrays instead of for loops for grids? Emily
 * What is the definition of object? Marcela
+* Can you explain a little bit about forLoops in the setup vs. draw // why they have to be separate and why they can sometimes be together. I was getting a lot of errors when I had my array.length in the draw section for the mouse Splice homework that certain functions I declared in the class were not defined, but it seemed that when I fixed my forLoop the error went away. It is also confusing why in the setup you can have an i < 100 (to create the 100 balls) in the setup but then in the draw it is i<array.length. Why can't I just declare array.length = 100 in the draw function then use array.length in both for loops?  
  
 #### Homework Links
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
