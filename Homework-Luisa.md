@@ -60,11 +60,12 @@ function draw() {
 
 #### Questions ([example questions](Example-Questions))
    * Your question here.
-   * In "Bubbles + arrays + click + hover", isOver is a function or a variable? Is that a philosophical question?  Marcela
+   * In "Bubbles + arrays + click + hover", isOver is a function or a variable? Marcela
    * Is there a shortcut such as += or -- to multiply and divide the variable's value? Marcela
 * In the 3rd question of the quiz, I did [this](https://editor.p5js.org/mardefronteira/sketches/rkwvjJY9Q), and in one version I forgot to put () after IsOver. That caused the sketch to delete all my bubbles in a weird order. Why is that? Marcela
 * Is there an easy way to rotate an instance of a class without affecting other instances? Eva
 * Is there is a way to create a grid with arrays, instead of for loops ? If so, then is it better practice to use arrays instead of for loops for grids? Emily
+* What is the definition of object? Marcela
  
 #### Homework Links
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
