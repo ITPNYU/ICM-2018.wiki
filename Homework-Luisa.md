@@ -64,7 +64,7 @@ function draw() {
    * Is there a shortcut such as += or -- to multiply and divide the variable's value? Marcela
 * In the 3rd question of the quiz, I did [this](https://editor.p5js.org/mardefronteira/sketches/rkwvjJY9Q), and in one version I forgot to put () after IsOver. That caused the sketch to delete all my bubbles in a weird order. Why is that? Marcela
 * Is there an easy way to rotate an instance of a class without affecting other instances? Eva
-* Is it better practice to create a grid of objects with arrays, instead of for loops ? Emily
+* Is there is a way to create a grid with arrays, instead of for loops ? If so, then is it better practice to use arrays instead of for loops? Emily
  
 #### Homework Links
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
