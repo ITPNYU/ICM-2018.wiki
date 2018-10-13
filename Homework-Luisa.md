@@ -72,7 +72,7 @@ function draw() {
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
    * Eva Philips -- [Snowfall Blog Post](https://www.evaphilips.com/intro-to-computational-media/2018/10/8/week-5-snowfall), [Snowfall](https://editor.p5js.org/evapphilips/sketches/H1dYSJF9X)
   * Carol Chen -- [Blog](https://wp.nyu.edu/jingjiechen/2018/10/12/icm-week-5/), [Sketch v1](https://editor.p5js.org/chenj232/sketches/BJeHVSd97),[Sketch v2](https://editor.p5js.org/chenj232/sketches/HyNlXwu9m),[Sketch v3](https://editor.p5js.org/chenj232/sketches/rJTym_Tcm)
-  * Topher Blair -- [Final Sketch](https://editor.p5js.org/topherbb/sketches/SJPnnqysm), [Bezier Test] (https://editor.p5js.org/topherbb/sketches/B1WfDj1om)
+  * Topher Blair -- [Final Sketch](https://editor.p5js.org/topherbb/sketches/SJPnnqysm), [Bezier Test](https://editor.p5js.org/topherbb/sketches/B1WfDj1om)
 
 
 ## Week 4
