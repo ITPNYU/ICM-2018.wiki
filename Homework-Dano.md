@@ -91,7 +91,7 @@ void loop()
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
    * Billy Bennett 
    * Daniel Otero 
-   * Joseph Baker [my sketch](https://editor.p5js.org/jbakeroats/sketches/Skxdc2z5m)
+   * Joseph Baker 
    * MaryAnn Talavera 
    * Jacky Chen 
    * Stefan Skripak 
