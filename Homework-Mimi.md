@@ -411,22 +411,10 @@ Create a sketch that includes (all of these):
       - Count word frequencies in two different text sources (i.e. two different authors, two different newspapers, two different political speeches) and visualize the results.
       - Use [weather data](http://openweathermap.org/) to affect elements in a sketch
       - Gather data from a google spreadsheet and use in a sketch with loadTable()
-   - APIs to consider.
-      * [ProgrammableWeb](http://www.programmableweb.com/)
-      * http://en.wikipedia.org/wiki/List_of_open_APIs
-      * https://gist.github.com/afeld/4952991
-      * OpenWeatherMap - http://openweathermap.org/API
-      * NYTimes - http://developer.nytimes.com/
-      * The Guardian - http://www.theguardian.com/open-platform
-      * flickr - https://www.flickr.com/services/api/
-      * MTA - http://web.mta.info/developers/developer-data-terms.html#data
-      * Foursquare - https://developer.foursquare.com/
-      * Sunlight Foundation - http://sunlightfoundation.com/api/
-      * [apievangelist.com/](http://apievangelist.com/)
-      * [Museum APIs list](http://museum-api.pbworks.com/w/page/21933420/Museum%C2%A0APIs)
-      * [Cornell bird data](https://confluence.cornell.edu/display/CLOISAPI/eBird-1.1-RecentNearbyObservations)
-
+   - [APIs to consider](https://github.com/ITPNYU/ICM-2018/wiki/Data-Sources)
+      
 3. READ / WATCH
+   - [Week 8: Video & Sound](https://github.com/ITPNYU/ICM-2018/blob/master/weeks/08_media.md)
    - [Videos: Images/Video 11.1-11.8](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6aKKsDHZdDvN6oCJ2hRY_Ig)
    - [Videos: Sound 17.1-17.11](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6aFcVjlDAkkGIixw70s7jpW)
    - Chapter 7 in Getting Started with P5.js
@@ -440,7 +428,6 @@ Create a sketch that includes (all of these):
 
 #### Questions ([example questions](Example-Questions))
    - Your question here
-
  
 #### Homework Links
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
