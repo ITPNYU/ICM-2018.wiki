@@ -67,6 +67,7 @@ function draw() {
 * Is there is a way to create a grid with arrays, instead of for loops ? If so, then is it better practice to use arrays instead of for loops for grids? Emily
 * What is the definition of object? Marcela
 * Can you explain a little bit about forLoops in the setup vs. draw // why they have to be separate and why they can sometimes be together. I was getting a lot of errors when I had my array.length in the draw section for the mouse Splice homework that certain functions I declared in the class were not defined, but it seemed that when I fixed my forLoop the error went away. It is also confusing why in the setup you can have an i < 100 (to create the 100 balls) in the setup but then in the draw it is i<array.length. Why can't I just declare array.length = 100 in the draw function then use array.length in both for loops?   Hannah 
+* how can i create a more richer world with textures / layers, etc... i feel like everything is very flat.  - dana 
  
 #### Homework Links
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
@@ -75,6 +76,7 @@ function draw() {
   * Topher Blair -- [Final Sketch](https://editor.p5js.org/topherbb/sketches/SJPnnqysm), [Bezier Test](https://editor.p5js.org/topherbb/sketches/B1WfDj1om), [Blog](https://www.topherblair.com/icm-blog/2018/10/13/week-5-6-documentation)
   * Ada Jiang - [sketch](https://editor.p5js.org/ada10086/sketches/SytG2QgsQ), [Blog](https://adajiang930018795.wordpress.com/2018/10/14/w5-strips-sketch/)
   * Hannah -- [blog](https://www.hannahtardie.com/itp/icmblog/2018/10/14/week-5-objects), [sketch](https://editor.p5js.org/hannahtardie/sketches/ByEFEkgjQ)
+* Dana Elkis -- [FinalSketch](https://editor.p5js.org/danaelkis/sketches/ryLlkG-j7), [BLOG](https://pinkeey9.wixsite.com/danaelkisblog/blog/icm-pcomp)
 
 
 
