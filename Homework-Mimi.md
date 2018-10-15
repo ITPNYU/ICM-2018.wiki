@@ -54,6 +54,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 #### Questions ([example questions](Example-Questions))
   * Your question here
 - How can I animate things in web using animate()?? -Helen
+- Why is it that even after changing some property like border, margin, and padding, the website just doesn't show the change? - Jenny
 
  
 #### Homework Links
