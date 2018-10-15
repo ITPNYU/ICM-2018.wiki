@@ -53,6 +53,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 
 #### Questions ([example questions](Example-Questions))
   * Your question here
+- How can I animate things in web using animate()?? -Helen
 
  
 #### Homework Links
