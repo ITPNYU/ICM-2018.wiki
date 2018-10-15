@@ -78,6 +78,7 @@ function draw() {
   * Hannah -- [blog](https://www.hannahtardie.com/itp/icmblog/2018/10/14/week-5-objects), [sketch](https://editor.p5js.org/hannahtardie/sketches/ByEFEkgjQ)
 * Dana Elkis -- [FinalSketch](https://editor.p5js.org/danaelkis/sketches/ryLlkG-j7), [BLOG](https://pinkeey9.wixsite.com/danaelkisblog/blog/icm-pcomp)
 * Emily Lin -- [blog](https://emilylinprocess.blog/2018/10/12/icm-wk-5-object-oriented/), [sketch](https://editor.p5js.org/elinsterz/sketches/B1ICMR0cm) 
+* Winnie Yoe -- [blog](http://www.winnieyoe.com/icm/week-5-sol-lewitt-machine), [Sol Lewitt](https://editor.p5js.org/wwy203@nyu.edu/sketches/S1Y6C1_5m)
 
 
 
