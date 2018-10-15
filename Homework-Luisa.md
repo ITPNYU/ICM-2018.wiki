@@ -65,6 +65,7 @@ function draw() {
 * In the 3rd question of the quiz, I did [this](https://editor.p5js.org/mardefronteira/sketches/rkwvjJY9Q), and in one version I forgot to put () after IsOver. That caused the sketch to delete all my bubbles in a weird order. Why is that? Marcela
 * Is there an easy way to rotate an instance of a class without affecting other instances? Eva
 * Is there is a way to create a grid with arrays, instead of for loops ? If so, then is it better practice to use arrays instead of for loops for grids? Emily
+* Can you have an array in an a class? Emily
 * What is the definition of object? Marcela
 * Can you explain a little bit about forLoops in the setup vs. draw // why they have to be separate and why they can sometimes be together. I was getting a lot of errors when I had my array.length in the draw section for the mouse Splice homework that certain functions I declared in the class were not defined, but it seemed that when I fixed my forLoop the error went away. It is also confusing why in the setup you can have an i < 100 (to create the 100 balls) in the setup but then in the draw it is i<array.length. Why can't I just declare array.length = 100 in the draw function then use array.length in both for loops?   Hannah 
 * how can i create a more richer world with textures / layers, etc... i feel like everything is very flat.  - dana
