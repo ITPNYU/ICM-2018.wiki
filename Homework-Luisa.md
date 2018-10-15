@@ -74,6 +74,8 @@ function draw() {
   * Carol Chen -- [Blog](https://wp.nyu.edu/jingjiechen/2018/10/12/icm-week-5/), [Sketch v1](https://editor.p5js.org/chenj232/sketches/BJeHVSd97),[Sketch v2](https://editor.p5js.org/chenj232/sketches/HyNlXwu9m),[Sketch v3](https://editor.p5js.org/chenj232/sketches/rJTym_Tcm)
   * Topher Blair -- [Final Sketch](https://editor.p5js.org/topherbb/sketches/SJPnnqysm), [Bezier Test](https://editor.p5js.org/topherbb/sketches/B1WfDj1om), [Blog](https://www.topherblair.com/icm-blog/2018/10/13/week-5-6-documentation)
   * Ada Jiang - [sketch](https://editor.p5js.org/ada10086/sketches/SytG2QgsQ), [Blog](https://adajiang930018795.wordpress.com/2018/10/14/w5-strips-sketch/)
+  * Hannah -- [blog](https://www.hannahtardie.com/itp/icmblog/2018/10/14/week-5-objects), [sketch](https://editor.p5js.org/hannahtardie/sketches/ByEFEkgjQ)
+
 
 
 ## Week 4
