@@ -396,9 +396,6 @@ Create a sketch that includes (all of these):
 
 ## Week 7
 0. IN-CLASS
-      - [Serial Tutorial](https://github.com/ITPNYU/ICM-2017/wiki/Getting-Started-with-Serial-and-p5.js)
-      - [Simple Serial Example](http://alpha.editor.p5js.org/mimi/sketches/H1jDFz6hW)
-      - [Face with mouseX](http://alpha.editor.p5js.org/mimi/sketches/ryxHFwf6Z)
       - [MDN String Documentation](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String)
       - [NYT API Reference Page](https://developer.nytimes.com/)
       - [JSON Formatter](https://jsonformatter.curiousconcept.com/)
