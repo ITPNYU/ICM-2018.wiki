@@ -393,3 +393,57 @@ Create a sketch that includes (all of these):
 
 ***
 ***
+
+## Week 7
+0. IN-CLASS
+      - [Serial Tutorial](https://github.com/ITPNYU/ICM-2017/wiki/Getting-Started-with-Serial-and-p5.js)
+      - [Simple Serial Example](http://alpha.editor.p5js.org/mimi/sketches/H1jDFz6hW)
+      - [Face with mouseX](http://alpha.editor.p5js.org/mimi/sketches/ryxHFwf6Z)
+      - [MDN String Documentation](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String)
+      - [NYT API Reference Page](https://developer.nytimes.com/)
+      - [JSON Formatter](https://jsonformatter.curiousconcept.com/)
+      - [Regular Expressions](https://regexr.com/)
+
+1. TEST YOURSELF
+   - Complete the [Quiz](https://docs.google.com/document/d/1KFbYy4XrNpTX4ugPKsi9A5WylwfGZhnq7ESkiyiCJYE/edit?usp=sharing)
+
+2. DO: 
+   - Create a sketch that uses an external data source. Consider building on top of your website assignment. Make it data-rich!
+   - Here are some ideas:
+      - Track personal data over the course of a few days (exercise, sleep, computer use, eating, etc.).  Enter the data manually into a JSON file and visualize the results.
+      - Count word frequencies in two different text sources (i.e. two different authors, two different newspapers, two different political speeches) and visualize the results.
+      - Use [weather data](http://openweathermap.org/) to affect elements in a sketch
+      - Gather data from a google spreadsheet and use in a sketch with loadTable()
+   - APIs to consider.
+      * [ProgrammableWeb](http://www.programmableweb.com/)
+      * http://en.wikipedia.org/wiki/List_of_open_APIs
+      * https://gist.github.com/afeld/4952991
+      * OpenWeatherMap - http://openweathermap.org/API
+      * NYTimes - http://developer.nytimes.com/
+      * The Guardian - http://www.theguardian.com/open-platform
+      * flickr - https://www.flickr.com/services/api/
+      * MTA - http://web.mta.info/developers/developer-data-terms.html#data
+      * Foursquare - https://developer.foursquare.com/
+      * Sunlight Foundation - http://sunlightfoundation.com/api/
+      * [apievangelist.com/](http://apievangelist.com/)
+      * [Museum APIs list](http://museum-api.pbworks.com/w/page/21933420/Museum%C2%A0APIs)
+      * [Cornell bird data](https://confluence.cornell.edu/display/CLOISAPI/eBird-1.1-RecentNearbyObservations)
+
+3. READ / WATCH
+   - [Videos: Images/Video 11.1-11.8](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6aKKsDHZdDvN6oCJ2hRY_Ig)
+   - [Videos: Sound 17.1-17.11](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6aFcVjlDAkkGIixw70s7jpW)
+   - Chapter 7 in Getting Started with P5.js
+   - Additional Resources
+      - [p5.sound reference](http://p5js.org/reference/#/libraries/p5.sound)
+      - [Video/capture: p5.MediaElement reference](http://p5js.org/reference/#/p5.MediaElement)
+
+4. Examples
+   - [Video](https://github.com/CodingTrain/website/tree/master/Tutorials/P5JS/p5.js_video) | [Sound](https://github.com/CodingTrain/website/tree/master/Tutorials/P5JS/p5.js_sound)
+   - [Getting Started with p5.js Chapters 7](https://github.com/lmccart/gswp5.js-code/tree/master/07_Media)
+
+#### Questions ([example questions](Example-Questions))
+   - Your question here
+
+ 
+#### Homework Links
+   * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
