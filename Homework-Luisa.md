@@ -77,6 +77,7 @@ function draw() {
   * Ada Jiang - [sketch](https://editor.p5js.org/ada10086/sketches/SytG2QgsQ), [Blog](https://adajiang930018795.wordpress.com/2018/10/14/w5-strips-sketch/)
   * Hannah -- [blog](https://www.hannahtardie.com/itp/icmblog/2018/10/14/week-5-objects), [sketch](https://editor.p5js.org/hannahtardie/sketches/ByEFEkgjQ)
 * Dana Elkis -- [FinalSketch](https://editor.p5js.org/danaelkis/sketches/ryLlkG-j7), [BLOG](https://pinkeey9.wixsite.com/danaelkisblog/blog/icm-pcomp)
+* Emily Lin -- [blog](https://emilylinprocess.blog/2018/10/12/icm-wk-5-object-oriented/), [sketch](https://editor.p5js.org/elinsterz/sketches/B1ICMR0cm) -- 
 
 
 
