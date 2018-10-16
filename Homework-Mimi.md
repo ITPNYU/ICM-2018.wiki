@@ -70,7 +70,7 @@ A big part of learning at ITP is learning from each other. So share your work an
    * Noah
    * Chenyu
    * Morgan
-   * Nianqi
+   * Nianqi --[Blog Post](https://wp.nyu.edu/nianqi/2018/10/16/w6-html-and-css/), [Sketch](https://editor.p5js.org/Nianqi0802/sketches/BJGXQ9ZjQ)
    * Zhe
    * Clareese
    * Yunze -- [Blog Post](https://wp.nyu.edu/yunze/2018/10/16/icm-6/), [Sketch](https://editor.p5js.org/Yunze/sketches/SyWdVCGom)
