@@ -65,6 +65,27 @@ A big part of learning at ITP is learning from each other. So share your work an
    * Wenjing
    * Helen
 
+##### Present on Data
+   * Your name here
+   * Your name here
+   * Your name here
+   * Your name here
+   * Your name here
+   * Your name here
+   * Your name here
+   * Your name here
+   * Your name here
+
+##### Present on Sound/Video
+   * Your name here
+   * Your name here
+   * Your name here
+   * Your name here
+   * Your name here
+   * Your name here
+   * Your name here
+   * Your name here
+   * Your name here
 ***
 
 ## Week 6
