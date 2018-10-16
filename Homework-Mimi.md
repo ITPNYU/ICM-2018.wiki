@@ -58,11 +58,13 @@ A big part of learning at ITP is learning from each other. So share your work an
     console.log("HELLO");
     serial.write(1);
   }, 1000);` Is it necessary? - Jenny
+- Thinking about static vs. relative positioning. How can you make sure the position of your elements will be the same across platforms and different people’s browser windows? - Maya
+- How do developers use the web inspector/developing tools? What is its purpose? - Maya
 
  
 #### Homework Links
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
-   * Maya
+   * Maya --[Blog Post](https://www.mayapruitt.com/icm/2018/10/15/week-six-the-dom), [Sketch](https://editor.p5js.org/mpruitt/sketches/ryMQP0Gi7)
    * Olivia -- [Blog Post](https://oliviakung.com/blog/icm6), [Very Odd Sketch](https://editor.p5js.org/ok550@nyu.edu/sketches/rJr2U3MjX)
    * Nun
    * Noah
