@@ -73,7 +73,7 @@ A big part of learning at ITP is learning from each other. So share your work an
    * Morgan --[Blog Post](https://www.morganmueller.com/itp-blog/2018/10/16/the-dom-and-style-elements), [Sketch](https://editor.p5js.org/morgan.muellerb@gmail.com/sketches/B1AQMafjX)
    * Nianqi --[Blog Post](https://wp.nyu.edu/nianqi/2018/10/16/w6-html-and-css/), [Sketch](https://editor.p5js.org/Nianqi0802/sketches/BJGXQ9ZjQ)
    * Zhe -- [Blog Post](https://wp.nyu.edu/zw2043/2018/10/16/week6/), [Sketch](https://editor.p5js.org/zw2043/sketches/Skt-B6GjX)
-   * Clareese
+   * Clareese [Blog Post](https://clareesehillnyuitp.tumblr.com/post/179115795509/dom-css-html) [Sketch](https://editor.p5js.org/cgh219@nyu.edu/sketches/HJ9q4mT9Q)
    * Yunze -- [Blog Post](https://wp.nyu.edu/yunze/2018/10/16/icm-6/), [Sketch](https://editor.p5js.org/Yunze/sketches/SyWdVCGom)
    * Bora -- [Blog Post](https://github.com/aydintugbora/itp_icm_blog/wiki/Week-6-P5-Serial-control,-Html-Css-and-Attempts-at-a-Simulator), [Sketch](https://editor.p5js.org/bora.aydintug@gmail.com/sketches/ByV_FvQsQ)
    * Jenny -- [Blog Post](https://www.jenny-lin.com/blog-1/interacting-diamonds), [Sketch](https://editor.p5js.org/wcl341@nyu.edu/sketches/Sy7As0GiQ)
