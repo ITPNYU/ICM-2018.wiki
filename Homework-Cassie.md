@@ -269,6 +269,7 @@ function draw() {
       - [Drawing Conclusions From Data](https://source.opennews.org/articles/statistically-sound-data-journalism/)
       - [The Library of Missing Datasets](http://mimionuoha.com/the-library-of-missing-datasets/)
       - [Inform/Transform](http://mimionuoha.com/informtransform/)
+      - [One Coffee? Your Total Is Some Personal Data.](http://nymag.com/intelligencer/2018/08/shiru-cafs-offer-students-free-coffee-for-harvested-data.html)
 
 2. TEST YOURSELF
    - Complete the optional [Quiz](https://docs.google.com/document/d/1vIeT0pG14I8RxDmL7bQUrw5riw4UVXJqghhB1fi3Yhk/edit?usp=sharing)
