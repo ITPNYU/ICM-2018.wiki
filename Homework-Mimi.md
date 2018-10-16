@@ -54,10 +54,10 @@ A big part of learning at ITP is learning from each other. So share your work an
 #### Questions ([example questions](Example-Questions))
   * Your question here
 - How can I animate things in web using animate()?? -Helen
-- What does these lines of codes do "setInterval(function() {
+- What does these lines of codes do `setInterval(function() {
     console.log("HELLO");
     serial.write(1);
-  }, 1000);" Is it necessary? - Jenny
+  }, 1000);` Is it necessary? - Jenny
 
  
 #### Homework Links
