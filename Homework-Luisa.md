@@ -14,7 +14,6 @@ A big part of learning at ITP is learning from each other. So share your work an
       * [Create Element](https://editor.p5js.org/mimi/sketches/S1QYGwYn-)
       * [Mouse Events](https://editor.p5js.org/mimi/sketches/SkfpMvt3-)
       * [Slider](https://editor.p5js.org/mimi/sketches/HytZ7wF2b)
-      * [Mouse Controlled Face](https://editor.p5js.org/mimi/sketches/Bk9zx-N0)
       * [Simple Serial](https://editor.p5js.org/mimi/sketches/HyCQH3Xpb)
 
 * TEST YOURSELF
