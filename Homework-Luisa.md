@@ -134,7 +134,7 @@ function draw() {
 * Lillian Ritchie -- [blog](https://wp.nyu.edu/lillianritchie/2018/10/15/icm-week-5-googly-eyes/), [googly eyes](https://editor.p5js.org/lillianr/sketches/BykhIWT9Q)
 * Lydia Jessup -- [Blog Post](https://lydiapjessup.tumblr.com/post/179099345580/icm-week-5-hw-objects), [Color Blocking Sketch](https://editor.p5js.org/lpj234@nyu.edu/sketches/H1EMwEZsX)
 * Sid Chou -- [Blog Post](https://sidchoublog.wordpress.com/2018/10/16/icm-week-6/), [golden ratio](https://editor.p5js.org/sidchou/sketches/HJCY8tI9X)
-
+* Joy Antwi -- [sketch] (https://editor.p5js.org/joyantwi/sketches/BykHFSQsX)
 
 
 ## Week 4
