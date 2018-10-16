@@ -80,7 +80,7 @@ A big part of learning at ITP is learning from each other. So share your work an
    * Ashley -- [Blog Post](https://ashleyjanelewis.com/2018/10/16/the-dom/), [Sketch](https://editor.p5js.org/ajl774@nyu.edu/sketches/r1HJFImoX)
    * Su
    * Abi
-   * Wenjing
+   * Wenjing -- [Blog Post](https://jingdezign.wordpress.com/2018/10/16/icm-wk6-html/), [Sketch](https://editor.p5js.org/Wenjingliu/sketches/ryHVLL7jm)
    * Helen
 
 ## Week 5
