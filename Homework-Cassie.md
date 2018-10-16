@@ -264,6 +264,7 @@ function draw() {
    - [JSON Formatter](https://jsonformatter.curiousconcept.com/)
    - [Regular Expressions](https://regexr.com/)
    - [Corpora](https://github.com/dariusk/corpora)
+   - [Dog CEO API](https://dog.ceo/)
    - Articles
       - [An Artist Put Tinder and LinkedIn Profile Pics Side-By-Side](https://creators.vice.com/en_us/article/wnp4gb/an-artist-is-putting-tinder-and-linkedin-profile-pics-side-by-side)
       - [Drawing Conclusions From Data](https://source.opennews.org/articles/statistically-sound-data-journalism/)
