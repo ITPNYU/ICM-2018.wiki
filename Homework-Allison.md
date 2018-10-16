@@ -239,8 +239,14 @@ your code.)
 
 ### Read and watch for next week
 
-Please watch videos TK. Review and [contribute to this wiki list of
-data sources](https://github.com/ITPNYU/ICM-2017/wiki/Data-Sources) in
+Please watch the following videos:
+
+* [Videos 10.0-10.10](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6a-SQiI4RtIwuOrLJGnel0r)
+* [Pick 1 of the APIs to learn about from videos 10.8 to 10.12](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6a-SQiI4RtIwuOrLJGnel0r)
+
+Read Chapter 12 in *Getting Started with P5.js* for more details.
+
+Review and [contribute to this wiki list of data sources](https://github.com/ITPNYU/ICM-2018/wiki/Data-Sources) in
 anticipation of in-class exercises next week.
 
 To read:
