@@ -63,7 +63,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 #### Homework Links
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
    * Maya
-   * Olivia
+   * Olivia -- [Blog Post](https://oliviakung.com/blog/icm6), [Very Odd Sketch](https://editor.p5js.org/ok550@nyu.edu/sketches/rJr2U3MjX)
    * Nun
    * Noah
    * Chenyu
