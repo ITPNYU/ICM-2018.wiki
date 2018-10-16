@@ -403,6 +403,11 @@ Create a sketch that includes (all of these):
 
 ## Week 7
 0. IN-CLASS
+      - [Bora's Bounce Issue](https://editor.p5js.org/mimi/sketches/rku76U5c7)
+      - [Colliding Balls](https://editor.p5js.org/mimi/sketches/H1jTD2Qi7)
+      - [Serial Face](https://editor.p5js.org/mimi/sketches/SyjugBMj7)
+      - [A string walks into a bar...](https://editor.p5js.org/mimi/sketches/rJefa-ThZ)
+      - [Trump and Putin on the NYT](https://editor.p5js.org/mimi/sketches/HkBZPQzi7)
       - [MDN String Documentation](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String)
       - [NYT API Reference Page](https://developer.nytimes.com/)
       - [JSON Formatter](https://jsonformatter.curiousconcept.com/)
