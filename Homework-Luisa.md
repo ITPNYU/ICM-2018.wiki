@@ -133,6 +133,7 @@ function draw() {
 * Winnie Yoe -- [blog](http://www.winnieyoe.com/icm/week-5-sol-lewitt-machine), [Sol Lewitt](https://editor.p5js.org/wwy203@nyu.edu/sketches/S1Y6C1_5m)
 * Anna Gudnason -- [blog](https://wp.nyu.edu/annagudnason/2018/10/15/icm-converting-existing-sketches-to-classes/), [sketch](https://editor.p5js.org/ag3439/sketches/BJMGkICq7)
 * Lillian Ritchie -- [blog](https://wp.nyu.edu/lillianritchie/2018/10/15/icm-week-5-googly-eyes/), [googly eyes](https://editor.p5js.org/lillianr/sketches/BykhIWT9Q)
+* Lydia Jessup -- [Blog Post](https://lydiapjessup.tumblr.com/post/179099345580/icm-week-5-hw-objects), [Color Blocking Sketch](https://editor.p5js.org/lpj234@nyu.edu/sketches/H1EMwEZsX)
 
 
 
