@@ -60,6 +60,7 @@ A big part of learning at ITP is learning from each other. So share your work an
   }, 1000);` Is it necessary? - Jenny
 - Thinking about static vs. relative positioning. How can you make sure the position of your elements will be the same across platforms and different people’s browser windows? - Maya
 - How do developers use the web inspector/developing tools? What is its purpose? - Maya
+- How do we make html elements e.g. slide handle decimal values? - Nun
 
  
 #### Homework Links
