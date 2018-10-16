@@ -113,7 +113,7 @@ function draw() {
    * Is there a shortcut such as += or -- to multiply and divide the variable's value? Marcela
 * In the 3rd question of the quiz, I did [this](https://editor.p5js.org/mardefronteira/sketches/rkwvjJY9Q), and in one version I forgot to put () after IsOver. That caused the sketch to delete all my bubbles in a weird order. Why is that? Marcela
 * Is there an easy way to rotate an instance of a class without affecting other instances? Eva
-* Is there is a way to create a grid with arrays, instead of for loops ? If so, then is it better practice to use arrays instead of for loops for grids? Emily
+* Is there is a way to create a grid with arrays, instead of for loops ? If so, then is it better practice to use arrays instead of for loops for grids? How do you index an array within an array? Emily
 * Can you have an array in an a class? Emily
 * What is the definition of object? Marcela
 * Can you explain a little bit about forLoops in the setup vs. draw // why they have to be separate and why they can sometimes be together. I was getting a lot of errors when I had my array.length in the draw section for the mouse Splice homework that certain functions I declared in the class were not defined, but it seemed that when I fixed my forLoop the error went away. It is also confusing why in the setup you can have an i < 100 (to create the 100 balls) in the setup but then in the draw it is i<array.length. Why can't I just declare array.length = 100 in the draw function then use array.length in both for loops?   Hannah 
@@ -129,7 +129,7 @@ function draw() {
   * Ada Jiang - [sketch1](https://editor.p5js.org/ada10086/sketches/SytG2QgsQ), [sketch2](https://editor.p5js.org/ada10086/sketches/HJPGi7MoQ), [Blog](https://adajiang930018795.wordpress.com/2018/10/14/w5-strips-sketch/)
   * Hannah -- [blog](https://www.hannahtardie.com/itp/icmblog/2018/10/14/week-5-objects), [sketch](https://editor.p5js.org/hannahtardie/sketches/ByEFEkgjQ)
 * Dana Elkis -- [FinalSketch](https://editor.p5js.org/danaelkis/sketches/ryLlkG-j7), [BLOG](https://pinkeey9.wixsite.com/danaelkisblog/blog/icm-pcomp)
-* Emily Lin -- [blog](https://emilylinprocess.blog/2018/10/12/icm-wk-5-object-oriented/), [sketch](https://editor.p5js.org/elinsterz/sketches/B1ICMR0cm) 
+* Emily Lin -- [blog](https://emilylinprocess.blog/2018/10/12/icm-wk-5-object-oriented/), [sketch](https://editor.p5js.org/elinsterz/sketches/B1ICMR0cm) [sketch 2] (https://editor.p5js.org/lpj234@nyu.edu/sketches/H1EMwEZsX)
 * Winnie Yoe -- [blog](http://www.winnieyoe.com/icm/week-5-sol-lewitt-machine), [Sol Lewitt](https://editor.p5js.org/wwy203@nyu.edu/sketches/S1Y6C1_5m)
 * Anna Gudnason -- [blog](https://wp.nyu.edu/annagudnason/2018/10/15/icm-converting-existing-sketches-to-classes/), [sketch](https://editor.p5js.org/ag3439/sketches/BJMGkICq7)
 * Lillian Ritchie -- [blog](https://wp.nyu.edu/lillianritchie/2018/10/15/icm-week-5-googly-eyes/), [googly eyes](https://editor.p5js.org/lillianr/sketches/BykhIWT9Q)
