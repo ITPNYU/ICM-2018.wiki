@@ -257,7 +257,8 @@ function draw() {
 ***
 
 ## Week 7
-0. IN-CLASS
+0. [SIGN UP TO PRESENT](https://docs.google.com/spreadsheets/d/1fbygps8f7B3lefYXDPFVMotO6aFqME4F_l3h84cCESo/edit?usp=sharing)
+1. IN-CLASS
    - [MDN String Documentation](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String)
    - [NYT API Reference Page](https://developer.nytimes.com/)
    - [JSON Formatter](https://jsonformatter.curiousconcept.com/)
@@ -269,10 +270,10 @@ function draw() {
       - [The Library of Missing Datasets](http://mimionuoha.com/the-library-of-missing-datasets/)
       - [Inform/Transform](http://mimionuoha.com/informtransform/)
 
-1. TEST YOURSELF
-   - Complete the [Quiz](https://docs.google.com/document/d/1vIeT0pG14I8RxDmL7bQUrw5riw4UVXJqghhB1fi3Yhk/edit?usp=sharing)
+2. TEST YOURSELF
+   - Complete the optional [Quiz](https://docs.google.com/document/d/1vIeT0pG14I8RxDmL7bQUrw5riw4UVXJqghhB1fi3Yhk/edit?usp=sharing)
 
-2. DO: 
+3. DO: 
    - Create a sketch that uses an external data source. Consider building on top of your website assignment. Make it data-rich!
    - Here are some ideas:
       - Track personal data over the course of a few days (exercise, sleep, computer use, eating, etc.).  Enter the data manually into a JSON file and visualize the results.
@@ -281,7 +282,7 @@ function draw() {
       - Gather data from a google spreadsheet and use in a sketch with loadTable()
    - [APIs to consider](https://github.com/ITPNYU/ICM-2018/wiki/Data-Sources)
       
-3. READ / WATCH
+4. READ / WATCH
    - [Week 8: Video & Sound](https://github.com/ITPNYU/ICM-2018/blob/master/weeks/08_media.md)
    - [Videos: Images/Video 11.1-11.8](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6aKKsDHZdDvN6oCJ2hRY_Ig)
    - [Videos: Sound 17.1-17.11](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6aFcVjlDAkkGIixw70s7jpW)
@@ -290,6 +291,6 @@ function draw() {
       - [p5.sound reference](http://p5js.org/reference/#/libraries/p5.sound)
       - [Video/capture: p5.MediaElement reference](http://p5js.org/reference/#/p5.MediaElement)
 
-4. Examples
+5. EXAMPLES
    - [Video](https://github.com/CodingTrain/website/tree/master/Tutorials/P5JS/p5.js_video) | [Sound](https://github.com/CodingTrain/website/tree/master/Tutorials/P5JS/p5.js_sound)
    - [Getting Started with p5.js Chapters 7](https://github.com/lmccart/gswp5.js-code/tree/master/07_Media)
