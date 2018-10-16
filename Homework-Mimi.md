@@ -78,7 +78,7 @@ A big part of learning at ITP is learning from each other. So share your work an
    * Bora -- [Blog Post](https://github.com/aydintugbora/itp_icm_blog/wiki/Week-6-P5-Serial-control,-Html-Css-and-Attempts-at-a-Simulator), [Sketch](https://editor.p5js.org/bora.aydintug@gmail.com/sketches/ByV_FvQsQ)
    * Jenny -- [Blog Post](https://www.jenny-lin.com/blog-1/interacting-diamonds), [Sketch](https://editor.p5js.org/wcl341@nyu.edu/sketches/Sy7As0GiQ)
    * Ashley -- [Blog Post](https://ashleyjanelewis.com/2018/10/16/the-dom/), [Sketch](https://editor.p5js.org/ajl774@nyu.edu/sketches/r1HJFImoX)
-   * Su
+   * Su--[Blog Post](https://medium.com/@sh5304/icm-week-6-a78a3157d1f6), [Sketch](https://editor.p5js.org/sh5304@nyu.edu/sketches/B1XZjK7om)
    * Abi -- [Blog Post](), [Sketch](https://editor.p5js.org/full/SyIpStmiQ)
    * Wenjing -- [Blog Post](https://jingdezign.wordpress.com/2018/10/16/icm-wk6-html/), [Sketch](https://editor.p5js.org/Wenjingliu/sketches/ryHVLL7jm)
    * Helen
