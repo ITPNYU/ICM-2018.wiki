@@ -79,7 +79,7 @@ A big part of learning at ITP is learning from each other. So share your work an
    * Jenny -- [Blog Post](https://www.jenny-lin.com/blog-1/interacting-diamonds), [Sketch](https://editor.p5js.org/wcl341@nyu.edu/sketches/Sy7As0GiQ)
    * Ashley -- [Blog Post](https://ashleyjanelewis.com/2018/10/16/the-dom/), [Sketch](https://editor.p5js.org/ajl774@nyu.edu/sketches/r1HJFImoX)
    * Su
-   * Abi
+   * Abi -- [Blog Post](), [Sketch](https://editor.p5js.org/full/SyIpStmiQ)
    * Wenjing -- [Blog Post](https://jingdezign.wordpress.com/2018/10/16/icm-wk6-html/), [Sketch](https://editor.p5js.org/Wenjingliu/sketches/ryHVLL7jm)
    * Helen
 
