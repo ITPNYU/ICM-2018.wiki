@@ -5,6 +5,68 @@ A big part of learning at ITP is learning from each other. So share your work an
 2. Contribute a question.
 3. Post documentation in the form of a blog post.  Ideally something visual, some written thoughts, and code.  If you are struggling with your sketch and can't get things to work, you should feel free to put your energy into writing about what didn't work (and vent any frustrations!).
 
+## Week 7
+0. IN-CLASS
+      - [Bora's Bounce Issue](https://editor.p5js.org/mimi/sketches/rku76U5c7)
+      - [Colliding Balls](https://editor.p5js.org/mimi/sketches/H1jTD2Qi7)
+      - [Serial Face](https://editor.p5js.org/mimi/sketches/SyjugBMj7)
+      - [A string walks into a bar...](https://editor.p5js.org/mimi/sketches/rJefa-ThZ)
+      - [Trump and Putin on the NYT](https://editor.p5js.org/mimi/sketches/HkBZPQzi7)
+      - [MDN String Documentation](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String)
+      - [NYT API Reference Page](https://developer.nytimes.com/)
+      - [JSON Formatter](https://jsonformatter.curiousconcept.com/)
+      - [Regular Expressions](https://regexr.com/)
+
+1. TEST YOURSELF
+   - Complete the [Quiz](https://docs.google.com/document/d/1KFbYy4XrNpTX4ugPKsi9A5WylwfGZhnq7ESkiyiCJYE/edit?usp=sharing)
+
+2. DO: 
+   - Create a sketch that uses an external data source. Consider building on top of your website assignment. Make it data-rich!
+   - Here are some ideas:
+      - Track personal data over the course of a few days (exercise, sleep, computer use, eating, etc.).  Enter the data manually into a JSON file and visualize the results.
+      - Count word frequencies in two different text sources (i.e. two different authors, two different newspapers, two different political speeches) and visualize the results.
+      - Use [weather data](http://openweathermap.org/) to affect elements in a sketch
+      - Gather data from a google spreadsheet and use in a sketch with loadTable()
+   - [APIs to consider](https://github.com/ITPNYU/ICM-2018/wiki/Data-Sources)
+      
+3. READ / WATCH
+   - [Week 8: Video & Sound](https://github.com/ITPNYU/ICM-2018/blob/master/weeks/08_media.md)
+   - [Videos: Images/Video 11.1-11.8](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6aKKsDHZdDvN6oCJ2hRY_Ig)
+   - [Videos: Sound 17.1-17.11](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6aFcVjlDAkkGIixw70s7jpW)
+   - Chapter 7 in Getting Started with P5.js
+   - Additional Resources
+      - [p5.sound reference](http://p5js.org/reference/#/libraries/p5.sound)
+      - [Video/capture: p5.MediaElement reference](http://p5js.org/reference/#/p5.MediaElement)
+
+4. Examples
+   - [Video](https://github.com/CodingTrain/website/tree/master/Tutorials/P5JS/p5.js_video) | [Sound](https://github.com/CodingTrain/website/tree/master/Tutorials/P5JS/p5.js_sound)
+   - [Getting Started with p5.js Chapters 7](https://github.com/lmccart/gswp5.js-code/tree/master/07_Media)
+
+#### Questions ([example questions](Example-Questions))
+   - Your question here
+ 
+#### Homework Links
+   * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
+   * Maya
+   * Olivia
+   * Nun
+   * Noah
+   * Chenyu
+   * Morgan
+   * Nianqi
+   * Zhe
+   * Clareese
+   * Yunze
+   * Bora
+   * Jenny
+   * Ashley
+   * Su
+   * Abi
+   * Wenjing
+   * Helen
+
+***
+
 ## Week 6
 *  IN-CLASS:
    * [for...in versus for...of](https://editor.p5js.org/mimi/sketches/ByOh7Kqq7)
@@ -401,45 +463,3 @@ Create a sketch that includes (all of these):
 ***
 ***
 
-## Week 7
-0. IN-CLASS
-      - [Bora's Bounce Issue](https://editor.p5js.org/mimi/sketches/rku76U5c7)
-      - [Colliding Balls](https://editor.p5js.org/mimi/sketches/H1jTD2Qi7)
-      - [Serial Face](https://editor.p5js.org/mimi/sketches/SyjugBMj7)
-      - [A string walks into a bar...](https://editor.p5js.org/mimi/sketches/rJefa-ThZ)
-      - [Trump and Putin on the NYT](https://editor.p5js.org/mimi/sketches/HkBZPQzi7)
-      - [MDN String Documentation](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String)
-      - [NYT API Reference Page](https://developer.nytimes.com/)
-      - [JSON Formatter](https://jsonformatter.curiousconcept.com/)
-      - [Regular Expressions](https://regexr.com/)
-
-1. TEST YOURSELF
-   - Complete the [Quiz](https://docs.google.com/document/d/1KFbYy4XrNpTX4ugPKsi9A5WylwfGZhnq7ESkiyiCJYE/edit?usp=sharing)
-
-2. DO: 
-   - Create a sketch that uses an external data source. Consider building on top of your website assignment. Make it data-rich!
-   - Here are some ideas:
-      - Track personal data over the course of a few days (exercise, sleep, computer use, eating, etc.).  Enter the data manually into a JSON file and visualize the results.
-      - Count word frequencies in two different text sources (i.e. two different authors, two different newspapers, two different political speeches) and visualize the results.
-      - Use [weather data](http://openweathermap.org/) to affect elements in a sketch
-      - Gather data from a google spreadsheet and use in a sketch with loadTable()
-   - [APIs to consider](https://github.com/ITPNYU/ICM-2018/wiki/Data-Sources)
-      
-3. READ / WATCH
-   - [Week 8: Video & Sound](https://github.com/ITPNYU/ICM-2018/blob/master/weeks/08_media.md)
-   - [Videos: Images/Video 11.1-11.8](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6aKKsDHZdDvN6oCJ2hRY_Ig)
-   - [Videos: Sound 17.1-17.11](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6aFcVjlDAkkGIixw70s7jpW)
-   - Chapter 7 in Getting Started with P5.js
-   - Additional Resources
-      - [p5.sound reference](http://p5js.org/reference/#/libraries/p5.sound)
-      - [Video/capture: p5.MediaElement reference](http://p5js.org/reference/#/p5.MediaElement)
-
-4. Examples
-   - [Video](https://github.com/CodingTrain/website/tree/master/Tutorials/P5JS/p5.js_video) | [Sound](https://github.com/CodingTrain/website/tree/master/Tutorials/P5JS/p5.js_sound)
-   - [Getting Started with p5.js Chapters 7](https://github.com/lmccart/gswp5.js-code/tree/master/07_Media)
-
-#### Questions ([example questions](Example-Questions))
-   - Your question here
- 
-#### Homework Links
-   * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
