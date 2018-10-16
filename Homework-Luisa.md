@@ -128,7 +128,7 @@ function draw() {
   * Ada Jiang - [sketch1](https://editor.p5js.org/ada10086/sketches/SytG2QgsQ), [sketch2](https://editor.p5js.org/ada10086/sketches/HJPGi7MoQ), [Blog](https://adajiang930018795.wordpress.com/2018/10/14/w5-strips-sketch/)
   * Hannah -- [blog](https://www.hannahtardie.com/itp/icmblog/2018/10/14/week-5-objects), [sketch](https://editor.p5js.org/hannahtardie/sketches/ByEFEkgjQ)
 * Dana Elkis -- [FinalSketch](https://editor.p5js.org/danaelkis/sketches/ryLlkG-j7), [BLOG](https://pinkeey9.wixsite.com/danaelkisblog/blog/icm-pcomp)
-* Emily Lin -- [blog](https://emilylinprocess.blog/2018/10/12/icm-wk-5-object-oriented/), [sketch](https://editor.p5js.org/elinsterz/sketches/B1ICMR0cm) [sketch 2] (https://editor.p5js.org/lpj234@nyu.edu/sketches/H1EMwEZsX)
+* Emily Lin -- [blog](https://emilylinprocess.blog/2018/10/12/icm-wk-5-object-oriented/), [sketch](https://editor.p5js.org/elinsterz/sketches/B1ICMR0cm), [sketch 2](https://editor.p5js.org/lpj234@nyu.edu/sketches/H1EMwEZsX)
 * Winnie Yoe -- [blog](http://www.winnieyoe.com/icm/week-5-sol-lewitt-machine), [Sol Lewitt](https://editor.p5js.org/wwy203@nyu.edu/sketches/S1Y6C1_5m)
 * Anna Gudnason -- [blog](https://wp.nyu.edu/annagudnason/2018/10/15/icm-converting-existing-sketches-to-classes/), [sketch](https://editor.p5js.org/ag3439/sketches/BJMGkICq7)
 * Lillian Ritchie -- [blog](https://wp.nyu.edu/lillianritchie/2018/10/15/icm-week-5-googly-eyes/), [googly eyes](https://editor.p5js.org/lillianr/sketches/BykhIWT9Q)
