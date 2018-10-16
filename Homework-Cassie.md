@@ -258,10 +258,15 @@ function draw() {
 
 ## Week 7
 0. IN-CLASS
-      - [MDN String Documentation](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String)
-      - [NYT API Reference Page](https://developer.nytimes.com/)
-      - [JSON Formatter](https://jsonformatter.curiousconcept.com/)
-      - [Regular Expressions](https://regexr.com/)
+   - [MDN String Documentation](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String)
+   - [NYT API Reference Page](https://developer.nytimes.com/)
+   - [JSON Formatter](https://jsonformatter.curiousconcept.com/)
+   - [Regular Expressions](https://regexr.com/)
+   - Articles
+      - [An Artist Put Tinder and LinkedIn Profile Pics Side-By-Side](https://creators.vice.com/en_us/article/wnp4gb/an-artist-is-putting-tinder-and-linkedin-profile-pics-side-by-side)
+      - [Drawing Conclusions From Data](https://source.opennews.org/articles/statistically-sound-data-journalism/)
+      - [The Library of Missing Datasets](http://mimionuoha.com/the-library-of-missing-datasets/)
+      - [Inform/Transform](http://mimionuoha.com/informtransform/)
 
 1. TEST YOURSELF
    - Complete the [Quiz](https://docs.google.com/document/d/1vIeT0pG14I8RxDmL7bQUrw5riw4UVXJqghhB1fi3Yhk/edit?usp=sharing)
