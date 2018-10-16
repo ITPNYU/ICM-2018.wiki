@@ -17,7 +17,7 @@ A big part of learning at ITP is learning from each other. So share your work an
       * [Simple Serial](https://editor.p5js.org/mimi/sketches/HyCQH3Xpb)
 
 * TEST YOURSELF
-   - Complete the [Quiz](https://docs.google.com/document/d/10dRVNj65gPFgoxd2EnBqo_b_uRooRqll95WOrPhySdg/edit)
+   - Complete the [Quiz](https://docs.google.com/document/d/1LA7J3S6otHqyBiwzMYV8w_cu8ZxUxD1cCMCyqSVW55I/edit#heading=h.gjdgxs)
 
 * DO: 
    - Create your own HTML page with the following:
