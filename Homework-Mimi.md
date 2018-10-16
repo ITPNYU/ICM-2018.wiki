@@ -67,7 +67,7 @@ A big part of learning at ITP is learning from each other. So share your work an
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
    * Maya --[Blog Post](https://www.mayapruitt.com/icm/2018/10/15/week-six-the-dom), [Sketch](https://editor.p5js.org/mpruitt/sketches/ryMQP0Gi7)
    * Olivia -- [Blog Post](https://oliviakung.com/blog/icm6), [Very Odd Sketch](https://editor.p5js.org/ok550@nyu.edu/sketches/rJr2U3MjX)
-   * Nun
+   * Nun [Blog Post](), [Sketch](https://editor.p5js.org/nt1475@nyu.edu/sketches/ry2KRL7iX)
    * Noah
    * Chenyu
    * Morgan --[Blog Post](https://www.morganmueller.com/itp-blog/2018/10/16/the-dom-and-style-elements), [Sketch](https://editor.p5js.org/morgan.muellerb@gmail.com/sketches/B1AQMafjX)
