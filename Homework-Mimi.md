@@ -75,7 +75,7 @@ A big part of learning at ITP is learning from each other. So share your work an
    * Clareese
    * Yunze -- [Blog Post](https://wp.nyu.edu/yunze/2018/10/16/icm-6/), [Sketch](https://editor.p5js.org/Yunze/sketches/SyWdVCGom)
    * Bora
-   * Jenny
+   * Jenny -- [Blog Post](https://www.jenny-lin.com/blog-1/interacting-diamonds), [Sketch](https://editor.p5js.org/wcl341@nyu.edu/sketches/Sy7As0GiQ)
    * Ashley
    * Su
    * Abi
