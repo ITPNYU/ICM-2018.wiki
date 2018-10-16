@@ -81,7 +81,7 @@ A big part of learning at ITP is learning from each other. So share your work an
    * Su--[Blog Post](https://medium.com/@sh5304/icm-week-6-a78a3157d1f6), [Sketch](https://editor.p5js.org/sh5304@nyu.edu/sketches/B1XZjK7om)
    * Abi -- [Blog Post](), [Sketch](https://editor.p5js.org/full/SyIpStmiQ)
    * Wenjing -- [Blog Post](https://jingdezign.wordpress.com/2018/10/16/icm-wk6-html/), [Sketch](https://editor.p5js.org/Wenjingliu/sketches/ryHVLL7jm)
-   * Helen -- [Blog Post](https://jingdezign.wordpress.com/2018/10/16/icm-wk6-html/), [Sketch](https://editor.p5js.org/Wenjingliu/sketches/ryHVLL7jm)
+   * Helen -- [Blog Post](http://helentang.hosting.nyu.edu/intro-to-comp-media/week-06-icm-html-web/), [Sketch]()
 
 ## Week 5
 ### RESOURCES FROM CLASS
