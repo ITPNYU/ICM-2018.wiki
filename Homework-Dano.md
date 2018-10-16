@@ -94,7 +94,7 @@ void loop()
    * Joseph Baker 
    * MaryAnn Talavera 
    * Jacky Chen 
-   * Stefan Skripak 
+   * Stefan Skripak --[Blog Post](https://www.stefanskripak.com/blog/2018/10/16/icm-week-6-failure-numero-uno), [My Sketch](https://editor.p5js.org/sskripak/sketches/SJvZ5UpqQ)
    * Tanic Nakpresha 
    * Tianyi Xie 
    * Tsimafei Lobiak 
