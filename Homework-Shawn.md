@@ -91,6 +91,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Dylan Dawkins -- [Blog](https://dylandawkinsblog.wordpress.com/2018/10/17/introduction-to-computational-media-week-06/), [Sketch](https://editor.p5js.org/dylandawk/sketches/r1ps38zjQ) -- please move "Period" slider one space at a time! thanks :)
 * Veronica Alfaro -- [Editable Sketch](https://editor.p5js.org/veroalfaro/sketches/SkJR03zsX), [Fullscreen Sketch](https://editor.p5js.org/full/SkJR03zsX), [Blog](https://www.veronica-alfaro.com/blog/2018/10/16/week6-serial-communication-from-arduino-to-p5js) 
 * Suzanne Li -- [Sketch](https://editor.p5js.org/sl7211/sketches/S1fddjEs7), [Blog](https://medium.com/suzanne-blog/icm-week-6-6d92c5ab6bb) 
+* Casey Conchinha -- [Sketch](https://editor.p5js.org/kcconch/sketches/rJJ9TbEsQ), [Blog](https://wp.nyu.edu/cconch/2018/10/17/icm-experiment-006-html-css/) 
 
 ## Week 5
 ### RESOURCES FROM CLASS
