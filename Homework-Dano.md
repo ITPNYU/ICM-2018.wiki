@@ -97,7 +97,7 @@ void loop()
    * Stefan Skripak --[Blog Post](https://www.stefanskripak.com/blog/2018/10/16/icm-week-6-failure-numero-uno), [My Sketch](https://editor.p5js.org/sskripak/sketches/SJvZ5UpqQ)
    * Tanic Nakpresha 
    * Tianyi Xie 
-   * Tsimafei Lobiak 
+   * Tsimafei Lobiak -- [Blog Post](https://wp.nyu.edu/tlobiak/2018/10/17/week-6-p5-arduino/)
    * Tushar Goyal 
    * Elvin Xingyu Ou  -- [Blog Post](https://www.elvinou.info/blog/copy-of-p5-and-arduino)
    * Yuanyuan Wang 
