@@ -95,6 +95,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * SJ -- [Sketch](https://editor.p5js.org/sjzhang/sketches/rJE_Wo0cm)
 * Yuguang (YG) -- [Sketch](https://editor.p5js.org/full/HykvWAViX)
 * Julia -- [sketch](https://editor.p5js.org/juliarichdotcom/sketches/SJ4E2R4s7)
+* Gilad -- [sketch, do fullscreen](https://editor.p5js.org/gdor/sketches/B1R1T3scm)
 
 
 ## Week 5
