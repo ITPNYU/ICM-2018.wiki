@@ -101,7 +101,7 @@ void loop()
    * Tushar Goyal 
    * Elvin Xingyu Ou  -- [Blog Post](https://www.elvinou.info/blog/copy-of-p5-and-arduino)
    * Yuanyuan Wang 
-   * Alizarin Waissberg 
+   * Alizarin Waissberg [Blog Post](http://zroob.com/a-good-night/), [My Sketch](https://editor.p5js.org/AlizarinZ/sketches/S1BVrZNo7)
    * Hunter Thompson 
 ***
 
