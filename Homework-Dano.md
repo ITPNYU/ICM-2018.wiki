@@ -21,7 +21,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 *  IN-CLASS:
    * [Anonymous Function](https://editor.p5js.org/dano/sketches/Hk-h5129Q)
    * [Kill Off Fish with backward for loop and "return" in function](https://editor.p5js.org/dano/sketches/HkfZ3jf9Q)
-   * SERIAL:
+   * SERIAL (Chrome Only):
       1. [Download And Run SerialControl Program](https://github.com/vanevery/p5.serialcontrol/releases) which relays messages back and forth from USB por to P5.
       2. [Simple Read/Write for p5](https://editor.p5js.org/dano/sketches/SJq0FKc97) works with arduino code below
       3. The code below is for the arduino.
