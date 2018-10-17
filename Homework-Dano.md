@@ -100,7 +100,7 @@ void loop()
    * Tsimafei Lobiak -- [Blog Post](https://wp.nyu.edu/tlobiak/2018/10/17/week-6-p5-arduino/)
    * Tushar Goyal -- [blog](https://wp.nyu.edu/tushargoyal/2018/10/17/p5-serial-fractal-tree/) [sketch](https://editor.p5js.org/asd0999/sketches/rklb6SGjm)
    * Elvin Xingyu Ou  -- [Blog Post](https://www.elvinou.info/blog/copy-of-p5-and-arduino)
-   * Yuanyuan Wang 
+   * Yuanyuan Wang  [My Sketch](https://editor.p5js.org/YuanyuanWang2/sketches/B1dEo7NiQ)
    * Alizarin Waissberg [Blog Post](http://zroob.com/a-good-night/), [My Sketch](https://editor.p5js.org/AlizarinZ/sketches/S1BVrZNo7)
    * Hunter Thompson 
 ***
@@ -503,6 +503,5 @@ Training
 Blog
 About
 Press h to open a hovercard with more details.
-
 
 
