@@ -472,7 +472,22 @@ Create a sketch that includes (all of these):
 
 #### Questions ([example questions](Example-Questions))
    - Your question here
- 
+#### Homework Links
+   * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
+   * Billy Bennett 
+   * Daniel Otero 
+   * Joseph Baker 
+   * MaryAnn Talavera 
+   * Jacky Chen 
+   * Stefan Skripak --
+   * Tanic Nakpresha 
+   * Tianyi Xie 
+   * Tsimafei Lobiak -- 
+   * Tushar Goyal 
+   * Elvin Xingyu Ou  -- 
+   * Yuanyuan Wang 
+   * Alizarin Waissberg 
+   * Hunter Thompson 
 
 Write a small message here explaining this change. (Optional)
 © 2018 GitHub, Inc.
