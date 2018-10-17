@@ -89,7 +89,7 @@ void loop()
  
 #### Homework Links
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
-   * Billy Bennett 
+   * Billy Bennett - [My Blog](https://billybennett.tv/icm), [My Sketch](https://editor.p5js.org/billythemusical/sketches/Hy6xVlBjm) 
    * Daniel Otero 
    * Joseph Baker [My Sketch](https://editor.p5js.org/jbakeroats/sketches/ryENXOfim)
    * MaryAnn Talavera 
