@@ -32,7 +32,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 
 #### Homework Links
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
-* Dylan Dawkins -- [Blog](https://dylandawkinsblog.wordpress.com/2018/10/17/introduction-to-computational-media-week-06/), [Sketch](https://editor.p5js.org/dylandawk/sketches/r1ps38zjQ)
+* Dylan Dawkins -- [Blog](https://dylandawkinsblog.wordpress.com/2018/10/17/introduction-to-computational-media-week-06/), [Sketch](https://editor.p5js.org/dylandawk/sketches/r1ps38zjQ) -- please move "Period" slider one space at a time! thanks :)
 
 ## Week 5
 ### RESOURCES FROM CLASS
