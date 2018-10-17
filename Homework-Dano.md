@@ -99,7 +99,7 @@ void loop()
    * Tianyi Xie 
    * Tsimafei Lobiak 
    * Tushar Goyal 
-   * Elvin Xingyu Ou 
+   * Elvin Xingyu Ou  -- [Blog Post] (https://www.elvinou.info/blog/copy-of-p5-and-arduino)
    * Yuanyuan Wang 
    * Alizarin Waissberg 
    * Hunter Thompson 
@@ -447,7 +447,6 @@ Training
 Blog
 About
 Press h to open a hovercard with more details.
-
 
 
 
