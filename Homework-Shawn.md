@@ -94,6 +94,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Casey Conchinha -- [Sketch](https://editor.p5js.org/kcconch/sketches/rJJ9TbEsQ), [Blog](https://wp.nyu.edu/cconch/2018/10/17/icm-experiment-006-html-css/) 
 * SJ -- [Sketch](https://editor.p5js.org/sjzhang/sketches/rJE_Wo0cm)
 * Yuguang (YG) -- [Sketch](https://editor.p5js.org/full/HykvWAViX)
+* Julia -- [sketch](https://editor.p5js.org/juliarichdotcom/sketches/SJ4E2R4s7)
 
 
 ## Week 5
