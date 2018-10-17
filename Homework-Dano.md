@@ -91,7 +91,7 @@ void loop()
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
    * Billy Bennett 
    * Daniel Otero 
-   * Joseph Baker 
+   * Joseph Baker [My Sketch] (https://editor.p5js.org/jbakeroats/sketches/ryENXOfim)
    * MaryAnn Talavera 
    * Jacky Chen 
    * Stefan Skripak --[Blog Post](https://www.stefanskripak.com/blog/2018/10/16/icm-week-6-failure-numero-uno), [My Sketch](https://editor.p5js.org/sskripak/sketches/SJvZ5UpqQ)
