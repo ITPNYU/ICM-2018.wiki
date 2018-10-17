@@ -15,7 +15,11 @@ A big part of learning at ITP is learning from each other. So share your work an
 
 ## Week 7
 0. IN-CLASS
-     
+     - [setTimeout](https://editor.p5js.org/shawn/sketches/H1SaKyrsX)
+     - [loadStrings](https://editor.p5js.org/shawn/sketches/SytGp1HiQ)
+     - [loadJSON](https://editor.p5js.org/shawn/sketches/SyAFZeSsQ)
+     - [Open Weather Map](https://editor.p5js.org/shawn/sketches/r1SrdeSs7)
+
 1. TEST YOURSELF
    - Complete the [Quiz](https://docs.google.com/document/d/1KFbYy4XrNpTX4ugPKsi9A5WylwfGZhnq7ESkiyiCJYE/edit?usp=sharing)
 
