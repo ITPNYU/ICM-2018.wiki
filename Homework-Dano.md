@@ -95,7 +95,7 @@ void loop()
    * MaryAnn Talavera 
    * Jacky Chen 
    * Stefan Skripak --[Blog Post](https://www.stefanskripak.com/blog/2018/10/16/icm-week-6-failure-numero-uno), [My Sketch](https://editor.p5js.org/sskripak/sketches/SJvZ5UpqQ)
-   * Tanic Nakpresha 
+   * Tanic Nakpresha [My Sketch] https://editor.p5js.org/nicktanic/sketches/HJgeuC1257
    * Tianyi Xie 
    * Tsimafei Lobiak -- [Blog Post](https://wp.nyu.edu/tlobiak/2018/10/17/week-6-p5-arduino/)
    * Tushar Goyal -- [blog](https://wp.nyu.edu/tushargoyal/2018/10/17/p5-serial-fractal-tree/) [sketch](https://editor.p5js.org/asd0999/sketches/rklb6SGjm)
