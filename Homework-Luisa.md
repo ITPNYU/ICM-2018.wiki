@@ -51,7 +51,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 #### Questions ([example questions](Example-Questions))
   * Your question here
   * is there special character in js, ie, in html "&Theta" - Sid
-  * 
+  * Slider disappeared when I tried to parent it to a paragraph? - sid
  
 #### Homework Links
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
