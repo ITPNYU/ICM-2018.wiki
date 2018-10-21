@@ -43,7 +43,7 @@ A big part of learning at ITP is learning from each other. So share your work an
    - [Getting Started with p5.js Chapters 7](https://github.com/lmccart/gswp5.js-code/tree/master/07_Media)
 
 #### Questions ([example questions](Example-Questions))
-   - Your question here
+   - Could you explain how Quiz007 question 2 works? - Jenny
  
 #### Homework Links
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
