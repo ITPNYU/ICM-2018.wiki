@@ -66,7 +66,7 @@ A big part of learning at ITP is learning from each other. So share your work an
    * Helen
 
 ##### Present on Data
-   * Your name here
+   * SU HE
    * Your name here
    * Your name here
    * Your name here
