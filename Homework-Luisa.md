@@ -57,6 +57,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 
 #### Homework Links
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
+   * Eva Philips -- [Finding Nemo](https://www.evaphilips.com/intro-to-computational-media/2018/10/21/week-6-finding-nemo),[Finding Nemo Sketch](https://editor.p5js.org/evapphilips/sketches/Sy9SWmKoX)
 
 ## Week 5
 ### RESOURCES FROM CLASS
