@@ -79,7 +79,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 ##### Present on Sound/Video
    * Noah Pivnick
    * Bora Aydintug
-   * Your name here
+   * Morgan Mueller
    * Your name here
    * Your name here
    * Your name here
