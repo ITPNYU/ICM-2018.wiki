@@ -54,6 +54,8 @@ A big part of learning at ITP is learning from each other. So share your work an
   * Slider disappeared when I tried to parent it to a paragraph? - sid
   * If I add DOM elements in my html file, i.e '< p > this is a paragraph < /p >',  how would I set the location of the paragraph anywhere on the window or relative to canvas? - Ada
   * What is the difference between adding style elements inside HTML file with <style>P{}</style> and setting styles in the css file? are there any examples?  - Ada
+  * Is there a way to create more than one p5 canvas on the webpage? - Lydia
+
 
 #### Homework Links
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
