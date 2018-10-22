@@ -55,7 +55,9 @@ A big part of learning at ITP is learning from each other. So share your work an
   * If I add DOM elements in my html file, i.e '< p > this is a paragraph < /p >',  how would I set the location of the paragraph anywhere on the window or relative to canvas? - Ada
   * What is the difference between adding style elements inside HTML file with <style>P{}</style> and setting styles in the css file? are there any examples?  - Ada
   * Is there a way to create more than one p5 canvas on the webpage? - Lydia
-  * Can you add a photo inside an element (div perhaps?) other than the canvas?
+  * Can you add a photo inside an element (div perhaps?) other than the canvas? - Lydia
+  * I had trouble passing elements into functions sometimes. Do you know why this may be happening? I was trying to make one "highlight" function and pass different DOM elements in - Lydia
+  * Is there a best practice for arranging elements on a page? - Lydia
 
 
 #### Homework Links
