@@ -65,7 +65,7 @@ A big part of learning at ITP is learning from each other. So share your work an
    * Eva Philips -- [Finding Nemo](https://www.evaphilips.com/intro-to-computational-media/2018/10/21/week-6-finding-nemo),[Finding Nemo Sketch](https://editor.p5js.org/evapphilips/sketches/Sy9SWmKoX)
    * Ada -- [Blog Post](https://adajiang930018795.wordpress.com/2018/10/19/icm-w6-sketch/), [Haunted Photobooth sketch](https://editor.p5js.org/ada10086/sketches/rksofdUim),[play Haunted Photobooth](https://editor.p5js.org/ada10086/full/rksofdUim), [Animal Sampler sketch](https://editor.p5js.org/ada10086/sketches/SJ8-14tj7), [Play Animal Sampler](https://editor.p5js.org/ada10086/full/SJ8-14tj7)
    * Lydia -- [Blog](https://lydiapjessup.tumblr.com/post/179320117895/icm-week-6-html), [Sketch](https://editor.p5js.org/lpj234@nyu.edu/sketches/B1QTrN5om) 
-   * Emily -- [Blog] (https://wordpress.com/post/emilylinprocess.blog/822), [Sketch] (https://editor.p5js.org/elinsterz/sketches/ByaOUtiom)
+  * Emily -- [Blog](https://emilylinprocess.blog/2018/10/22/icm-wk-6-flowers/), [Sketch](https://editor.p5js.org/elinsterz/sketches/ByaOUtiom)
 
 ## Week 5
 ### RESOURCES FROM CLASS
