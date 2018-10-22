@@ -80,7 +80,7 @@ A big part of learning at ITP is learning from each other. So share your work an
    * Noah Pivnick
    * Bora Aydintug
    * Morgan Mueller
-   * Your name here
+   * Ashley Jane Lewis
    * Your name here
    * Your name here
    * Your name here
