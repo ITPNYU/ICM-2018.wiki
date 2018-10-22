@@ -499,6 +499,7 @@ Create a sketch that includes (all of these):
 
 #### READ + RUN CODE
    * [Machine Learning](https://github.com/ITPNYU/ICM-2018/blob/master/weeks/09_ml.md)
+   * [ml5.js](https://ml5js.org/)
 
 #### Questions ([example questions](Example-Questions))
    * Your question here
