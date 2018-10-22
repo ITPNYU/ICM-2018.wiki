@@ -67,13 +67,13 @@ A big part of learning at ITP is learning from each other. So share your work an
 
 ##### Present on Data
    * SU HE
-   * Your name here
-   * Your name here
-   * Your name here
-   * Your name here
-   * Your name here
-   * Your name here
-   * Your name here
+   * Abi
+   * Wenjing
+   * Helen
+   * Maya
+   * Olivia
+   * Nun
+   * Chenyu
    * Your name here
 
 ##### Present on Sound/Video
