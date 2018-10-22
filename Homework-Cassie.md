@@ -296,3 +296,23 @@ function draw() {
    - *Watch before homework:* [Videos 1 - 7](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA) | *Watch after homework:* [Videos 2.1 - 2.3](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA) 
       - If YouTube bothers you, ask Daniel Shiffman for a link to videos on Google Drive.
    - If you prefer books, Chapters 1-3 of [Getting Started with p5.js](http://amzn.to/2ckixCW) cover the same material. Log into the NYU network [to read it for free](https://ebookcentral.proquest.com/lib/nyulibrary-ebooks/detail.action?docID=4333728).
+
+***
+
+## Week 8
+#### EXAMPLES FROM CLASS:
+   * Coming soon.
+   
+#### TEST YOURSELF: [Complete Quiz for Week 8](https://docs.google.com/document/d/1SOhmVKJbRIX26OUF8HwylqJAWKGpGC0Z6oOGnseyNng/edit?usp=sharing)
+
+#### DO: 
+   - Create a sketch that uses external media (sound, images or video).  Some ideas are:
+      - Make something responsive to microphone input.
+      - Create a "photobooth" with augmented snapshots from a camera. 
+      - Create a "painting" system that colors pixels according to images, video or camera input. 
+   - Create a blog post documenting your work. Also include links to other projects that serve as references, inspiration, or deal with similar ideas as your piece.
+
+#### READ + WATCH + RUN CODE
+   * [Machine Learning](https://github.com/ITPNYU/ICM-2018/blob/master/weeks/09_ml.md)
+   * [Videos: ml5.js](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6YPSwT06y_AEYTqIwbeam3y)
+   * [ml5.js](https://ml5js.org/)
