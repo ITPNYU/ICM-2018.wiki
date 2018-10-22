@@ -303,7 +303,7 @@ function draw() {
 #### EXAMPLES FROM CLASS:
    * Coming soon.
    
-#### TEST YOURSELF: [Complete Quiz for Week 8](https://docs.google.com/document/d/1SOhmVKJbRIX26OUF8HwylqJAWKGpGC0Z6oOGnseyNng/edit?usp=sharing)
+#### TEST YOURSELF: [Complete Quiz for Week 8](https://docs.google.com/document/d/1lITMXGOAp--KIrWu2Jrza7clMkLxBJu5Y97_tEYakkI/edit?usp=sharing)
 
 #### DO: 
    - Create a sketch that uses external media (sound, images or video).  Some ideas are:
