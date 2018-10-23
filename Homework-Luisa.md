@@ -100,6 +100,9 @@ A big part of learning at ITP is learning from each other. So share your work an
   * Can you add a photo inside an element (div perhaps?) other than the canvas? - Lydia
   * I had trouble passing elements into functions sometimes. Do you know why this may be happening? I was trying to make one "highlight" function and pass different DOM elements in - Lydia
   * Is there a best practice for arranging elements on a page? - Lydia
+  * Is there a way to compress variables in p5 when using them to select/adjust elements w/ id tag's in the html file?   Hannah 
+
+
 
 
 #### Homework Links
@@ -111,7 +114,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Winnie -- [Blog](http://www.winnieyoe.com/icm/week-6-tram-history-htmlcss), [Tram History](https://editor.p5js.org/wwy203@nyu.edu/sketches/H123hAssX)
 * Lillian -- [Blog](https://wp.nyu.edu/lillianritchie/2018/10/23/icm-week-6-html-css/), [norbert](https://editor.p5js.org/lillianr/full/Ske0Nf0sjm)
 * Anna -- [Blog](https://wp.nyu.edu/annagudnason/2018/10/23/changing-planets/), [Sketch](https://editor.p5js.org/ag3439/sketches/SyKzpXS57)
-* Hannah [ZOLTAR sketch](https://editor.p5js.org/hannahtardie/sketches/Hy2dIXtim), [3-d sketch](https://editor.p5js.org/hannahtardie/sketches/H1eMYjssQ)
+* Hannah [ZOLTAR sketch](https://editor.p5js.org/hannahtardie/sketches/Hy2dIXtim), [3-d sketch](https://editor.p5js.org/hannahtardie/sketches/H1eMYjssQ), [blog] (https://www.hannahtardie.com/itp/icmblog/2018/10/23/week-6-dom-css-html)
 * Topher -- [Border sketch] (https://editor.p5js.org/topherbb/sketches/SJPnnqysm)
 * Carol -- [Blog](https://wp.nyu.edu/jingjiechen/2018/10/23/icm-week-6-follow-me/), [Sketch](https://editor.p5js.org/chenj232/full/HkzNF-2iX)
 
