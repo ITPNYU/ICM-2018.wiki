@@ -64,7 +64,7 @@ A big part of learning at ITP is learning from each other. So share your work an
    * Ashley
    * Su- [Dating Data Visualization](https://medium.com/@sh5304/icm-week-7-cb69874e8dd3), [Sketch](https://editor.p5js.org/sh5304@nyu.edu/sketches/S1twNBni7)
    * Abi
-   * Wenjing
+   * Wenjing [Blog](https://wordpress.com/view/jingdezign.wordpress.com), [Sketch](https://editor.p5js.org/Wenjingliu/sketches/BJkBji2jX)
    * Helen
 
 ##### Present on Data
