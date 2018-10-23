@@ -52,7 +52,7 @@ A big part of learning at ITP is learning from each other. So share your work an
    * Olivia -- [Blog Post](https://oliviakung.com/blog/icm7), [Sketch](https://editor.p5js.org/ok550@nyu.edu/sketches/SJXMjghjQ)
    * Nun
    * Noah
-   * Chenyu [Blog Post](https://chenyusun.com/icm-week-8) [Sketch]()
+   * Chenyu [Blog Post](https://chenyusun.com/icm-week-8) [Sketch](https://chenyusun.com/icm-week-8)
    * Morgan
    * Nianqi
    * Zhe -- [Blog Post] [Sketch](https://editor.p5js.org/zw2043/sketches/BkJEZrhjQ)
@@ -74,7 +74,7 @@ A big part of learning at ITP is learning from each other. So share your work an
    * Maya
    * Olivia
    * Nun
-   * Chenyu
+   * [Chenyu](https://chenyusun.com/icm-week-8)
    * Jenny
 
 ##### Present on Sound/Video
