@@ -305,7 +305,9 @@ function draw() {
    * [Brightness Mirror](https://editor.p5js.org/cassie/sketches/ByNAfMpsm)
    * [Particle Painting](https://editor.p5js.org/cassie/sketches/Sy5kdGpiX)
    * [Video Painting: Generative Design](https://editor.p5js.org/generative-design/sketches/P_4_3_3_01)
-   * Coming soon.
+   * Just for Cassie to download:
+      * [Video](https://www.dropbox.com/s/i78gzi9crb3nzub/buy2.mov?dl=0)
+      * [Sound](https://www.dropbox.com/s/babo6t8bg6ue0b6/dnb.wav?dl=0)
    
 #### TEST YOURSELF: [Complete Quiz for Week 8](https://docs.google.com/document/d/1lITMXGOAp--KIrWu2Jrza7clMkLxBJu5Y97_tEYakkI/edit?usp=sharing)
 
