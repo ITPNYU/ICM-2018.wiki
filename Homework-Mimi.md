@@ -55,7 +55,7 @@ A big part of learning at ITP is learning from each other. So share your work an
    * Noah [Blog Post] [Sketch](https://editor.p5js.org/nopivnick/sketches/ByiZl5nsm)
    * Chenyu [Blog Post](https://chenyusun.com/icm-week-8) [Sketch](https://chenyusun.com/icm-week-8)
    * Morgan -- [Blog Post](https://www.morganmueller.com/itp-blog/2018/10/23/data-visualization-and-external-apis), [Sketch](https://editor.p5js.org/morgan.muellerb@gmail.com/sketches/SyGKNT9sm)
-   * Nianqi
+   * Nianqi -- [Blog Post](https://wp.nyu.edu/nianqi/2018/10/23/w7-api/) [Sketch](https://editor.p5js.org/Nianqi0802/sketches/ByY0le2oQ)
    * Zhe -- [Blog Post] [Sketch](https://editor.p5js.org/zw2043/sketches/BkJEZrhjQ)
    * Clareese
    * Yunze -- [Blog Post]( http://wp.nyu.edu/yunze/2018/10/23/icm-7/), [Sketch](https://editor.p5js.org/Yunze/sketches/HyV5Um2sQ)
