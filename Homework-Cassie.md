@@ -310,7 +310,7 @@ function draw() {
       - Make something responsive to microphone input.
       - Create a "photobooth" with augmented snapshots from a camera. 
       - Create a "painting" system that colors pixels according to images, video or camera input. 
-   - Create a blog post documenting your work. Also include links to other projects that serve as references, inspiration, or deal with similar ideas as your piece.
+   - Create a blog post documenting your work. **Also include at least two links to other projects that serve as references, inspiration, or deal with similar ideas as your piece.**
 
 #### READ + WATCH + RUN CODE
    * [Watch Videos 1-6](https://www.youtube.com/watch?v=jmznx0Q1fP0&feature=youtu.be&list=PLRqwX-V7Uu6YPSwT06y_AEYTqIwbeam3y)
