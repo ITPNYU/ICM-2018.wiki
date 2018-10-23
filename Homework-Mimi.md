@@ -488,7 +488,10 @@ Create a sketch that includes (all of these):
 
 ## Week 8
 #### EXAMPLES FROM CLASS:
-   * Coming soon.
+   * [menu.json](https://editor.p5js.org/mimi/sketches/B1ZqTRnjQ)
+   * [Commented NYT API Example](https://editor.p5js.org/mimi/sketches/B1J0T1asm)
+   * [Manipulating pixels array](https://editor.p5js.org/mimi/sketches/rkrvL1TjQ)
+   * [get() and set() with Capture from webcam](https://editor.p5js.org/mimi/sketches/ryJLbeao7)
    
 #### TEST YOURSELF: [Complete Quiz for Week 8](https://docs.google.com/document/d/1SOhmVKJbRIX26OUF8HwylqJAWKGpGC0Z6oOGnseyNng/edit?usp=sharing)
 
