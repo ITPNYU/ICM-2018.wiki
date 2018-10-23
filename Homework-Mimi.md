@@ -74,7 +74,7 @@ A big part of learning at ITP is learning from each other. So share your work an
    * Olivia
    * Nun
    * Chenyu
-   * Your name here
+   * Jenny
 
 ##### Present on Sound/Video
    * Noah Pivnick
