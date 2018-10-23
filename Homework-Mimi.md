@@ -63,13 +63,13 @@ A big part of learning at ITP is learning from each other. So share your work an
    * Jenny - [Dating Data Visualization](https://www.jenny-lin.com/blog-1/data-visualization), [Sketch](https://editor.p5js.org/wcl341@nyu.edu/sketches/ByeN0M_js7)
    * Ashley - [Blog Post](https://ashleyjanelewis.com/2018/10/24/icm-wk-7/), [Sketch](https://editor.p5js.org/ajl774@nyu.edu/sketches/H122Gv2j7)
    * Su- [Dating Data Visualization](https://medium.com/@sh5304/icm-week-7-cb69874e8dd3), [Sketch](https://editor.p5js.org/sh5304@nyu.edu/sketches/S1twNBni7)
-   * Abi - [Sketch][Sketch](https://editor.p5js.org/sh5304@nyu.edu/sketches/S1twNBni7)
+   * Abi - [Sketch](https://editor.p5js.org/sh5304@nyu.edu/sketches/S1twNBni7)
    * Wenjing [Blog](https://wordpress.com/view/jingdezign.wordpress.com), [Sketch](https://editor.p5js.org/Wenjingliu/sketches/BJkBji2jX)
    * Helen
 
 ##### Present on Data
    * SU HE
-   * Abi
+   * [Abi](https://editor.p5js.org/sh5304@nyu.edu/sketches/S1twNBni7)
    * Wenjing
    * Helen
    * Maya
