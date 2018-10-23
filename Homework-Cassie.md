@@ -313,6 +313,7 @@ function draw() {
    - Create a blog post documenting your work. Also include links to other projects that serve as references, inspiration, or deal with similar ideas as your piece.
 
 #### READ + WATCH + RUN CODE
-   * [Machine Learning](https://github.com/ITPNYU/ICM-2018/blob/master/weeks/09_ml.md)
-   * [Videos: ml5.js](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6YPSwT06y_AEYTqIwbeam3y)
+   * [Watch Videos 1-6](https://www.youtube.com/watch?v=jmznx0Q1fP0&feature=youtu.be&list=PLRqwX-V7Uu6YPSwT06y_AEYTqIwbeam3y)
+   * [Run Examples](https://github.com/ml5js/ml5-examples/tree/master/p5js)
+   * [Intro to Machine Learning](https://github.com/ITPNYU/ICM-2018/blob/master/weeks/09_ml.md)
    * [ml5.js](https://ml5js.org/)
