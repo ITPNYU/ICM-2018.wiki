@@ -112,6 +112,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Lillian -- [Blog](https://wp.nyu.edu/lillianritchie/2018/10/23/icm-week-6-html-css/), [norbert](https://editor.p5js.org/lillianr/full/Ske0Nf0sjm)
 * Anna -- [Blog](https://wp.nyu.edu/annagudnason/2018/10/23/changing-planets/), [Sketch](https://editor.p5js.org/ag3439/sketches/SyKzpXS57)
 * Hannah [ZOLTAR sketch](https://editor.p5js.org/hannahtardie/sketches/Hy2dIXtim), [3-d sketch](https://editor.p5js.org/hannahtardie/sketches/H1eMYjssQ)
+* Topher [Border sketch] (https://editor.p5js.org/topherbb/sketches/SJPnnqysm)
 
 ## Week 5
 ### RESOURCES FROM CLASS
