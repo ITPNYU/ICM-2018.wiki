@@ -118,6 +118,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Topher -- [Border sketch] (https://editor.p5js.org/topherbb/sketches/SJPnnqysm)
 * Carol -- [Blog](https://wp.nyu.edu/jingjiechen/2018/10/23/icm-week-6-follow-me/), [Sketch](https://editor.p5js.org/chenj232/full/HkzNF-2iX)
 * Dana -- [Sketch](https://editor.p5js.org/danaelkis/full/HymBfTjo7)[BLOG](https://pinkeey9.wixsite.com/danaelkisblog/blog/html-dom-css)
+* Joy -- [sketch](https://editor.p5js.org/joyantwi/sketches/Skhomf2im), [Blog](https://joyantwi-itp.tumblr.com/ICM)
 
 ## Week 5
 ### RESOURCES FROM CLASS
