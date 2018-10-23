@@ -7,9 +7,15 @@ A big part of learning at ITP is learning from each other. So share your work an
 
 ## Week 7
 0. IN-CLASS
-      - [Serial Face](https://editor.p5js.org/mimi/sketches/SyjugBMj7)
-      - [A string walks into a bar...](https://editor.p5js.org/mimi/sketches/rJefa-ThZ)
+      - [DOM Video example](https://p5js.org/examples/dom-video.html)
+      - [Shaky canvas example](https://editor.p5js.org/)
+      - [Canvas resize example](https://editor.p5js.org/luisa/sketches/Syy0f6hoQ)
+      - [Square slider example](https://editor.p5js.org/luisa/sketches/r1C1mp2jm)
+      - [Two p5 sketches on the same page (Instance mode)](https://editor.p5js.org/luisa/sketches/Ski8Qa2iX)
       - [Trump and Putin on the NYT](https://editor.p5js.org/mimi/sketches/HkBZPQzi7)
+      - Look into: 
+      - [A string walks into a bar...](https://editor.p5js.org/mimi/sketches/rJefa-ThZ)
+      - References: 
       - [MDN String Documentation](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String)
       - [NYT API Reference Page](https://developer.nytimes.com/)
       - [JSON Formatter](https://jsonformatter.curiousconcept.com/)
