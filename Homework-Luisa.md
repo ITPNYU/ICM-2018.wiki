@@ -109,6 +109,7 @@ A big part of learning at ITP is learning from each other. So share your work an
    * Lydia -- [Blog](https://lydiapjessup.tumblr.com/post/179320117895/icm-week-6-html), [Sketch](https://editor.p5js.org/lpj234@nyu.edu/sketches/B1QTrN5om) 
   * Emily -- [Blog](https://emilylinprocess.blog/2018/10/22/icm-wk-6-flowers/), [Sketch](https://editor.p5js.org/elinsterz/sketches/ByaOUtiom)
 * Winnie -- [Blog](http://www.winnieyoe.com/icm/week-6-tram-history-htmlcss), [Tram History](https://editor.p5js.org/wwy203@nyu.edu/sketches/H123hAssX)
+* Lillian -- [Blog](https://wp.nyu.edu/lillianritchie/2018/10/23/icm-week-6-html-css/), [norbert](https://editor.p5js.org/lillianr/full/Ske0Nf0sjm)
 
 ## Week 5
 ### RESOURCES FROM CLASS
