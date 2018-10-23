@@ -58,7 +58,7 @@ A big part of learning at ITP is learning from each other. So share your work an
    * Clareese
    * Yunze
    * Bora
-   * Jenny
+   * Jenny - [Dating Data Visualization](https://www.jenny-lin.com/blog-1/data-visualization), [Sketch](https://editor.p5js.org/wcl341@nyu.edu/sketches/ByeN0M_js7)
    * Ashley
    * Su
    * Abi
