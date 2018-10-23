@@ -51,7 +51,7 @@ A big part of learning at ITP is learning from each other. So share your work an
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
    * Maya -- [Blog Post](https://www.mayapruitt.com/icm/2018/10/23/week-seven-data-visualization), [Sketch](https://editor.p5js.org/mpruitt/sketches/r1NowfniQ)
    * Olivia -- [Blog Post](https://oliviakung.com/blog/icm7), [Sketch](https://editor.p5js.org/ok550@nyu.edu/sketches/SJXMjghjQ)
-   * Nun
+   * Nun  [Blog Post][Sketch](https://editor.p5js.org/nt1475@nyu.edu/sketches/SyEY0o2s7)
    * Noah
    * Chenyu [Blog Post](https://chenyusun.com/icm-week-8) [Sketch](https://chenyusun.com/icm-week-8)
    * Morgan -- [Blog Post](https://www.morganmueller.com/itp-blog/2018/10/23/data-visualization-and-external-apis), [Sketch](https://editor.p5js.org/morgan.muellerb@gmail.com/sketches/SyGKNT9sm)
