@@ -114,7 +114,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Winnie -- [Blog](http://www.winnieyoe.com/icm/week-6-tram-history-htmlcss), [Tram History](https://editor.p5js.org/wwy203@nyu.edu/sketches/H123hAssX)
 * Lillian -- [Blog](https://wp.nyu.edu/lillianritchie/2018/10/23/icm-week-6-html-css/), [norbert](https://editor.p5js.org/lillianr/full/Ske0Nf0sjm)
 * Anna -- [Blog](https://wp.nyu.edu/annagudnason/2018/10/23/changing-planets/), [Sketch](https://editor.p5js.org/ag3439/sketches/SyKzpXS57)
-* Hannah [ZOLTAR sketch](https://editor.p5js.org/hannahtardie/sketches/Hy2dIXtim), [3-d sketch](https://editor.p5js.org/hannahtardie/sketches/H1eMYjssQ), [blog] (https://www.hannahtardie.com/itp/icmblog/2018/10/23/week-6-dom-css-html)
+* Hannah [ZOLTAR sketch](https://editor.p5js.org/hannahtardie/sketches/Hy2dIXtim), [3-d sketch](https://editor.p5js.org/hannahtardie/sketches/H1eMYjssQ), [blog](https://bit.ly/2AnfWG2)
 * Topher -- [Border sketch] (https://editor.p5js.org/topherbb/sketches/SJPnnqysm)
 * Carol -- [Blog](https://wp.nyu.edu/jingjiechen/2018/10/23/icm-week-6-follow-me/), [Sketch](https://editor.p5js.org/chenj232/full/HkzNF-2iX)
 
