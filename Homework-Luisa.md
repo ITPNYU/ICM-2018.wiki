@@ -66,6 +66,7 @@ A big part of learning at ITP is learning from each other. So share your work an
    * Ada -- [Blog Post](https://adajiang930018795.wordpress.com/2018/10/19/icm-w6-sketch/), [Haunted Photobooth sketch](https://editor.p5js.org/ada10086/sketches/rksofdUim),[play Haunted Photobooth](https://editor.p5js.org/ada10086/full/rksofdUim), [Animal Sampler sketch](https://editor.p5js.org/ada10086/sketches/SJ8-14tj7), [Play Animal Sampler](https://editor.p5js.org/ada10086/full/SJ8-14tj7)
    * Lydia -- [Blog](https://lydiapjessup.tumblr.com/post/179320117895/icm-week-6-html), [Sketch](https://editor.p5js.org/lpj234@nyu.edu/sketches/B1QTrN5om) 
   * Emily -- [Blog](https://emilylinprocess.blog/2018/10/22/icm-wk-6-flowers/), [Sketch](https://editor.p5js.org/elinsterz/sketches/ByaOUtiom)
+* Winnie -- [Blog](http://www.winnieyoe.com/icm/week-6-tram-history-htmlcss), [Tram History](https://editor.p5js.org/wwy203@nyu.edu/sketches/H123hAssX)
 
 ## Week 5
 ### RESOURCES FROM CLASS
