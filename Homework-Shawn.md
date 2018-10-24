@@ -54,7 +54,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 
 ##### Present on Data
    * SJ
-   * Your name here
+   * Ellie Lin
    * Your name here
    * Your name here
    * Your name here
