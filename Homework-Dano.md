@@ -61,7 +61,7 @@ A big part of learning at ITP is learning from each other. So share your work an
    * Joseph Baker 
    * MaryAnn Talavera 
    * Jacky Chen 
-   * Stefan Skripak --
+   * Stefan Skripak -- [Blog - Lost and Found](https://www.stefanskripak.com/blog/2018/10/24/icm-week-7-mta-lost-and-found-data-vis), [Sketch](https://editor.p5js.org/sskripak/sketches/SJEzRfAoX)
    * Tanic Nakpresha 
    * Tianyi Xie [blog](), [sketch](https://editor.p5js.org/Skylarkroam/sketches/rJ2L7dpiQ)
    * Tsimafei Lobiak -- [blog](https://wp.nyu.edu/tlobiak/2018/10/24/week-7-apis/), [sketch](https://editor.p5js.org/Luxone/sketches/ryo63v6j7)
