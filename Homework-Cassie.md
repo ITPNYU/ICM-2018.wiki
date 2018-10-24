@@ -308,6 +308,7 @@ function draw() {
    * Just for Cassie to download:
       * [Video](https://www.dropbox.com/s/i78gzi9crb3nzub/buy2.mov?dl=0)
       * [Sound](https://www.dropbox.com/s/babo6t8bg6ue0b6/dnb.wav?dl=0)
+      * [Song](https://www.dropbox.com/s/ymmdhuwswnxr0gv/Kiss_It_Better.mp3?dl=0)
    
 #### TEST YOURSELF: [Complete Quiz for Week 8](https://docs.google.com/document/d/1lITMXGOAp--KIrWu2Jrza7clMkLxBJu5Y97_tEYakkI/edit?usp=sharing)
 
