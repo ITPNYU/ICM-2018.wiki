@@ -57,7 +57,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 
 #### Homework Links
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
-   * Billy Bennett - [blog post](http://billybennett.tv/ICM/)
+   * Billy Bennett - [blog post](http://billybennett.tv/icm/)
    * Daniel Otero 
    * Joseph Baker [Sketch](https://editor.p5js.org/jbakeroats/sketches/S1pYKZAj7) help
    * MaryAnn Talavera [My Blog] (https://wordpress.com/post/maryanntalavera.wordpress.com/166)
