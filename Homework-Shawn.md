@@ -52,6 +52,8 @@ A big part of learning at ITP is learning from each other. So share your work an
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
 * Dylan -- [Blog](https://dylandawkinsblog.wordpress.com/2018/10/24/introduction-to-computational-media-week-07/), [Sketch](https://editor.p5js.org/dylandawk/sketches/r1ps38zjQ), [Fullscreen](https://editor.p5js.org/dylandawk/full/r1ps38zjQ) -- Can't get particular url to open. NEED HALP!
 
+* Khensu-Ra --[Sketch](https://editor.p5js.org/Khensura25/full/SJlmKi-Ajm), [Fullscreen](https://editor.p5js.org/dylandawk/full/r1ps38zjQ) -- Can't get particular url to open. NEED HALP!
+
 ##### Present on Data
    * SJ
    * Ellie Lin - https://editor.p5js.org/Ellie_Lin/sketches/BJngVM0sX
