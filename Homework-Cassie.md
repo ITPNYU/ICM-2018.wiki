@@ -13,6 +13,41 @@ Assignments are due _before class_ each week. Even if you don't think it's finis
 
 [Homework Responses](https://docs.google.com/spreadsheets/d/1-_vrmrtfE49JQFXoiYOEa2F-0zz_J8Z53fKfYICuW3M/edit?usp=sharing)
 ***
+## Week 8
+#### EXAMPLES FROM CLASS:
+   * [Slit Scan](https://editor.p5js.org/cassie/sketches/HkMvMMaom)
+   * [Brightness Mirror](https://editor.p5js.org/cassie/sketches/ByNAfMpsm)
+   * [Particle Painting](https://editor.p5js.org/cassie/sketches/Sy5kdGpiX)
+   * [Video Painting: Generative Design](https://editor.p5js.org/generative-design/sketches/P_4_3_3_01)
+   * [Song Example](https://editor.p5js.org/cassie/sketches/By0F38Tjm)
+   * [Synthesis Example](https://editor.p5js.org/cassie/sketches/HkvsbwpoQ)
+
+#### INSPIRATION FROM CLASS:
+   * [Slit Scan](http://www.flong.com/texts/lists/slit_scan/)
+   * Nam June Paik [at The Whitney](https://whitney.org/exhibitions/programmed), and [Electronic Superhighway](https://www.youtube.com/watch?v=kZWgSOTn0us)
+   * [Pipilotti Rist](https://www.youtube.com/watch?v=yRnDHu0Fmtk)
+   * [Daniel Rozin](http://www.smoothware.com/danny/)
+   * [jazz.computer](http://jazz.computer/)
+   * [Chrome Music Experiments](https://musiclab.chromeexperiments.com/)
+   * [Scribble Audio](http://scribble.audio/)
+   * [Learning Music](https://learningmusic.ableton.com/)
+   * [How Generative Music Works](https://teropa.info/loop/#/title)
+
+#### TEST YOURSELF: [Complete Quiz for Week 8](https://docs.google.com/document/d/1lITMXGOAp--KIrWu2Jrza7clMkLxBJu5Y97_tEYakkI/edit?usp=sharing)
+
+#### DO: 
+   - Create a sketch that uses external media (sound, images or video).  Some ideas are:
+      - Make something responsive to microphone input.
+      - Create a "photobooth" with augmented snapshots from a camera. 
+      - Create a "painting" system that colors pixels according to images, video or camera input. 
+   - Create a blog post documenting your work. **Also include at least two links to other projects that serve as references, inspiration, or deal with similar ideas as your piece.**
+
+#### READ + WATCH + RUN CODE
+   * [Watch Videos 1-6](https://www.youtube.com/watch?v=jmznx0Q1fP0&feature=youtu.be&list=PLRqwX-V7Uu6YPSwT06y_AEYTqIwbeam3y)
+   * [Run Examples](https://github.com/ml5js/ml5-examples/tree/master/p5js)
+   * [Intro to Machine Learning](https://github.com/ITPNYU/ICM-2018/blob/master/weeks/09_ml.md)
+   * [ml5.js](https://ml5js.org/)
+***
 ## Week 7
 0. [SIGN UP TO PRESENT](https://docs.google.com/spreadsheets/d/1fbygps8f7B3lefYXDPFVMotO6aFqME4F_l3h84cCESo/edit?usp=sharing)
 1. IN-CLASS
@@ -296,40 +331,3 @@ function draw() {
    - *Watch before homework:* [Videos 1 - 7](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA) | *Watch after homework:* [Videos 2.1 - 2.3](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA) 
       - If YouTube bothers you, ask Daniel Shiffman for a link to videos on Google Drive.
    - If you prefer books, Chapters 1-3 of [Getting Started with p5.js](http://amzn.to/2ckixCW) cover the same material. Log into the NYU network [to read it for free](https://ebookcentral.proquest.com/lib/nyulibrary-ebooks/detail.action?docID=4333728).
-
-***
-
-## Week 8
-#### EXAMPLES FROM CLASS:
-   * [Slit Scan](https://editor.p5js.org/cassie/sketches/HkMvMMaom)
-   * [Brightness Mirror](https://editor.p5js.org/cassie/sketches/ByNAfMpsm)
-   * [Particle Painting](https://editor.p5js.org/cassie/sketches/Sy5kdGpiX)
-   * [Video Painting: Generative Design](https://editor.p5js.org/generative-design/sketches/P_4_3_3_01)
-   * [Song Example](https://editor.p5js.org/cassie/sketches/By0F38Tjm)
-   * [Synthesis Example](https://editor.p5js.org/cassie/sketches/HkvsbwpoQ)
-
-#### INSPIRATION FROM CLASS:
-   * [Slit Scan](http://www.flong.com/texts/lists/slit_scan/)
-   * Nam June Paik [at The Whitney](https://whitney.org/exhibitions/programmed), and [Electronic Superhighway](https://www.youtube.com/watch?v=kZWgSOTn0us)
-   * [Pipilotti Rist](https://www.youtube.com/watch?v=yRnDHu0Fmtk)
-   * [Daniel Rozin](http://www.smoothware.com/danny/)
-   * [jazz.computer](http://jazz.computer/)
-   * [Chrome Music Experiments](https://musiclab.chromeexperiments.com/)
-   * [Scribble Audio](http://scribble.audio/)
-   * [Learning Music](https://learningmusic.ableton.com/)
-   * [How Generative Music Works](https://teropa.info/loop/#/title)
-
-#### TEST YOURSELF: [Complete Quiz for Week 8](https://docs.google.com/document/d/1lITMXGOAp--KIrWu2Jrza7clMkLxBJu5Y97_tEYakkI/edit?usp=sharing)
-
-#### DO: 
-   - Create a sketch that uses external media (sound, images or video).  Some ideas are:
-      - Make something responsive to microphone input.
-      - Create a "photobooth" with augmented snapshots from a camera. 
-      - Create a "painting" system that colors pixels according to images, video or camera input. 
-   - Create a blog post documenting your work. **Also include at least two links to other projects that serve as references, inspiration, or deal with similar ideas as your piece.**
-
-#### READ + WATCH + RUN CODE
-   * [Watch Videos 1-6](https://www.youtube.com/watch?v=jmznx0Q1fP0&feature=youtu.be&list=PLRqwX-V7Uu6YPSwT06y_AEYTqIwbeam3y)
-   * [Run Examples](https://github.com/ml5js/ml5-examples/tree/master/p5js)
-   * [Intro to Machine Learning](https://github.com/ITPNYU/ICM-2018/blob/master/weeks/09_ml.md)
-   * [ml5.js](https://ml5js.org/)
