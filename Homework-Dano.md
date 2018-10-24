@@ -54,11 +54,12 @@ A big part of learning at ITP is learning from each other. So share your work an
 
 #### Questions ([example questions](Example-Questions))
    - Is there a good way to upload a sketch from an editing environment like Atom to the web to share? Either to the p5 web editor or elsewhere. - Stefan
+
 #### Homework Links
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
    * Billy Bennett 
    * Daniel Otero 
-   * Joseph Baker 
+   * Joseph Baker [Sketch](https://editor.p5js.org/jbakeroats/sketches/S1pYKZAj7) help
    * MaryAnn Talavera 
    * Jacky Chen 
    * Stefan Skripak -- [Blog - Lost and Found](https://www.stefanskripak.com/blog/2018/10/24/icm-week-7-mta-lost-and-found-data-vis), [Sketch](https://editor.p5js.org/sskripak/sketches/SJEzRfAoX)
