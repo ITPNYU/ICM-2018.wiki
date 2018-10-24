@@ -64,7 +64,7 @@ A big part of learning at ITP is learning from each other. So share your work an
    * Stefan Skripak --
    * Tanic Nakpresha 
    * Tianyi Xie 
-   * Tsimafei Lobiak -- 
+   * Tsimafei Lobiak -- [blog](https://wp.nyu.edu/tlobiak/2018/10/24/week-7-apis/)
    * Tushar Goyal 
    * Elvin Xingyu Ou  -- 
    * Yuanyuan Wang 
