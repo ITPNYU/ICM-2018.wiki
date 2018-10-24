@@ -55,7 +55,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 ##### Present on Data
    * SJ
    * Ellie Lin
-   * Your name here
+   * Casey Conchinha - (https://cargocollective.com/kcconch/Tangible-Search)
    * Your name here
    * Your name here
    * Your name here
