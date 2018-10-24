@@ -61,7 +61,7 @@ A big part of learning at ITP is learning from each other. So share your work an
    * Daniel Otero 
    * Joseph Baker [Sketch](https://editor.p5js.org/jbakeroats/sketches/S1pYKZAj7) help
    * MaryAnn Talavera [My Blog](https://wordpress.com/post/maryanntalavera.wordpress.com/166)
-   * Jacky Chen ['My Blog', ](https://vimeo.com/296788015) [My sketch, ](https://editor.p5js.org/Jackycqm/sketches/B1Sdq0som)[HW2 need help, ](https://docs.google.com/document/d/12LnP2iTptJHAskETZsF8TH2ntMcV5frXGijTNu-L2c8/edit)
+   * Jacky Chen ["My Blog", ](https://vimeo.com/296788015) [My sketch, ](https://editor.p5js.org/Jackycqm/sketches/B1Sdq0som)[HW2 need help, ](https://docs.google.com/document/d/12LnP2iTptJHAskETZsF8TH2ntMcV5frXGijTNu-L2c8/edit)
    * Stefan Skripak -- [Blog - Lost and Found](https://www.stefanskripak.com/blog/2018/10/24/icm-week-7-mta-lost-and-found-data-vis), [Sketch](https://editor.p5js.org/sskripak/sketches/SJEzRfAoX)
    * Tanic Nakpresha 
    * Tianyi Xie [blog](), [sketch](https://editor.p5js.org/Skylarkroam/sketches/rJ2L7dpiQ)
