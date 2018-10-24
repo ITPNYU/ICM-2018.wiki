@@ -63,7 +63,7 @@ A big part of learning at ITP is learning from each other. So share your work an
    * Jacky Chen 
    * Stefan Skripak --
    * Tanic Nakpresha 
-   * Tianyi Xie 
+   * Tianyi Xie [blog](), [sketch](https://editor.p5js.org/Skylarkroam/sketches/rJ2L7dpiQ)
    * Tsimafei Lobiak -- [blog](https://wp.nyu.edu/tlobiak/2018/10/24/week-7-apis/), [sketch](https://editor.p5js.org/Luxone/sketches/ryo63v6j7)
    * Tushar Goyal 
    * Elvin Xingyu Ou  -- 
