@@ -69,7 +69,7 @@ A big part of learning at ITP is learning from each other. So share your work an
    * Tushar Goyal 
    * Elvin Xingyu Ou  -- 
    * Yuanyuan Wang 
-   * Alizarin Waissberg 
+   * Alizarin Waissberg [sketch](https://editor.p5js.org/AlizarinZ/sketches/HyVnkS0oX),
    * Hunter Thompson 
 
 ***
