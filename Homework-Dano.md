@@ -488,6 +488,49 @@ Create a sketch that includes (all of these):
 
 ***
 
+
+## Week 8
+#### EXAMPLES FROM CLASS:
+   * [menu.json](https://editor.p5js.org/mimi/sketches/B1ZqTRnjQ)
+   * [Commented NYT API Example](https://editor.p5js.org/mimi/sketches/B1J0T1asm)
+   * [Manipulating pixels array](https://editor.p5js.org/mimi/sketches/rkrvL1TjQ)
+   * [get() and set() with Capture from webcam](https://editor.p5js.org/mimi/sketches/ryJLbeao7)
+   
+#### TEST YOURSELF: [Complete Quiz for Week 8](https://docs.google.com/document/d/1SOhmVKJbRIX26OUF8HwylqJAWKGpGC0Z6oOGnseyNng/edit?usp=sharing)
+
+#### DO: 
+   - Create a sketch that uses external media (sound, images or video).  Some ideas are:
+      - Make something responsive to microphone input.
+      - Create a "photobooth" with augmented snapshots from a camera. 
+      - Create a "painting" system that colors pixels according to images, video or camera input. 
+   - Create a blog post documenting your work. Also include links to other projects that serve as references, inspiration, or deal with similar ideas as your piece.
+
+#### READ + RUN CODE
+   * [Watch Videos 1-6](https://www.youtube.com/watch?v=jmznx0Q1fP0&feature=youtu.be&list=PLRqwX-V7Uu6YPSwT06y_AEYTqIwbeam3y)
+   * [Run Examples](https://github.com/ml5js/ml5-examples/tree/master/p5js)
+   * [Intro to Machine Learning](https://github.com/ITPNYU/ICM-2018/blob/master/weeks/09_ml.md)
+   * [ml5.js](https://ml5js.org/)
+
+#### Questions ([example questions](Example-Questions))
+   * Your question here
+ 
+#### Homework Links
+   * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
+   * Billy Bennett 
+   * Daniel Otero 
+   * Joseph Baker 
+   * MaryAnn Talavera 
+   * Jacky Chen 
+   * Stefan Skripak --
+   * Tanic Nakpresha 
+   * Tianyi Xie 
+   * Tsimafei Lobiak -- 
+   * Tushar Goyal 
+   * Elvin Xingyu Ou  -- 
+   * Yuanyuan Wang 
+   * Alizarin Waissberg 
+   * Hunter Thompson 
+
 Write a small message here explaining this change. (Optional)
 © 2018 GitHub, Inc.
 Terms
