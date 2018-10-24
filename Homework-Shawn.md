@@ -57,7 +57,7 @@ A big part of learning at ITP is learning from each other. So share your work an
    * Ellie Lin - https://editor.p5js.org/Ellie_Lin/sketches/BJngVM0sX
    * Casey Conchinha - (https://cargocollective.com/kcconch/Tangible-Search)
    * Jasper https://editor.p5js.org/SORYONE/full/SywwNFsj7
-   * Veronica: https://editor.p5js.org/veroalfaro/sketches/r1KlPzRs7
+   * Veronica: https://editor.p5js.org/veroalfaro/sketches/r1KlPzRs7     https://editor.p5js.org/veroalfaro/sketches/B1DBU1hj7
    * Your name here
    * Your name here
    * Your name here
