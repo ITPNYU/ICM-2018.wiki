@@ -307,7 +307,18 @@ function draw() {
    * [Video Painting: Generative Design](https://editor.p5js.org/generative-design/sketches/P_4_3_3_01)
    * [Song Example](https://editor.p5js.org/cassie/sketches/By0F38Tjm)
    * [Synthesis Example](https://editor.p5js.org/cassie/sketches/HkvsbwpoQ)
-   
+
+#### INSPIRATION FROM CLASS:
+   * [Slit Scan](http://www.flong.com/texts/lists/slit_scan/)
+   * Nam June Paik [at The Whitney](https://whitney.org/exhibitions/programmed), and [Electronic Superhighway](https://www.youtube.com/watch?v=kZWgSOTn0us)
+   * [Pipilotti Rist](https://www.youtube.com/watch?v=yRnDHu0Fmtk)
+   * [Daniel Rozin](http://www.smoothware.com/danny/)
+   * [jazz.computer](http://jazz.computer/)
+   * [Chrome Music Experiments](https://musiclab.chromeexperiments.com/)
+   * [Scribble Audio](http://scribble.audio/)
+   * [Learning Music](https://learningmusic.ableton.com/)
+   * [How Generative Music Works](https://teropa.info/loop/#/title)
+
 #### TEST YOURSELF: [Complete Quiz for Week 8](https://docs.google.com/document/d/1lITMXGOAp--KIrWu2Jrza7clMkLxBJu5Y97_tEYakkI/edit?usp=sharing)
 
 #### DO: 
