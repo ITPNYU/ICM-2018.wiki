@@ -377,6 +377,15 @@ Inspiration
 * [Danny Rozin](http://www.smoothware.com/danny/)
 * [Nam June Paik](https://www.youtube.com/results?search_query=nam+june+paik)
 
+### Read and watch for next week
+
+On machine learning.
+
+* [Watch Videos 1-6](https://www.youtube.com/watch?v=jmznx0Q1fP0&feature=youtu.be&list=PLRqwX-V7Uu6YPSwT06y_AEYTqIwbeam3y)
+* [Run Examples](https://github.com/ml5js/ml5-examples/tree/master/p5js)
+* [Intro to Machine Learning](https://github.com/ITPNYU/ICM-2018/blob/master/weeks/09_ml.md)
+* [ml5.js](https://ml5js.org/)
+
 ## Week 9: Machine learning
 
 ### Review
