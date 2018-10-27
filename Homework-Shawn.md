@@ -13,6 +13,32 @@ A big part of learning at ITP is learning from each other. So share your work an
 2. Contribute a question.
 3. Post documentation in the form of a blog post.  Ideally something visual, some written thoughts, and code.  If you are struggling with your sketch and can't get things to work, you should feel free to put your energy into writing about what didn't work (and vent any frustrations!).
 
+## Week 8
+#### EXAMPLES FROM CLASS:
+   * [Play Sound](https://editor.p5js.org/shawn/sketches/rJtCL40im)
+   * [Oscillator](https://editor.p5js.org/shawn/sketches/rycHq4CsX)
+   * [Mic and FFT](https://editor.p5js.org/shawn/sketches/ByerFnE0i7)
+   
+#### DO: 
+   - Create a sketch that uses media generation, playback, or analysis (sound, although we haven't covered video in class, feel free to tackle it with the videos and on your own).  Some ideas are:
+      - Make something responsive to microphone input.
+      - Create a "photobooth" with augmented snapshots from a camera. 
+      - Create a "painting" system that colors pixels according to images, video or camera input. 
+   - Create a blog post documenting your work. Also include links to other projects that serve as references, inspiration, or deal with similar ideas as your piece.
+
+#### READ + RUN CODE
+   * [Watch Videos 1-6](https://www.youtube.com/watch?v=jmznx0Q1fP0&feature=youtu.be&list=PLRqwX-V7Uu6YPSwT06y_AEYTqIwbeam3y)
+   * [Run Examples](https://github.com/ml5js/ml5-examples/tree/master/p5js)
+   * [Intro to Machine Learning](https://github.com/ITPNYU/ICM-2018/blob/master/weeks/09_ml.md)
+   * [ml5.js](https://ml5js.org/)
+
+#### Questions ([example questions](Example-Questions))
+   * Your question here
+ 
+#### Homework Links
+   * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
+
+
 ## Week 7
 0. IN-CLASS
      - [setTimeout](https://editor.p5js.org/shawn/sketches/H1SaKyrsX)
