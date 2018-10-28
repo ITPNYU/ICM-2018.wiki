@@ -36,7 +36,7 @@ A big part of learning at ITP is learning from each other. So share your work an
    * Your question here
  
 #### Homework Links
-   * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
+   * Ellie Lin -- [Blog](http://ellielin.com/blog/2018/10/28/coding-week-8-saturday-rain/), [Saturday Rain](https://editor.p5js.org/Ellie_Lin/sketches/H1Ii84z2m)
 
 
 ## Week 7
