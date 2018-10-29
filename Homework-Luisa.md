@@ -54,7 +54,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 #### Homework Links
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
    * Eva Philips -- [Week 7:MTA Fare Data Blog](https://www.evaphilips.com/intro-to-computational-media/2018/10/27/week-7-mta-fare-data), [MTA Fare Data Sketch](https://editor.p5js.org/evapphilips/sketches/ByV58n1nm)
-   * Lillian -- [Blog Post](https://wp.nyu.edu/lillianritchie/2018/10/29/icm-week-7-aaaaaaaaaaargh/)[failed attempt at a sketch](https://editor.p5js.org/lillianr/sketches/HyhKaaVhX)
+   * Lillian -- [Blog Post](https://wp.nyu.edu/lillianritchie/2018/10/29/icm-week-7-aaaaaaaaaaargh/), [failed attempt at a sketch](https://editor.p5js.org/lillianr/sketches/HyhKaaVhX)
 
 
 ## Week 6
