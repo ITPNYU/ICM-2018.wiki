@@ -331,3 +331,22 @@ function draw() {
    - *Watch before homework:* [Videos 1 - 7](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA) | *Watch after homework:* [Videos 2.1 - 2.3](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA) 
       - If YouTube bothers you, ask Daniel Shiffman for a link to videos on Google Drive.
    - If you prefer books, Chapters 1-3 of [Getting Started with p5.js](http://amzn.to/2ckixCW) cover the same material. Log into the NYU network [to read it for free](https://ebookcentral.proquest.com/lib/nyulibrary-ebooks/detail.action?docID=4333728).
+
+***
+
+## Week 10
+#### Resources from Class
+   * [Diatonic Scale: Frequency ratios](https://en.wikipedia.org/wiki/Diatonic_scale#Just_intonation)
+   * Examples coming soon
+
+#### Final Project Proposals: 5 minutes of slides, sketches...something to ILLUSTRATE what's in your head.
+   * **Collect inspirations**: Quotes, photographs, products, projects, people, music, political events, social ills.
+   * **Collect source material**: Drawings, Images, Videos, Sounds, Text
+   * **Collect code**: Your own sketches. Other people's sketches.
+   * **Collect ideas for a title?**
+   * **Collect ideas for 1-sentence description?**
+   * **Context?** Who's it for? How will people experience it? Is it interactive? Is it practical? Is it for fun? Is it emotional? Is it to provoke something?
+   * **Collect questions for your classmates.**
+      * What are you unsure of? Conceptually and technically.
+
+#### [Sign-up to present](https://docs.google.com/spreadsheets/d/1EvGjZrQsyWuL7T9r32USqlwJUuun8nJ2XGBaCUD1yLI/edit?usp=sharing)
