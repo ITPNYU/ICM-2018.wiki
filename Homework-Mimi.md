@@ -35,6 +35,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 #### Homework Links
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
    * Bora --  [sketch](https://editor.p5js.org/bora.aydintug@gmail.com/sketches/Sy3PsHShm)
+   * Noah -- [Blog Post](https://itp.nopivnick.com/icm/p5js-sketch-week-08/), [Sketch](https://editor.p5js.org/nopivnick/sketches/BJ9MnMBhm)
 
 ## Week 7
 0. IN-CLASS
