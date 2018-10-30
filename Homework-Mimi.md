@@ -37,7 +37,8 @@ A big part of learning at ITP is learning from each other. So share your work an
    * Bora --  [Blog Post](https://github.com/aydintugbora/itp_icm_blog/wiki/Week-8-Video&Sound), [Sketch](https://editor.p5js.org/bora.aydintug@gmail.com/sketches/Sy3PsHShm)
    * Noah -- [Blog Post](https://itp.nopivnick.com/icm/p5js-sketch-week-08/), [Sketch](https://editor.p5js.org/nopivnick/sketches/BJ9MnMBhm)
    * CHENYU -- [Blog Post](https://chenyusun.com/icm-week-8-1), [Sketch](https://chenyusun.com/icm-week-8-1)
-
+   * Maya -- [Blog Post](), [Sketch](https://editor.p5js.org/mpruitt/sketches/SJzB4IB37)
+(
 ## Week 7
 0. IN-CLASS
       - [Bora's Bounce Issue](https://editor.p5js.org/mimi/sketches/rku76U5c7)
