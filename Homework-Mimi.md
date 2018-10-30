@@ -115,7 +115,7 @@ A big part of learning at ITP is learning from each other. So share your work an
    * Ashley Jane Lewis
    * Clareese Hill
    * Nianqi Zhang
-   * Your name here
+   * Zhe Wang
    * Your name here
    * Your name here
 ***
