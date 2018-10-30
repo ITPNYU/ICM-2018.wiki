@@ -76,7 +76,8 @@ A big part of learning at ITP is learning from each other. So share your work an
 
 #### Questions ([example questions](Example-Questions))
    - How does the example in Quiz007 question 2 work? - Jenny
-   - What is the difference between "let doc of docs" vs "let doc in docs"? Could we go over the difference between "in" and "of" in this example (Referencing: Quiz Qs #2). Could we go over the function processSnippets(data) section of Quiz Qs #2? - Emily
+   - What is the difference between "let doc of docs" vs "let doc in docs"? Could we go over the difference between "in" and "of" in this example (Referencing: Quiz Qs #2) - Emily.
+   - Could we go over the function processSnippets(data) section of Quiz Qs #2? - Emily
    - Is there ever a reason to use ' instead of " when writing a string? Or is it just an aesthetic choice? -Lillian
  
 #### Homework Links
