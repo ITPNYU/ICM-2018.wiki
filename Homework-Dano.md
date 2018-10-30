@@ -41,13 +41,14 @@ A big part of learning at ITP is learning from each other. So share your work an
    * [ml5.js](https://ml5js.org/)
 
 #### Questions ([example questions](Example-Questions))
-   * Your question here
+   * Your question here 
+   * How can I load multiple  
  
 #### Homework Links
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
    * Billy Bennett 
    * Daniel Otero 
-   * Joseph Baker 
+   * Joseph Baker [Blog](https://joesintergalacticshoestore.blogspot.com/2018/10/a-reintroduction-into-music.html), [sketch](https://editor.p5js.org/jbakeroats/sketches/SJ5sjXS2X)
    * MaryAnn Talavera 
    * Jacky Chen 
    * Stefan Skripak -- [Glitch Video Blog](https://www.stefanskripak.com/blog/2018/10/28/icm-week-8-sound-amp-video-glitch), [Glitch Video Sketch](https://editor.p5js.org/sskripak/sketches/S1Ic0RX3Q)
