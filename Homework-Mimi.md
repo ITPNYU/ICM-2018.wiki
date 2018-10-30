@@ -51,6 +51,8 @@ A big part of learning at ITP is learning from each other. So share your work an
    * Nun [Blog Post]( ) ,[Sketch](https://editor.p5js.org/nt1475@nyu.edu/sketches/ByywnRB3X) 
    * Clareese
    * Abi
+   * SU HE -- [Blog Post](https://medium.com/@sh5304/icm-week-9-cd83f50e4f06),[Sketch](https://editor.p5js.org/sh5304@nyu.edu/sketches/BJweozTiQ)
+
 
 ## Week 7
 0. IN-CLASS
