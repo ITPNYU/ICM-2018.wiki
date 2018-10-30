@@ -44,7 +44,7 @@ A big part of learning at ITP is learning from each other. So share your work an
    * Zhe -- [Blog Post](),[sketch](https://editor.p5js.org/zw2043/sketches/SkrFvOHnm)
    * Wenjing -- [Blog Post](),[sketch](https://editor.p5js.org/Wenjingliu/sketches/ryMx6rrn7)
 
-(
+
 ## Week 7
 0. IN-CLASS
       - [Bora's Bounce Issue](https://editor.p5js.org/mimi/sketches/rku76U5c7)
