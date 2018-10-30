@@ -39,6 +39,7 @@ A big part of learning at ITP is learning from each other. So share your work an
    * CHENYU -- [Blog Post](https://chenyusun.com/icm-week-8-1), [Sketch](https://chenyusun.com/icm-week-8-1)
    * Maya -- [Blog Post](), [Sketch](https://editor.p5js.org/mpruitt/sketches/SJzB4IB37)
    * Yunze -- [Blog Post](https://wp.nyu.edu/yunze/2018/10/30/icm-8/), [Sketch](https://editor.p5js.org/Yunze/sketches/B17HHdBh7)
+   * Jenny -- [Blog Post](), [Sketch](https://editor.p5js.org/wcl341@nyu.edu/sketches/S1cyWGShX)
 
 (
 ## Week 7
