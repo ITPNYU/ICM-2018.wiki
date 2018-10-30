@@ -339,6 +339,15 @@ function draw() {
    * [Diatonic Scale: Frequency ratios](https://en.wikipedia.org/wiki/Diatonic_scale#Just_intonation)
    * Examples coming soon
 
+#### Inspiration and Further Reading
+   * [Nicole He - The Best Art](http://nicole.pizza/the-best-art/)
+   * [Robin Sloan - Writing With The Machine](https://www.robinsloan.com/notes/writing-with-the-machine/)
+   * [Ross Goodwin - Sunspring](https://arstechnica.com/gaming/2016/06/an-ai-wrote-this-movie-and-its-strangely-moving/)
+   * [Google Deepdream](https://ai.googleblog.com/2015/06/inceptionism-going-deeper-into-neural.html) / [Gallery](https://photos.google.com/share/AF1QipPX0SCl7OzWilt9LnuQliattX4OUCj_8EP65_cTVnBmS1jnYgsGQAieQUc1VQWdgQ?key=aVBxWjhwSzg2RjJWLWRuVFBBZEN1d205bUdEMnhB)
+   * [Google Magenta Demos](https://magenta.tensorflow.org/demos)
+   * [Runway](https://magenta.tensorflow.org/demos)
+   * [Wekinator](http://www.wekinator.org/)
+
 #### Final Project Proposals: 5 minutes of slides, sketches...something to ILLUSTRATE what's in your head.
    * **Collect inspirations**: Quotes, photographs, products, projects, people, music, political events, social ills.
    * **Collect source material**: Drawings, Images, Videos, Sounds, Text
