@@ -50,7 +50,7 @@ A big part of learning at ITP is learning from each other. So share your work an
    * Joseph Baker 
    * MaryAnn Talavera 
    * Jacky Chen 
-   * Stefan Skripak --
+   * Stefan Skripak -- Glitch Video Blog](https://www.stefanskripak.com/blog/2018/10/28/icm-week-8-sound-amp-video-glitch), [Glitch Video Sketch](https://editor.p5js.org/sskripak/sketches/S1Ic0RX3Q)
    * Tanic Nakpresha 
    * Tianyi Xie 
    * Tsimafei Lobiak -- [blog](https://wp.nyu.edu/tlobiak/2018/10/29/week-8-video-and-sound-in-p5/),[sketch](https://editor.p5js.org/Luxone/sketches/ry0v4nN2m)
