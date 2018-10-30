@@ -37,7 +37,7 @@ A big part of learning at ITP is learning from each other. So share your work an
    * Bora --  [Blog Post](https://github.com/aydintugbora/itp_icm_blog/wiki/Week-8-Video&Sound), [Sketch](https://editor.p5js.org/bora.aydintug@gmail.com/sketches/Sy3PsHShm)
    * Noah -- [Blog Post](https://itp.nopivnick.com/icm/p5js-sketch-week-08/), [Sketch](https://editor.p5js.org/nopivnick/sketches/BJ9MnMBhm)
    * CHENYU -- [Blog Post](https://chenyusun.com/icm-week-8-1), [Sketch](https://chenyusun.com/icm-week-8-1)
-   * Maya -- [Blog Post](https://www.mayapruitt.com/icm/2018/10/30/week-8-sketching-with-external-media), [Sketch](https://editor.p5js.org/mpruitt/sketches/SJzB4IB37)
+   * Maya -- [Blog Post](), [Sketch](https://editor.p5js.org/mpruitt/sketches/SJzB4IB37)
    * Yunze -- [Blog Post](https://wp.nyu.edu/yunze/2018/10/30/icm-8/), [Sketch](https://editor.p5js.org/Yunze/sketches/B17HHdBh7)
    * Jenny -- [Blog Post](https://www.jenny-lin.com/blog-1/what-doesn-t-kill-you-makes-you-stronger), [Sketch](https://editor.p5js.org/wcl341@nyu.edu/sketches/S1cyWGShX)
    * Nianqi -- [Blog Post](https://wp.nyu.edu/nianqi/2018/10/30/w8-video-and-sound/), [Sketch](https://editor.p5js.org/Nianqi0802/sketches/S1iICPSn7)
@@ -45,12 +45,6 @@ A big part of learning at ITP is learning from each other. So share your work an
    * Wenjing -- [Blog Post](https://jingdezign.wordpress.com/2018/10/30/icm-wk8-video-sound/),[sketch](https://editor.p5js.org/Wenjingliu/sketches/HyZUA4qr2Q)
    * Ashley -- [Blog Post](https://ashleyjanelewis.com/2018/10/30/video-and-sound/),[sketch](https://editor.p5js.org/ajl774@nyu.edu/sketches/By2cPYB3X)
    * Morgan -- [Blog Post](https://www.morganmueller.com/itp-blog/2018/10/29/video-and-sound),[Sketch](https://editor.p5js.org/morgan.muellerb@gmail.com/sketches/r1ZGhaX3X)
-   * Olivia -- [Blog Post](https://oliviakung.com/blog/icm8),[Sketch](https://editor.p5js.org/ok550@nyu.edu/sketches/SJv1z8B27) -- click on canvas and press letters on keyboard
-   * Helen
-   * Nun [Blog Post]( ) ,[Sketch](https://editor.p5js.org/nt1475@nyu.edu/sketches/ByywnRB3X) 
-   * Clareese [Blog Post] () ,[Sketch](https://editor.p5js.org/cgh219@nyu.edu/sketches/HJCHJowsQ)
-   * Abi
-   * SU HE -- [Blog Post](https://medium.com/@sh5304/icm-week-9-cd83f50e4f06),[Sketch](https://editor.p5js.org/sh5304@nyu.edu/sketches/BJweozTiQ)
 
 
 ## Week 7
@@ -571,3 +565,5 @@ Create a sketch that includes (all of these):
       * Your name here
       * Your name here
       * Your name here
+
+
