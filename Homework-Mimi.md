@@ -37,6 +37,7 @@ A big part of learning at ITP is learning from each other. So share your work an
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
    * Bora --  [Blog Post](https://github.com/aydintugbora/itp_icm_blog/wiki/Week-8-Video&Sound), [Sketch](https://editor.p5js.org/bora.aydintug@gmail.com/sketches/Sy3PsHShm)
    * Noah -- [Blog Post](https://itp.nopivnick.com/icm/p5js-sketch-week-08/), [Sketch](https://editor.p5js.org/nopivnick/sketches/BJ9MnMBhm)
+   * CHENYU -- [Blog Post](https://chenyusun.com/icm-week-8-1), [Sketch](https://chenyusun.com/icm-week-8-1)
 
 ## Week 7
 0. IN-CLASS
