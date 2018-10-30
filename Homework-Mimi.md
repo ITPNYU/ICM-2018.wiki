@@ -43,6 +43,7 @@ A big part of learning at ITP is learning from each other. So share your work an
    * Nianqi -- [Blog Post](https://wp.nyu.edu/nianqi/2018/10/30/w8-video-and-sound/), [Sketch](https://editor.p5js.org/Nianqi0802/sketches/S1iICPSn7)
    * Zhe -- [Blog Post](),[sketch](https://editor.p5js.org/zw2043/sketches/SkrFvOHnm)
    * Wenjing -- [Blog Post](),[sketch](https://editor.p5js.org/Wenjingliu/sketches/H1xUA4qSnQ)
+   * Ashley -- [Blog Post](https://ashleyjanelewis.com/2018/10/30/video-and-sound/),[sketch](https://editor.p5js.org/ajl774@nyu.edu/sketches/By2cPYB3X)
 
 
 ## Week 7
