@@ -42,7 +42,7 @@ A big part of learning at ITP is learning from each other. So share your work an
    * Jenny -- [Blog Post](https://www.jenny-lin.com/blog-1/what-doesn-t-kill-you-makes-you-stronger), [Sketch](https://editor.p5js.org/wcl341@nyu.edu/sketches/S1cyWGShX)
    * Nianqi -- [Blog Post](https://wp.nyu.edu/nianqi/2018/10/30/w8-video-and-sound/), [Sketch](https://editor.p5js.org/Nianqi0802/sketches/S1iICPSn7)
    * Zhe -- [Blog Post](),[sketch](https://editor.p5js.org/zw2043/sketches/SkrFvOHnm)
-   * Wenjing -- [Blog Post](),[sketch](https://editor.p5js.org/Wenjingliu/sketches/H1xUA4qSnQ)
+   * Wenjing -- [Blog Post](https://jingdezign.wordpress.com/2018/10/30/icm-wk8-video-sound/),[sketch](https://editor.p5js.org/Wenjingliu/sketches/H1xUA4qSnQ)
    * Ashley -- [Blog Post](https://ashleyjanelewis.com/2018/10/30/video-and-sound/),[sketch](https://editor.p5js.org/ajl774@nyu.edu/sketches/By2cPYB3X)
 
 
