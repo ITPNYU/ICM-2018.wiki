@@ -56,6 +56,8 @@ A big part of learning at ITP is learning from each other. So share your work an
    * Eva Philips -- [Week 7:MTA Fare Data Blog](https://www.evaphilips.com/intro-to-computational-media/2018/10/27/week-7-mta-fare-data), [MTA Fare Data Sketch](https://editor.p5js.org/evapphilips/sketches/ByV58n1nm)
    * Lillian -- [Blog Post](https://wp.nyu.edu/lillianritchie/2018/10/29/icm-week-7-aaaaaaaaaaargh/), [failed attempt at a sketch](https://editor.p5js.org/lillianr/sketches/HyhKaaVhX)
    * Emily -- [Blog](https://emilylinprocess.blog/2018/10/29/icm-wk-7-data/), [Sketch](https://editor.p5js.org/elinsterz/sketches/r1Zh07EnQ)
+   * Anna -- [Blog](https://wp.nyu.edu/annagudnason/2018/10/30/using-apis-in-p5-js/), [Sketch - need weather api key](https://editor.p5js.org/ag3439/sketches/rJ4xT9E3X)
+
 
 
 ## Week 6
