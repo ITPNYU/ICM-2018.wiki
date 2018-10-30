@@ -41,7 +41,7 @@ A big part of learning at ITP is learning from each other. So share your work an
    * Yunze -- [Blog Post](https://wp.nyu.edu/yunze/2018/10/30/icm-8/), [Sketch](https://editor.p5js.org/Yunze/sketches/B17HHdBh7)
    * Jenny -- [Blog Post](), [Sketch](https://editor.p5js.org/wcl341@nyu.edu/sketches/S1cyWGShX)
    * Nianqi -- [Blog Post](https://wp.nyu.edu/nianqi/2018/10/30/w8-video-and-sound/), [Sketch](https://editor.p5js.org/Nianqi0802/sketches/S1iICPSn7)
-
+   * Zhe -- [Blog Post](),[sketch](https://editor.p5js.org/zw2043/sketches/SkrFvOHnm)
 (
 ## Week 7
 0. IN-CLASS
