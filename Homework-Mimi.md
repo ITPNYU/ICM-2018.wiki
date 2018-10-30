@@ -38,6 +38,8 @@ A big part of learning at ITP is learning from each other. So share your work an
    * Noah -- [Blog Post](https://itp.nopivnick.com/icm/p5js-sketch-week-08/), [Sketch](https://editor.p5js.org/nopivnick/sketches/BJ9MnMBhm)
    * CHENYU -- [Blog Post](https://chenyusun.com/icm-week-8-1), [Sketch](https://chenyusun.com/icm-week-8-1)
    * Maya -- [Blog Post](), [Sketch](https://editor.p5js.org/mpruitt/sketches/SJzB4IB37)
+   * Yunze -- [Blog Post](https://wp.nyu.edu/yunze/2018/10/30/icm-8/), [Sketch](https://editor.p5js.org/Yunze/sketches/B17HHdBh7)
+
 (
 ## Week 7
 0. IN-CLASS
