@@ -30,7 +30,7 @@ A big part of learning at ITP is learning from each other. So share your work an
    * [ml5.js](https://ml5js.org/)
 
 #### Questions ([example questions](Example-Questions))
-   * Your question here
+   * Is there a limit to how many sounds/images you can play in one sketch? - Olivia 
  
 #### Homework Links
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
