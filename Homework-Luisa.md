@@ -92,7 +92,7 @@ A big part of learning at ITP is learning from each other. So share your work an
    * Anna -- [Blog](https://wp.nyu.edu/annagudnason/2018/10/30/using-apis-in-p5-js/), [Sketch - need weather api key](https://editor.p5js.org/ag3439/sketches/rJ4xT9E3X)
    * Lydia -- [Blog](https://lydiapjessup.tumblr.com/post/179573806220/icm-week-7-working-with-data), [Sketch - Lost on the MTA](https://editor.p5js.org/lpj234@nyu.edu/sketches/SJaMpESnm)
    * Sid -- [Ghibli](https://editor.p5js.org/sidchou/full/rJXYVrr37)
-   * Carol -- [Sketch](https://editor.p5js.org/chenj232/sketches/S1Wbl056Z)
+   * Carol -- [Sketch](https://editor.p5js.org/chenj232/sketches/S1Wbl056Z), [Blog](https://wp.nyu.edu/jingjiechen/2018/10/30/air-quality-data-viz/)
    * Hannah -- [kavanaugh sketch](https://editor.p5js.org/hannahtardie/sketches/B1C4tSS2Q)
 
 
