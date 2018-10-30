@@ -94,8 +94,7 @@ A big part of learning at ITP is learning from each other. So share your work an
    * Sid -- [Ghibli](https://editor.p5js.org/sidchou/full/rJXYVrr37)
    * Carol -- [Sketch](https://editor.p5js.org/chenj232/sketches/S1Wbl056Z), [Blog](https://wp.nyu.edu/jingjiechen/2018/10/30/air-quality-data-viz/)
    * Hannah -- [kavanaugh sketch](https://editor.p5js.org/hannahtardie/sketches/B1C4tSS2Q)
-
-
+   * Winnie -- [Air Quality API](https://editor.p5js.org/wwy203@nyu.edu/sketches/B1zamqNhm), [Blog](https://www.portfoliobox.net/admin#/icm/week-7-air-quality-api)
 
 
 ## Week 6
