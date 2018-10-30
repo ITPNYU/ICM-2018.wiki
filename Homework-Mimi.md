@@ -48,7 +48,7 @@ A big part of learning at ITP is learning from each other. So share your work an
    * Olivia -- [Blog Post](https://oliviakung.com/blog/icm8),[Sketch](https://editor.p5js.org/ok550@nyu.edu/sketches/SJv1z8B27) -- click on canvas and press letters on keyboard
    * Wenjing
    * Helen
-   * Nun [Blog Post]( ) ,[Sketch](https://editor.p5js.org/nt1475@nyu.edu/sketches/ByywnRB3X) -- click on canvas and press letters on keyboard
+   * Nun [Blog Post]( ) ,[Sketch](https://editor.p5js.org/nt1475@nyu.edu/sketches/ByywnRB3X) 
    * Clareese
    * Abi
 
