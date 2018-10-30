@@ -339,7 +339,7 @@ function draw() {
    * [Diatonic Scale: Frequency ratios](https://en.wikipedia.org/wiki/Diatonic_scale#Just_intonation)
    * Examples coming soon
 
-#### Inspiration and Further Reading
+#### Inspiration
    * [Nicole He - The Best Art](http://nicole.pizza/the-best-art/)
    * [Robin Sloan - Writing With The Machine](https://www.robinsloan.com/notes/writing-with-the-machine/)
    * [Ross Goodwin - Sunspring](https://arstechnica.com/gaming/2016/06/an-ai-wrote-this-movie-and-its-strangely-moving/)
@@ -347,6 +347,12 @@ function draw() {
    * [Google Magenta Demos](https://magenta.tensorflow.org/demos)
    * [Runway](https://magenta.tensorflow.org/demos)
    * [Wekinator](http://www.wekinator.org/)
+
+#### Critical Readings
+   * [ProPublica - Machine Bias](https://www.propublica.org/article/machine-bias-risk-assessments-in-criminal-sentencing)
+   * [Amazon Rekognition and Bias](https://www.aclu.org/blog/privacy-technology/surveillance-technologies/amazons-face-recognition-falsely-matched-28)
+   * [Jaron Lanier - The Myth of AI](https://www.edge.org/conversation/jaron_lanier-the-myth-of-ai)
+   * [The Baffler - Discover Weakly](https://thebaffler.com/latest/discover-weakly-pelly)
 
 #### Final Project Proposals: 5 minutes of slides, sketches...something to ILLUSTRATE what's in your head.
    * **Collect inspirations**: Quotes, photographs, products, projects, people, music, political events, social ills.
