@@ -79,6 +79,7 @@ A big part of learning at ITP is learning from each other. So share your work an
    - What is the difference between "let doc of docs" vs "let doc in docs"? Could we go over the difference between "in" and "of" in this example (Referencing: Quiz Qs #2) - Emily.
    - Could we go over the function processSnippets(data) section of Quiz Qs #2? - Emily
    - Is there ever a reason to use ' instead of " when writing a string? Or is it just an aesthetic choice? -Lillian
+   - in the example, nfc(4) only has 3 digit after decimal? - Sid
  
 #### Homework Links
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
