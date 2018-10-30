@@ -86,7 +86,7 @@ A big part of learning at ITP is learning from each other. So share your work an
    * Lillian -- [Blog Post](https://wp.nyu.edu/lillianritchie/2018/10/29/icm-week-7-aaaaaaaaaaargh/), [failed attempt at a sketch](https://editor.p5js.org/lillianr/sketches/HyhKaaVhX)
    * Emily -- [Blog](https://emilylinprocess.blog/2018/10/29/icm-wk-7-data/), [Sketch](https://editor.p5js.org/elinsterz/sketches/r1Zh07EnQ)
    * Anna -- [Blog](https://wp.nyu.edu/annagudnason/2018/10/30/using-apis-in-p5-js/), [Sketch - need weather api key](https://editor.p5js.org/ag3439/sketches/rJ4xT9E3X)
-
+   * Lydia -- [Blog](https://lydiapjessup.tumblr.com/post/179573806220/icm-week-7-working-with-data), [Sketch - Lost on the MTA](https://editor.p5js.org/lpj234@nyu.edu/sketches/SJaMpESnm)
 
 
 ## Week 6
