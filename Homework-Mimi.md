@@ -46,6 +46,12 @@ A big part of learning at ITP is learning from each other. So share your work an
    * Ashley -- [Blog Post](https://ashleyjanelewis.com/2018/10/30/video-and-sound/),[sketch](https://editor.p5js.org/ajl774@nyu.edu/sketches/By2cPYB3X)
    * Morgan -- [Blog Post](https://www.morganmueller.com/itp-blog/2018/10/29/video-and-sound),[Sketch](https://editor.p5js.org/morgan.muellerb@gmail.com/sketches/r1ZGhaX3X)
    * Olivia -- [Blog Post](https://oliviakung.com/blog/icm8),[Sketch](https://editor.p5js.org/ok550@nyu.edu/sketches/SJv1z8B27) -- click on canvas and press letters on keyboard
+   * Wenjing
+   * Helen
+   * Nun
+   * Clareese
+   * Abi
+   * Ashley
 
 ## Week 7
 0. IN-CLASS
