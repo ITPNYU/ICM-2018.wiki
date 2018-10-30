@@ -345,6 +345,7 @@ function draw() {
    * [Ross Goodwin - Sunspring](https://arstechnica.com/gaming/2016/06/an-ai-wrote-this-movie-and-its-strangely-moving/)
    * [Google Deepdream](https://ai.googleblog.com/2015/06/inceptionism-going-deeper-into-neural.html) / [Gallery](https://photos.google.com/share/AF1QipPX0SCl7OzWilt9LnuQliattX4OUCj_8EP65_cTVnBmS1jnYgsGQAieQUc1VQWdgQ?key=aVBxWjhwSzg2RjJWLWRuVFBBZEN1d205bUdEMnhB)
    * [Google Magenta Demos](https://magenta.tensorflow.org/demos)
+   * [Botnik Studios - Harry Potter](https://botnik.org/content/harry-potter.html)
    * [Runway](https://magenta.tensorflow.org/demos)
    * [Wekinator](http://www.wekinator.org/)
 
