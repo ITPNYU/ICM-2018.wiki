@@ -49,7 +49,7 @@ A big part of learning at ITP is learning from each other. So share your work an
    * Wenjing
    * Helen
    * Nun [Blog Post]( ) ,[Sketch](https://editor.p5js.org/nt1475@nyu.edu/sketches/ByywnRB3X) 
-   * Clareese
+   * Clareese [Blog Post] () ,[Sketch] (https://editor.p5js.org/cgh219@nyu.edu/sketches/HJCHJowsQ)
    * Abi
    * SU HE -- [Blog Post](https://medium.com/@sh5304/icm-week-9-cd83f50e4f06),[Sketch](https://editor.p5js.org/sh5304@nyu.edu/sketches/BJweozTiQ)
 
@@ -572,4 +572,3 @@ Create a sketch that includes (all of these):
       * Your name here
       * Your name here
       * Your name here
-
