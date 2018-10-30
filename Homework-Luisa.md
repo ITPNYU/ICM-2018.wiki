@@ -91,6 +91,8 @@ A big part of learning at ITP is learning from each other. So share your work an
    * Lydia -- [Blog](https://lydiapjessup.tumblr.com/post/179573806220/icm-week-7-working-with-data), [Sketch - Lost on the MTA](https://editor.p5js.org/lpj234@nyu.edu/sketches/SJaMpESnm)
    * Sid -- [Ghibli](https://editor.p5js.org/sidchou/full/rJXYVrr37)
    * Carol -- [Sketch](https://editor.p5js.org/chenj232/sketches/S1Wbl056Z)
+   * Hannah -- [kavanaugh sketch](https://editor.p5js.org/hannahtardie/sketches/B1C4tSS2Q)
+
 
 
 ## Week 6
