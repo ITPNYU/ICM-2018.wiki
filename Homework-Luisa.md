@@ -83,6 +83,8 @@ A big part of learning at ITP is learning from each other. So share your work an
    - is there a way to be able to know if two elements in the array match/have the same value? I'd like to create a size hierarchy that makes a word in an article larger by how often it appears, but am not sure how to get p5 to recognize text as matching. -Hannah
    - how to assign a shape to each element in an array? -dana 
    - how to export an ATOM file so someone can see my sketch? -dana
+   - Can you assign characteristics in an class like objects have? - Lydia
+   - How do you pass an array into an object? I kept getting errors when I tried and couldn't figure out what I was doing wrong - Lydia
 
 #### Homework Links
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
