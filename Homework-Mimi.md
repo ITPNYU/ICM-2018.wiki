@@ -51,7 +51,6 @@ A big part of learning at ITP is learning from each other. So share your work an
    * Nun
    * Clareese
    * Abi
-   * Ashley
 
 ## Week 7
 0. IN-CLASS
