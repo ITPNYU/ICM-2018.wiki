@@ -81,6 +81,8 @@ A big part of learning at ITP is learning from each other. So share your work an
    - Is there ever a reason to use ' instead of " when writing a string? Or is it just an aesthetic choice? -Lillian
    - in the example, nfc(4) only has 3 digit after decimal? - Sid
    - is there a way to be able to know if two elements in the array match/have the same value? I'd like to create a size hierarchy that makes a word in an article larger by how often it appears, but am not sure how to get p5 to recognize text as matching. -Hannah
+   - how to assign a shape to each element in an array? -dana 
+   - how to export an ATOM file so someone can see my sketch? -dana
 
 #### Homework Links
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
@@ -92,6 +94,7 @@ A big part of learning at ITP is learning from each other. So share your work an
    * Sid -- [Ghibli](https://editor.p5js.org/sidchou/full/rJXYVrr37)
    * Carol -- [Sketch](https://editor.p5js.org/chenj232/sketches/S1Wbl056Z)
    * Hannah -- [kavanaugh sketch](https://editor.p5js.org/hannahtardie/sketches/B1C4tSS2Q)
+
 
 
 
