@@ -34,6 +34,7 @@ A big part of learning at ITP is learning from each other. So share your work an
  
 #### Homework Links
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
+   * Bora -- [sketch], (https://editor.p5js.org/bora.aydintug@gmail.com/sketches/Sy3PsHShm)
 
 ## Week 7
 0. IN-CLASS
@@ -553,7 +554,6 @@ Create a sketch that includes (all of these):
       * Your name here
       * Your name here
       * Your name here
-
 
 
 
