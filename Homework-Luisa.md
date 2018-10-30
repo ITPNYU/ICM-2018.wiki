@@ -96,6 +96,7 @@ A big part of learning at ITP is learning from each other. So share your work an
    * Hannah -- [kavanaugh sketch](https://editor.p5js.org/hannahtardie/sketches/B1C4tSS2Q)
    * Winnie -- [Air Quality API](https://editor.p5js.org/wwy203@nyu.edu/sketches/B1zamqNhm), [Blog](https://www.portfoliobox.net/admin#/icm/week-7-air-quality-api)
    * Dana -- [blog post+sketch documented](https://pinkeey9.wixsite.com/danaelkisblog/blog/success-failures) [sketch in p5 that i wrote in atom](https://editor.p5js.org/danaelkis/sketches/rJgbNUrnQ)
+*Joy -- [sketch](https://editor.p5js.org/joyantwi/sketches/Byd-2pSnQ)
 
 ## Week 6
 *  IN-CLASS:
