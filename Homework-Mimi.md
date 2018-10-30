@@ -37,7 +37,7 @@ A big part of learning at ITP is learning from each other. So share your work an
    * Bora --  [Blog Post](https://github.com/aydintugbora/itp_icm_blog/wiki/Week-8-Video&Sound), [Sketch](https://editor.p5js.org/bora.aydintug@gmail.com/sketches/Sy3PsHShm)
    * Noah -- [Blog Post](https://itp.nopivnick.com/icm/p5js-sketch-week-08/), [Sketch](https://editor.p5js.org/nopivnick/sketches/BJ9MnMBhm)
    * CHENYU -- [Blog Post](https://chenyusun.com/icm-week-8-1), [Sketch](https://chenyusun.com/icm-week-8-1)
-   * Maya -- [Blog Post](), [Sketch](https://editor.p5js.org/mpruitt/sketches/SJzB4IB37)
+   * Maya -- [Blog Post](https://www.mayapruitt.com/icm/2018/10/30/week-8-sketching-with-external-media), [Sketch](https://editor.p5js.org/mpruitt/sketches/SJzB4IB37)
    * Yunze -- [Blog Post](https://wp.nyu.edu/yunze/2018/10/30/icm-8/), [Sketch](https://editor.p5js.org/Yunze/sketches/B17HHdBh7)
    * Jenny -- [Blog Post](https://www.jenny-lin.com/blog-1/what-doesn-t-kill-you-makes-you-stronger), [Sketch](https://editor.p5js.org/wcl341@nyu.edu/sketches/S1cyWGShX)
    * Nianqi -- [Blog Post](https://wp.nyu.edu/nianqi/2018/10/30/w8-video-and-sound/), [Sketch](https://editor.p5js.org/Nianqi0802/sketches/S1iICPSn7)
