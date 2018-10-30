@@ -80,7 +80,8 @@ A big part of learning at ITP is learning from each other. So share your work an
    - Could we go over the function processSnippets(data) section of Quiz Qs #2? - Emily
    - Is there ever a reason to use ' instead of " when writing a string? Or is it just an aesthetic choice? -Lillian
    - in the example, nfc(4) only has 3 digit after decimal? - Sid
- 
+   - is there a way to be able to know if two elements in the array match/have the same value? I'd like to create a size hierarchy that makes a word in an article larger by how often it appears, but am not sure how to get p5 to recognize text as matching. -Hannah
+
 #### Homework Links
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
    * Eva Philips -- [Week 7:MTA Fare Data Blog](https://www.evaphilips.com/intro-to-computational-media/2018/10/27/week-7-mta-fare-data), [MTA Fare Data Sketch](https://editor.p5js.org/evapphilips/sketches/ByV58n1nm)
