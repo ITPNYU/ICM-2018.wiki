@@ -59,7 +59,7 @@ A big part of learning at ITP is learning from each other. So share your work an
    * Elvin Xingyu Ou  -- [blog](https://www.elvinou.info/blog/video)
    * Yuanyuan Wang [Sketch](https://editor.p5js.org/YuanyuanWang2/sketches/B1ySGuP2m)
    * Alizarin Waissberg 
-   * Hunter Thompson
+   * Hunter Thompson [Sketch](https://editor.p5js.org/eek/sketches/rJ_s_SD2Q)
 ***
 
 ## Week 7
@@ -525,7 +525,7 @@ Create a sketch that includes (all of these):
 * Billy Bennett [my blog](https://billybennett.tv/icm), [interactive self portrait](https://editor.p5js.org/billythemusical/sketches/HJO5v4PdQ), [this week](https://editor.p5js.org/billythemusical/sketches/HkIbKAyFQ)
 * Elvin Xingyu Ou [my blog](https://www.elvinou.info/blog/categories/computational-media), [my sketch](https://editor.p5js.org/elvinou/sketches/B1wllacOm)
 * Yuanyuan Wang [my blog](https://wp.nyu.edu/yuanyuanwang/2018/09/19/icm-week-2-a-hurried-ramen/), [my sketch](https://editor.p5js.org/YuanyuanWang/sketches/H1jwLPyt7)
-* Hunter [my blog](http://blank), [my sketch](http://alpha.editor.p5js.org/projects/Hywk0Ews)
+* Hunter [my blog](http://blank), [my sketch](https://editor.p5js.org/eek/sketches/H1JhZQeK7)
 * Daniel Otero [my blog](http://blank), [my sketch](https://editor.p5js.org/full/SJNPT0JFQ)
 * Joseph Baker [my blog](https://joesintergalacticshoestore.blogspot.com/2018/09/icm-week-two.html), [my sketch](https://editor.p5js.org/jbakeroats/sketches/HJnaF-vdQ)
 * MaryAnn Talavera [my blog](http://blank), [my sketch](http://alpha.editor.p5js.org/projects/Hywk0Ews)
