@@ -59,7 +59,7 @@ A big part of learning at ITP is learning from each other. So share your work an
    * Elvin Xingyu Ou  -- [blog](https://www.elvinou.info/blog/video)
    * Yuanyuan Wang 
    * Alizarin Waissberg 
-   * Hunter Thompson  [blog]http://zroob.com/creativity/ [sketch]https://editor.p5js.org/AlizarinZ/sketches/HkqZ6XSn7
+   * Hunter Thompson  [blog] [sketch]
 ***
 
 ## Week 7
