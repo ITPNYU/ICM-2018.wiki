@@ -80,6 +80,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Suzanne Li -- [Sketch](https://editor.p5js.org/sl7211/sketches/B1iB71S3m)
 * Julia - (https://juliarichdotcom.tumblr.com/post/179594798257/icm-sound-and-video) + (https://juliarichdotcom.tumblr.com/post/179594846802/icm-sound-and-video-part-two)
 * Casey Conchinha - [Sketch](https://editor.p5js.org/kcconch/sketches/SywkvSIiQ)
+* Shiyu Chen - [Sketch](https://editor.p5js.org/shiiiiiyu_chen/sketches/Hy_JZNL27) 
 
 
 ## Week 7
