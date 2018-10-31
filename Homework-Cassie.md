@@ -346,6 +346,7 @@ function draw() {
    * [Google Deepdream](https://ai.googleblog.com/2015/06/inceptionism-going-deeper-into-neural.html) / [Gallery](https://photos.google.com/share/AF1QipPX0SCl7OzWilt9LnuQliattX4OUCj_8EP65_cTVnBmS1jnYgsGQAieQUc1VQWdgQ?key=aVBxWjhwSzg2RjJWLWRuVFBBZEN1d205bUdEMnhB)
    * [Google Magenta Demos](https://magenta.tensorflow.org/demos)
    * [Botnik Studios - Harry Potter](https://botnik.org/content/harry-potter.html)
+   * [GAN - Helena Sarin](https://thegradient.pub/playing-a-game-of-ganstruction/) and [Gallery](https://www.flickr.com/photos/tarelki/sets/72157698126053132)
    * [Runway](https://magenta.tensorflow.org/demos)
    * [Wekinator](http://www.wekinator.org/)
 
