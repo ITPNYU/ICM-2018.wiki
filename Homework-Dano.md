@@ -57,7 +57,7 @@ A big part of learning at ITP is learning from each other. So share your work an
    * Tsimafei Lobiak -- [blog](https://wp.nyu.edu/tlobiak/2018/10/29/week-8-video-and-sound-in-p5/),[sketch](https://editor.p5js.org/Luxone/sketches/ry0v4nN2m)
    * Tushar Goyal 
    * Elvin Xingyu Ou  -- [blog](https://www.elvinou.info/blog/video)
-   * Yuanyuan Wang 
+   * Yuanyuan Wang [Sketch](https://editor.p5js.org/YuanyuanWang2/sketches/B1ySGuP2m)
    * Alizarin Waissberg 
    * Hunter Thompson
 ***
