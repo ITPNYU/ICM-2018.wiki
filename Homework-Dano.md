@@ -39,20 +39,14 @@ A big part of learning at ITP is learning from each other. So share your work an
       * Your name here
       * Your name here
       * Your name here
+
+   * Next Next Week:
+      * Your name here
+      * Your name here
       * Your name here
       * Your name here
       * Your name here
 
-   * Next Next Week:
-      * Noah Pivnick
-      * Your name here
-      * Your name here
-      * Your name here
-      * Your name here
-      * Your name here
-      * Your name here
-      * Your name here
-      * Your name here
 
 
 ## Week 9
