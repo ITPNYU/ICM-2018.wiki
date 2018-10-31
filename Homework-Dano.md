@@ -47,7 +47,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 #### Homework Links
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
    * Billy Bennett - [Blog](https://billybennett.tv/icm), [Sketch 1](https://editor.p5js.org/billythemusical/sketches/ryzp1nIhQ), [Sketch 2](https://editor.p5js.org/billythemusical/sketches/S1NTBnIhQ)
-   * Daniel Otero 
+   * Daniel Otero [Blog](https://wp.nyu.edu/danielsendas/2018/10/31/american-flag/)
    * Joseph Baker [Blog](https://joesintergalacticshoestore.blogspot.com/2018/10/a-reintroduction-into-music.html), [sketch](https://editor.p5js.org/jbakeroats/sketches/SJ5sjXS2X)
    * MaryAnn Talavera 
    * Jacky Chen 
@@ -548,4 +548,3 @@ Training
 Blog
 About
 Press h to open a hovercard with more details.
-
