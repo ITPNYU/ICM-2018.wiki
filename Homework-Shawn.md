@@ -38,6 +38,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 #### Homework Links
    * Ellie Lin -- [Blog](http://ellielin.com/blog/2018/10/28/coding-week-8-saturday-rain/), [Saturday Rain - Sketch](https://editor.p5js.org/Ellie_Lin/sketches/H1Ii84z2m)
  * Jasper Wang -- [Blog](/**/), [Jiang Nan Style - Sketch](https://editor.p5js.org/SORYONE/sketches/Bk8sIo43X)
+* Veronica Alfaro -- [Blog](https://www.veronica-alfaro.com/blog/2018/10/30/dancing-waves), [Dancing Waves - Sketch](https://editor.p5js.org/veroalfaro/sketches/rJXY12U3X)
 
 
 ## Week 7
