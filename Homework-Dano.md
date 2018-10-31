@@ -19,11 +19,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 ## Week 10
 #### Resources from Class
    * [Dog Dropper](https://editor.p5js.org/dano/sketches/H1IUhcv2X)
-   * [Diatonic Scale: Frequency ratios](https://en.wikipedia.org/wiki/Diatonic_scale#Just_intonation)
-   * [Do-A-Deer](https://www.youtube.com/watch?v=drnBMAEA3AM)
-   * [Osc, Mic, FFT](https://editor.p5js.org/mimi/sketches/ryP0uXLhm)
-   * [Spotlight](https://editor.p5js.org/mimi/sketches/B1MlJuooX)
-   * [Frankenstein](https://editor.p5js.org/mimi/sketches/Sy9LvPisX)
+   * [ML Script] (https://www.youtube.com/watch?v=LY7x2Ihqjmc)
 
 #### Final Project Proposals: 5 minutes of slides, sketches...something to ILLUSTRATE what's in your head.
    * **Collect inspirations**: Quotes, photographs, products, projects, people, music, political events, social ills.
