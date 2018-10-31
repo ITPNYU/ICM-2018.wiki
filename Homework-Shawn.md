@@ -133,7 +133,7 @@ A big part of learning at ITP is learning from each other. So share your work an
    * Your name here
 
 ##### Present on Sound/Video
-   * Julia
+   * Julia - (https://juliarichdotcom.tumblr.com/post/179594798257/icm-sound-and-video) + (https://juliarichdotcom.tumblr.com/post/179594846802/icm-sound-and-video-part-two)
    * Suzanne
    * Your name here
    * Your name here
