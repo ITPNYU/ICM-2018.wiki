@@ -78,7 +78,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Veronica Alfaro -- [Blog](https://www.veronica-alfaro.com/blog/2018/10/30/dancing-waves), [Dancing Waves - Sketch](https://editor.p5js.org/veroalfaro/sketches/rJXY12U3X)
 * Yuguang (YG) Zhang -- [Live Stockphony - Sketch](https://editor.p5js.org/viztopia/sketches/B16RjgRim)
 * Suzanne Li -- [Sketch](https://editor.p5js.org/sl7211/sketches/B1iB71S3m)
-
+* Julia - (https://juliarichdotcom.tumblr.com/post/179594798257/icm-sound-and-video) + (https://juliarichdotcom.tumblr.com/post/179594846802/icm-sound-and-video-part-two)
 
 ## Week 7
 0. IN-CLASS
