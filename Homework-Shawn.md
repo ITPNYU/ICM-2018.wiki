@@ -77,7 +77,7 @@ A big part of learning at ITP is learning from each other. So share your work an
  * Jasper Wang -- [Blog](/**/), [Jiang Nan Style - Sketch](https://editor.p5js.org/SORYONE/sketches/Bk8sIo43X)
 * Veronica Alfaro -- [Blog](https://www.veronica-alfaro.com/blog/2018/10/30/dancing-waves), [Dancing Waves - Sketch](https://editor.p5js.org/veroalfaro/sketches/rJXY12U3X)
 * Yuguang (YG) Zhang -- [Live Stockphony - Sketch](https://editor.p5js.org/viztopia/sketches/B16RjgRim)
-* Suzanne Li -- [Sketch](https://editor.p5js.org/sl7211/sketches/B1iB71S3m)
+* Suzanne Li -- [keynote](https://drive.google.com/file/d/13yKOetg10FTrx0xK2TzKS_LGsMwMX4Qd/view?usp=sharing),[Blog](https://medium.com/suzanne-blog/prose-for-icm-week-8-be6cc00bc4fe),[Sketch](https://editor.p5js.org/sl7211/sketches/B1iB71S3m)
 * Julia - (https://juliarichdotcom.tumblr.com/post/179594798257/icm-sound-and-video) + (https://juliarichdotcom.tumblr.com/post/179594846802/icm-sound-and-video-part-two)
 * Casey Conchinha - [Sketch](https://editor.p5js.org/kcconch/sketches/SywkvSIiQ)
 * Shiyu Chen - [Sketch](https://editor.p5js.org/shiiiiiyu_chen/sketches/Hy_JZNL27) 
