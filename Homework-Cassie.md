@@ -13,6 +13,42 @@ Assignments are due _before class_ each week. Even if you don't think it's finis
 
 [Homework Responses](https://docs.google.com/spreadsheets/d/1-_vrmrtfE49JQFXoiYOEa2F-0zz_J8Z53fKfYICuW3M/edit?usp=sharing)
 ***
+## Week 9
+#### Resources from Class
+   * [Enhance.computer](https://www.enhance.computer/)
+   * [Liu Chang - Flickering Existence](http://www.liuchang.work/#/flickering-existence/)
+   * [Clm Trackr](https://github.com/auduno/clmtrackr)
+   * [Something is wrong with the Internet](https://medium.com/@jamesbridle/something-is-wrong-on-the-internet-c39c471271d2)
+
+#### Inspiration
+   * [Nicole He - The Best Art](http://nicole.pizza/the-best-art/)
+   * [Robin Sloan - Writing With The Machine](https://www.robinsloan.com/notes/writing-with-the-machine/)
+   * [Ross Goodwin - Sunspring](https://arstechnica.com/gaming/2016/06/an-ai-wrote-this-movie-and-its-strangely-moving/)
+   * [Google Deepdream](https://ai.googleblog.com/2015/06/inceptionism-going-deeper-into-neural.html) / [Gallery](https://photos.google.com/share/AF1QipPX0SCl7OzWilt9LnuQliattX4OUCj_8EP65_cTVnBmS1jnYgsGQAieQUc1VQWdgQ?key=aVBxWjhwSzg2RjJWLWRuVFBBZEN1d205bUdEMnhB)
+   * [Google Magenta Demos](https://magenta.tensorflow.org/demos)
+   * [Botnik Studios - Harry Potter](https://botnik.org/content/harry-potter.html)
+   * [GAN - Helena Sarin](https://thegradient.pub/playing-a-game-of-ganstruction/) and [Gallery](https://www.flickr.com/photos/tarelki/sets/72157698126053132)
+   * [Runway](https://magenta.tensorflow.org/demos)
+   * [Wekinator](http://www.wekinator.org/)
+
+#### Critical Readings
+   * [ProPublica - Machine Bias](https://www.propublica.org/article/machine-bias-risk-assessments-in-criminal-sentencing)
+   * [Amazon Rekognition and Bias](https://www.aclu.org/blog/privacy-technology/surveillance-technologies/amazons-face-recognition-falsely-matched-28)
+   * [Jaron Lanier - The Myth of AI](https://www.edge.org/conversation/jaron_lanier-the-myth-of-ai)
+   * [The Baffler - Discover Weakly](https://thebaffler.com/latest/discover-weakly-pelly)
+
+#### Final Project Proposals: 5 minutes of slides, sketches...something to ILLUSTRATE what's in your head.
+   * **Collect inspirations**: Quotes, photographs, products, projects, people, music, political events, social ills.
+   * **Collect source material**: Drawings, Images, Videos, Sounds, Text
+   * **Collect code**: Your own sketches. Other people's sketches.
+   * **Collect ideas for a title?**
+   * **Collect ideas for 1-sentence description?**
+   * **Context?** Who's it for? How will people experience it? Is it interactive? Is it practical? Is it for fun? Is it emotional? Is it to provoke something?
+   * **Collect questions for your classmates.**
+      * What are you unsure of? Conceptually and technically.
+
+#### [Sign-up to present](https://docs.google.com/spreadsheets/d/1EvGjZrQsyWuL7T9r32USqlwJUuun8nJ2XGBaCUD1yLI/edit?usp=sharing)
+***
 ## Week 8
 #### EXAMPLES FROM CLASS:
    * [Slit Scan](https://editor.p5js.org/cassie/sketches/HkMvMMaom)
@@ -331,39 +367,3 @@ function draw() {
    - *Watch before homework:* [Videos 1 - 7](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA) | *Watch after homework:* [Videos 2.1 - 2.3](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA) 
       - If YouTube bothers you, ask Daniel Shiffman for a link to videos on Google Drive.
    - If you prefer books, Chapters 1-3 of [Getting Started with p5.js](http://amzn.to/2ckixCW) cover the same material. Log into the NYU network [to read it for free](https://ebookcentral.proquest.com/lib/nyulibrary-ebooks/detail.action?docID=4333728).
-
-***
-
-## Week 10
-#### Resources from Class
-   * [Diatonic Scale: Frequency ratios](https://en.wikipedia.org/wiki/Diatonic_scale#Just_intonation)
-   * Examples coming soon
-
-#### Inspiration
-   * [Nicole He - The Best Art](http://nicole.pizza/the-best-art/)
-   * [Robin Sloan - Writing With The Machine](https://www.robinsloan.com/notes/writing-with-the-machine/)
-   * [Ross Goodwin - Sunspring](https://arstechnica.com/gaming/2016/06/an-ai-wrote-this-movie-and-its-strangely-moving/)
-   * [Google Deepdream](https://ai.googleblog.com/2015/06/inceptionism-going-deeper-into-neural.html) / [Gallery](https://photos.google.com/share/AF1QipPX0SCl7OzWilt9LnuQliattX4OUCj_8EP65_cTVnBmS1jnYgsGQAieQUc1VQWdgQ?key=aVBxWjhwSzg2RjJWLWRuVFBBZEN1d205bUdEMnhB)
-   * [Google Magenta Demos](https://magenta.tensorflow.org/demos)
-   * [Botnik Studios - Harry Potter](https://botnik.org/content/harry-potter.html)
-   * [GAN - Helena Sarin](https://thegradient.pub/playing-a-game-of-ganstruction/) and [Gallery](https://www.flickr.com/photos/tarelki/sets/72157698126053132)
-   * [Runway](https://magenta.tensorflow.org/demos)
-   * [Wekinator](http://www.wekinator.org/)
-
-#### Critical Readings
-   * [ProPublica - Machine Bias](https://www.propublica.org/article/machine-bias-risk-assessments-in-criminal-sentencing)
-   * [Amazon Rekognition and Bias](https://www.aclu.org/blog/privacy-technology/surveillance-technologies/amazons-face-recognition-falsely-matched-28)
-   * [Jaron Lanier - The Myth of AI](https://www.edge.org/conversation/jaron_lanier-the-myth-of-ai)
-   * [The Baffler - Discover Weakly](https://thebaffler.com/latest/discover-weakly-pelly)
-
-#### Final Project Proposals: 5 minutes of slides, sketches...something to ILLUSTRATE what's in your head.
-   * **Collect inspirations**: Quotes, photographs, products, projects, people, music, political events, social ills.
-   * **Collect source material**: Drawings, Images, Videos, Sounds, Text
-   * **Collect code**: Your own sketches. Other people's sketches.
-   * **Collect ideas for a title?**
-   * **Collect ideas for 1-sentence description?**
-   * **Context?** Who's it for? How will people experience it? Is it interactive? Is it practical? Is it for fun? Is it emotional? Is it to provoke something?
-   * **Collect questions for your classmates.**
-      * What are you unsure of? Conceptually and technically.
-
-#### [Sign-up to present](https://docs.google.com/spreadsheets/d/1EvGjZrQsyWuL7T9r32USqlwJUuun8nJ2XGBaCUD1yLI/edit?usp=sharing)
