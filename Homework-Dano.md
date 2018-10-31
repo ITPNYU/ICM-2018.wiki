@@ -19,7 +19,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 ## Week 10
 #### Resources from Class
    * [Dog Dropper](https://editor.p5js.org/dano/sketches/H1IUhcv2X)
-   * [ML Script] (https://www.youtube.com/watch?v=LY7x2Ihqjmc)
+   * [ML Script](https://www.youtube.com/watch?v=LY7x2Ihqjmc)
 
 #### Final Project Proposals: 5 minutes of slides, sketches...something to ILLUSTRATE what's in your head.
    * **Collect inspirations**: Quotes, photographs, products, projects, people, music, political events, social ills.
