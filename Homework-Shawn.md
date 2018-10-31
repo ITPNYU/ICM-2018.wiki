@@ -127,6 +127,7 @@ A big part of learning at ITP is learning from each other. So share your work an
    * SJ
    * Ellie Lin
    * Casey Conchinha - (https://cargocollective.com/kcconch/Tangible-Search)
+   * Casey Conchinha - [Code](https://github.com/Emceelamb/lifline) + [Draw](http://www.communalline.markofthelam.com/) + [View](http://www.communalline.markofthelam.com/continuousline.html) 
    * Jasper https://editor.p5js.org/SORYONE/full/SywwNFsj7
    * Veronica: https://editor.p5js.org/veroalfaro/sketches/r1KlPzRs7     https://editor.p5js.org/veroalfaro/sketches/B1DBU1hj7
    * Bilal https://editor.p5js.org/bsehgol/sketches/Hy_a5KjiQ
