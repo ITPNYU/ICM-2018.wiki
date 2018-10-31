@@ -16,8 +16,51 @@ A big part of learning at ITP is learning from each other. So share your work an
 
 ## [Randomizer](http://shiffman.github.io/randomizer/)
 
+## Week 10
+#### Resources from Class
+   * [Dog Dropper](https://editor.p5js.org/dano/sketches/H1IUhcv2X)
+   * [Diatonic Scale: Frequency ratios](https://en.wikipedia.org/wiki/Diatonic_scale#Just_intonation)
+   * [Do-A-Deer](https://www.youtube.com/watch?v=drnBMAEA3AM)
+   * [Osc, Mic, FFT](https://editor.p5js.org/mimi/sketches/ryP0uXLhm)
+   * [Spotlight](https://editor.p5js.org/mimi/sketches/B1MlJuooX)
+   * [Frankenstein](https://editor.p5js.org/mimi/sketches/Sy9LvPisX)
 
-https://editor.p5js.org/dano/sketches/H1IUhcv2X
+#### Final Project Proposals: 5 minutes of slides, sketches...something to ILLUSTRATE what's in your head.
+   * **Collect inspirations**: Quotes, photographs, products, projects, people, music, political events, social ills.
+   * **Collect source material**: Drawings, Images, Videos, Sounds, Text
+   * **Collect code**: Your own sketches. Other people's sketches.
+   * **Collect ideas for a title?**
+   * **Collect ideas for 1-sentence description?**
+   * **Context?** Who's it for? How will people experience it? Is it interactive? Is it practical? Is it for fun? Is it emotional? Is it to provoke something?
+   * **Collect questions for your classmates.**
+      * What are you unsure of? Conceptually and technically.
+
+#### Sign-up to present:
+   * Next Week:
+      * Your name here
+      * Your name here
+      * Your name here
+      * Your name here
+      * Your name here
+      * Your name here
+      * Your name here
+      * Your name here
+      * Your name here
+
+   * Next Next Week:
+      * Noah Pivnick
+      * Your name here
+      * Your name here
+      * Your name here
+      * Your name here
+      * Your name here
+      * Your name here
+      * Your name here
+      * Your name here
+
+
+## Week 9
+#### Eat Dumplings
 
 ## Week 8
 #### EXAMPLES FROM CLASS:
