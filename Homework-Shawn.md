@@ -13,6 +13,43 @@ A big part of learning at ITP is learning from each other. So share your work an
 2. Contribute a question.
 3. Post documentation in the form of a blog post.  Ideally something visual, some written thoughts, and code.  If you are struggling with your sketch and can't get things to work, you should feel free to put your energy into writing about what didn't work (and vent any frustrations!).
 
+## Week 9
+#### Resources from Class
+   * 
+
+#### Final Project Proposals: 5 minutes of slides, sketches...something to ILLUSTRATE what's in your head.
+   * **Collect inspirations**: Quotes, photographs, products, projects, people, music, political events, social ills.
+   * **Collect source material**: Drawings, Images, Videos, Sounds, Text
+   * **Collect code**: Your own sketches. Other people's sketches.
+   * **Collect ideas for a title?**
+   * **Collect ideas for 1-sentence description?**
+   * **Context?** Who's it for? How will people experience it? Is it interactive? Is it practical? Is it for fun? Is it emotional? Is it to provoke something?
+   * **Collect questions for your classmates.**
+      * What are you unsure of? Conceptually and technically.
+
+#### Sign-up to present:
+   * Next Week:
+      * Your name here
+      * Your name here
+      * Your name here
+      * Your name here
+      * Your name here
+      * Your name here
+      * Your name here
+      * Your name here
+      * Your name here
+
+   * Next Next Week:
+      * Your name here
+      * Your name here
+      * Your name here
+      * Your name here
+      * Your name here
+      * Your name here
+      * Your name here
+      * Your name here
+      * Your name here
+
 ## Week 8
 #### EXAMPLES FROM CLASS:
    * [Play Sound](https://editor.p5js.org/shawn/sketches/rJtCL40im)
