@@ -38,7 +38,7 @@ A big part of learning at ITP is learning from each other. So share your work an
    * Next Next Week:
       * Noah Pivnick
       * Abi Muñoz
-      * Your name here
+      * SU HE
       * Your name here
       * Your name here
       * Your name here
