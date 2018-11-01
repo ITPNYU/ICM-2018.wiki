@@ -16,7 +16,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 
 ## [Randomizer](http://shiffman.github.io/randomizer/)
 
-## Week 10
+## Week 10  Wed Nov 7
 #### Resources from Class
    * [Dog Dropper](https://editor.p5js.org/dano/sketches/H1IUhcv2X)
    * [ML Script](https://www.youtube.com/watch?v=LY7x2Ihqjmc)
@@ -50,7 +50,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 #### Links to Your Machine Learning Attempts
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
 
-## Week 9
+## Week 9  10 -- ICM Madness Workshop -- All sections meet Friday, Nov 2, 11am-2pm!
 #### Eat Dumplings
 
 ## Week 8
