@@ -28,7 +28,7 @@ A big part of learning at ITP is learning from each other. So share your work an
       * Ashley 
       * Morgan
       * Maya
-      * Your name here
+      * Nun
       * Your name here
       * Your name here
       * Your name here
