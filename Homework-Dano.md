@@ -47,7 +47,8 @@ A big part of learning at ITP is learning from each other. So share your work an
       * Your name here
       * Your name here
 
-
+#### Links to Your Machine Learning Attempts
+   * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
 
 ## Week 9
 #### Eat Dumplings
