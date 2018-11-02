@@ -32,6 +32,7 @@ A big part of learning at ITP is learning from each other. So share your work an
  
 #### Homework Links
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
+   * Eva Philips -- [Video Filter Blog](https://www.evaphilips.com/intro-to-computational-media/2018/11/2/week-8-video-filter), [Video Filter Sketch] (https://editor.p5js.org/evapphilips/sketches/B1lt0F_hQ)
 
 ## Week 7
 0. IN-CLASS
