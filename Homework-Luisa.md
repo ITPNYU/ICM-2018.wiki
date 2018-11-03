@@ -54,7 +54,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 
 #### Questions ([example questions](Example-Questions))
    * Your question here
-   * The code of [this brightness mirror example](https://github.com/CodingTrain/website/blob/master/Tutorials/P5JS/p5.js_video/11.4_p5.js_brightness_mirror/sketch.js) runs well in the youtube tutorial. However, when I borrowed the [same code](https://editor.p5js.org/ada10086/sketches/SkBOUcj2m) and ran it in my own browser, it didn't work. I figured out later that I had to access video pixels in the nested for loop with 'pixels[index]' instead of 'video.pixels[index]', why is that?
+   * The code of [this brightness mirror example](https://github.com/CodingTrain/website/blob/master/Tutorials/P5JS/p5.js_video/11.4_p5.js_brightness_mirror/sketch.js) runs well in the youtube tutorial. However, when I borrowed the [same code](https://editor.p5js.org/ada10086/sketches/SkBOUcj2m) and ran it in my own browser, it didn't work. I figured out later that I had to access video pixels in the nested for loop with 'pixels[index]' instead of 'video.pixels[index]', why is that?  - Ada
 
  
 #### Homework Links
