@@ -30,9 +30,9 @@ A big part of learning at ITP is learning from each other. So share your work an
       * Maya
       * Nun
       * Olivia
-      * Your name here
-      * Your name here
-      * Your name here
+      * Wenjing
+      * Helen
+      * Zhe
       * Your name here
 
    * Next Next Week:
