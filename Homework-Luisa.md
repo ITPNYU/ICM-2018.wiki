@@ -61,6 +61,7 @@ A big part of learning at ITP is learning from each other. So share your work an
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
    * Eva Philips -- [Video Filter Blog](https://www.evaphilips.com/intro-to-computational-media/2018/11/2/week-8-video-filter), [Video Filter Sketch](https://editor.p5js.org/evapphilips/sketches/B1lt0F_hQ)
    * Sid -- [sktch:TM](https://editor.p5js.org/sidchou/sketches/Sy8cSe93m)  ,[blog](https://sidchoublog.wordpress.com/2018/11/02/icm-week-8-2/)
+   * Ada -- [Sketch](https://editor.p5js.org/ada10086/sketches/HJfXU_j37), [blog](https://adajiang930018795.wordpress.com/2018/11/03/week-8-pixelated-motion-detection-camera/)
 
 ## Week 7
 0. IN-CLASS
