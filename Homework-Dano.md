@@ -56,7 +56,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 
 ## Week 8
 #### EXAMPLES FROM CLASS:
-   * [tracking color and ajusting sound](https://editor.p5js.org/dano/sketches/B1mPwD0iX)
+   * [tracking color and adjusting sound](https://editor.p5js.org/dano/sketches/B1mPwD0iX)
    * [Manipulating pixels array](https://editor.p5js.org/mimi/sketches/rkrvL1TjQ)
    * [get() and set() with Capture from webcam](https://editor.p5js.org/mimi/sketches/ryJLbeao7)
    
