@@ -41,7 +41,7 @@ A big part of learning at ITP is learning from each other. So share your work an
       * Your name here
 
    * Next Next Week:
-      * Your name here
+      * MaryAnn Talavera
       * Your name here
       * Your name here
       * Your name here
