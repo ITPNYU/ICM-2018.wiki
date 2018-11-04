@@ -85,6 +85,7 @@ A big part of learning at ITP is learning from each other. So share your work an
    * Ashley -- [Blog Post](https://ashleyjanelewis.com/2018/10/30/video-and-sound/),[sketch](https://editor.p5js.org/ajl774@nyu.edu/sketches/By2cPYB3X)
    * Morgan -- [Blog Post](https://www.morganmueller.com/itp-blog/2018/10/29/video-and-sound),[Sketch](https://editor.p5js.org/morgan.muellerb@gmail.com/sketches/r1ZGhaX3X)
    * Nun -- [Blog Post](),[Sketch](https://editor.p5js.org/nt1475@nyu.edu/sketches/ByywnRB3X)
+   * Helen -- [Blog Post](http://helentang.hosting.nyu.edu/intro-to-comp-media/icm-08-video-and-sound/),[Sketch](https://editor.p5js.org/yt1559@nyu.edu/sketches/B1fToKSnX)
 
 
 ## Week 7
@@ -147,7 +148,7 @@ A big part of learning at ITP is learning from each other. So share your work an
    * Su- [Dating Data Visualization](https://medium.com/@sh5304/icm-week-7-cb69874e8dd3), [Sketch](https://editor.p5js.org/sh5304@nyu.edu/sketches/S1twNBni7)
    * Abi - [Sketch](https://editor.p5js.org/sh5304@nyu.edu/sketches/S1twNBni7)
    * Wenjing [Blog](https://wordpress.com/view/jingdezign.wordpress.com), [Sketch](https://editor.p5js.org/Wenjingliu/sketches/BJkBji2jX)
-   * Helen
+   * Helen - [Blog](http://helentang.hosting.nyu.edu/intro-to-comp-media/week-07-working-with-data/), [Sketch](https://editor.p5js.org/yt1559@nyu.edu/sketches/HJkWi242Q)
 
 ##### Present on Data
    * SU HE
