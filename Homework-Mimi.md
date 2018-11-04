@@ -33,7 +33,7 @@ A big part of learning at ITP is learning from each other. So share your work an
       * Wenjing
       * Helen
       * Zhe
-      * Your name here
+      * Chenyu
 
    * Next Next Week:
       * Noah Pivnick
