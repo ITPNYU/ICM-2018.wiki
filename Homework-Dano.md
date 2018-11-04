@@ -33,7 +33,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 
 #### Sign-up to present:
    * Next Week:
-      * Your name here
+      * Timothy
       * Your name here
       * Your name here
       * Your name here
