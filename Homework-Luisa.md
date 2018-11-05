@@ -58,6 +58,7 @@ A big part of learning at ITP is learning from each other. So share your work an
    * Ada -- [Sketch](https://editor.p5js.org/ada10086/sketches/HJfXU_j37), [blog](https://adajiang930018795.wordpress.com/2018/11/03/week-8-pixelated-motion-detection-camera/)
    * Dana -- [Sktech](https://editor.p5js.org/danaelkis/full/BJ0CPka2m), [Blog]()
    * Lydia -- [Blog](https://lydiapjessup.tumblr.com/post/179798803700/icm-week-8-video-and-sound), [Sketch](https://editor.p5js.org/lpj234@nyu.edu/sketches/S1hHllAhX) 
+   * Emily -- [Blog](https://emilylinprocess.blog/2018/11/05/icm-wk-8-media/), [Sketch](https://editor.p5js.org/elinsterz/sketches/SkKJAW0hm)
 
 ## Week 7
 0. IN-CLASS
