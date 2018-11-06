@@ -25,7 +25,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 
 #### Sign-up to present:
    * Next Week:
-      * Ashley 
+      * [Ashley](https://ashleyjanelewis.com/2018/11/07/icm-final-choose-your-own-adventure/) 
       * Morgan
       * Maya
       * Nun
