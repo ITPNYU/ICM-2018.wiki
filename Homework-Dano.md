@@ -42,7 +42,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 
    * Next Next Week:
       * MaryAnn Talavera
-      * Your name here
+      * Hunter Thompson
       * Your name here
       * Your name here
       * Joseph Baker
