@@ -33,7 +33,7 @@ A big part of learning at ITP is learning from each other. So share your work an
       * [Wenjing](https://jingdezign.wordpress.com/2018/11/06/icm-final-project-idea/)
       * [Helen](http://helentang.hosting.nyu.edu/intro-to-comp-media/icmpcomp-proposal/)
       * [Zhe](https://wp.nyu.edu/zw2043/2018/11/06/icm-final-project-proposals/)
-      * Chenyu
+      * [Chenyu](https://chenyusun.com/icm-week9)
 
    * Next Next Week:
       * Noah Pivnick
