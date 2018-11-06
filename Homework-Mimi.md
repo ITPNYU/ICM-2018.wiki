@@ -32,7 +32,7 @@ A big part of learning at ITP is learning from each other. So share your work an
       * [Olivia](https://oliviakung.com/blog/icm9)
       * [Wenjing](https://jingdezign.wordpress.com/2018/11/06/icm-final-project-idea/)
       * Helen
-      * Zhe
+      * [Zhe](https://wp.nyu.edu/zw2043/2018/11/06/icm-final-project-proposals/)
       * Chenyu
 
    * Next Next Week:
