@@ -34,7 +34,7 @@ Creative Applications:
    * Next Week:
       * Lydia Jessup
       * Eva Philips
-      * Your name here
+      * Emily Lin
 
    * Next Next Week:
       * Your name here
