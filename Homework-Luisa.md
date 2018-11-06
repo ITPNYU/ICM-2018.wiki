@@ -63,6 +63,8 @@ A big part of learning at ITP is learning from each other. So share your work an
    * Winnie -- [Blog](http://www.winnieyoe.com/icm/week-8-racist-webcam), [Racist Webcam(Pixelation Test)](https://editor.p5js.org/wwy203@nyu.edu/sketches/BJJNzxn37)
    * Topher -- [Sketch](https://editor.p5js.org/topherbb/full/BJSRavR3m),[Blog](https://www.topherblair.com/icm-blog/)
    * Joy -- [Sketch](https://editor.p5js.org/joyantwi/sketches/HJg1b9RnQ/), [Blog](https://joyantwi.com/blog/)
+   * Hannah -- [sketch](https://editor.p5js.org/hannahtardie/sketches/HyctJBR27)
+ 
 
 ## Week 7
 0. IN-CLASS
