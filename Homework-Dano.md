@@ -49,7 +49,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 
 #### Links to Your Machine Learning Attempts
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
-   * Timothy -- [sketch](https://editor.p5js.org/Luxone/sketches/ByY6x4F3X)[blog](https://wp.nyu.edu/tlobiak/2018/11/06/week-9-10-machine-learning-brainstorming-for-finals/)
+   * Timothy -- [sketch](https://editor.p5js.org/Luxone/sketches/ByY6x4F3X),[blog](https://wp.nyu.edu/tlobiak/2018/11/06/week-9-10-machine-learning-brainstorming-for-finals/)
 
 ## Week 9  10 -- ICM Madness Workshop -- All sections meet Friday, Nov 2, 11am-2pm!
 #### Eat Dumplings
