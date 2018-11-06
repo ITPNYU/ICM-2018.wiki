@@ -5,6 +5,13 @@ A big part of learning at ITP is learning from each other. So share your work an
 2. Contribute a question.
 3. Post documentation in the form of a blog post.  Ideally something visual, some written thoughts, and code.  If you are struggling with your sketch and can't get things to work, you should feel free to put your energy into writing about what didn't work (and vent any frustrations!).
 
+## Week 11
+#### Resources from Class
+   * [Image Classifier](https://editor.p5js.org/mimi/sketches/HyayVqV2m)
+   * [Video Classifier](https://editor.p5js.org/mimi/sketches/S1QQT3Nhm)
+   * [Posenet](https://editor.p5js.org/mimi/sketches/SJr5yT4hQ)
+   * [Feature Extractor](https://editor.p5js.org/ml5/sketches/BkEeFyBhm)
+
 ## Week 10
 #### Resources from Class
    * [Diatonic Scale: Frequency ratios](https://en.wikipedia.org/wiki/Diatonic_scale#Just_intonation)
