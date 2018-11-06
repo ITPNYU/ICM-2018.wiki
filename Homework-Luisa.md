@@ -7,7 +7,18 @@ A big part of learning at ITP is learning from each other. So share your work an
 
 ## Week 9
 #### Resources from Class
+Readings:
+* [Amazon's face recognition algorithm falsely matches congressmen to mugshots](https://www.aclu.org/blog/privacy-technology/surveillance-technologies/amazons-face-recognition-falsely-matched-28) by ACLU
+* [Something is wrong on the internet](https://medium.com/@jamesbridle/something-is-wrong-on-the-internet-c39c471271d2) by James Bridle
+* [Amazon scraps AI recruiting tool that is biased against women](https://www.reuters.com/article/us-amazon-com-jobs-automation-insight/amazon-scraps-secret-ai-recruiting-tool-that-showed-bias-against-women-idUSKCN1MK08G) by Reuters
+* [Machine Bias](https://www.propublica.org/article/machine-bias-risk-assessments-in-criminal-sentencing) by ProPublica
+* [A People's Guide to AI](https://store.alliedmedia.org/products/digital-download-a-peoples-guide-to-ai) by Mimi Onuoha
 
+Creative Applications:
+- [Deep Swamp](http://www.tegabrain.com/Deep-Swamp) by Tega Brain
+- [Portrait of a GAN as an artist/critic game](https://thegradient.pub/playing-a-game-of-ganstruction/) by Helena Sarin
+- [AI experiments](https://experiments.withgoogle.com/collection/ai) by Google Creative Lab 
+ 
 
 #### Final Project Proposals: 5 minutes of slides, sketches...something to ILLUSTRATE what's in your head.
    * **Collect inspirations**: Quotes, photographs, products, projects, people, music, political events, social ills.
