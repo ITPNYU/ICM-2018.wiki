@@ -11,6 +11,7 @@ A big part of learning at ITP is learning from each other. So share your work an
    * [Video Classifier](https://editor.p5js.org/mimi/sketches/S1QQT3Nhm)
    * [Posenet](https://editor.p5js.org/mimi/sketches/SJr5yT4hQ)
    * [Feature Extractor](https://editor.p5js.org/ml5/sketches/BkEeFyBhm)
+   * [But, what IS a Neural Network?](https://www.youtube.com/watch?v=aircAruvnKk&t=421s)
 
 ## Week 10
 #### Resources from Class
