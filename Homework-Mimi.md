@@ -86,6 +86,7 @@ A big part of learning at ITP is learning from each other. So share your work an
    * Morgan -- [Blog Post](https://www.morganmueller.com/itp-blog/2018/10/29/video-and-sound),[Sketch](https://editor.p5js.org/morgan.muellerb@gmail.com/sketches/r1ZGhaX3X)
    * Nun -- [Blog Post](),[Sketch](https://editor.p5js.org/nt1475@nyu.edu/sketches/ByywnRB3X)
    * Helen -- [Blog Post](http://helentang.hosting.nyu.edu/intro-to-comp-media/icm-08-video-and-sound/),[Sketch](https://editor.p5js.org/yt1559@nyu.edu/sketches/B1fToKSnX)
+  * SU HE -- [Blog Post](https://medium.com/@sh5304/icm-week-9-cd83f50e4f06),[Sketch](https://editor.p5js.org/sh5304@nyu.edu/sketches/BJweozTiQ)
 
 
 ## Week 7
