@@ -32,7 +32,7 @@ A big part of learning at ITP is learning from each other. So share your work an
    * Next Week:
       * Julia
       * Dylan
-      * Your name here
+      * Shiyu 
       * Your name here
       * Your name here
       * Your name here
