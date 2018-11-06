@@ -30,7 +30,7 @@ A big part of learning at ITP is learning from each other. So share your work an
       * Maya
       * Nun
       * [Olivia](https://oliviakung.com/blog/icm9)
-      * Wenjing
+      * [Wenjing](https://jingdezign.wordpress.com/2018/11/06/icm-final-project-idea/)
       * Helen
       * Zhe
       * Chenyu
