@@ -29,7 +29,7 @@ A big part of learning at ITP is learning from each other. So share your work an
       * Morgan
       * Maya
       * Nun
-      * Olivia
+      * [Olivia](https://oliviakung.com/blog/icm9)
       * Wenjing
       * Helen
       * Zhe
@@ -568,7 +568,6 @@ Create a sketch that includes (all of these):
 
 ***
 ***
-
 
 
 
