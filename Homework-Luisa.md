@@ -22,6 +22,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 #### Sign-up to present:
    * Next Week:
       * Lydia Jessup
+      * Your name here
 
    * Next Next Week:
       * Your name here
