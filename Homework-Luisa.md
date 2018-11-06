@@ -64,6 +64,7 @@ A big part of learning at ITP is learning from each other. So share your work an
    * Topher -- [Sketch](https://editor.p5js.org/topherbb/full/BJSRavR3m),[Blog](https://www.topherblair.com/icm-blog/)
    * Joy -- [Sketch](https://editor.p5js.org/joyantwi/sketches/HJg1b9RnQ/), [Blog](https://joyantwi.com/blog/)
    * Hannah -- [sketch](https://editor.p5js.org/hannahtardie/sketches/HyctJBR27)
+   * Carol -- [Blog](https://wp.nyu.edu/jingjiechen/2018/11/06/icm-week8-human-noodle/), [Human Noodle](https://editor.p5js.org/chenj232/sketches/HyxAksC27)
  
 
 ## Week 7
