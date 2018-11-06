@@ -36,7 +36,7 @@ A big part of learning at ITP is learning from each other. So share your work an
       * Timothy
       * Elvin
       * Stefan
-      * Your name here
+      * Billy
       * Your name here
       * Your name here
 
