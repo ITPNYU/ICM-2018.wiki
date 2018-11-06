@@ -37,7 +37,7 @@ A big part of learning at ITP is learning from each other. So share your work an
       * Elvin
       * Stefan
       * Billy
-      * Your name here
+      * Tianyi Xie
       * Your name here
 
    * Next Next Week:
