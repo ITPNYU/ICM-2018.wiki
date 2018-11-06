@@ -28,7 +28,7 @@ A big part of learning at ITP is learning from each other. So share your work an
       * [Ashley](https://ashleyjanelewis.com/2018/11/07/icm-final-choose-your-own-adventure/) 
       * Morgan
       * Maya
-      * Nun
+      * [Nun](https://hellonun.blog/2018/11/06/275/)
       * [Olivia](https://oliviakung.com/blog/icm9)
       * [Wenjing](https://jingdezign.wordpress.com/2018/11/06/icm-final-project-idea/)
       * Helen
