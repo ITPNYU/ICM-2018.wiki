@@ -62,6 +62,7 @@ A big part of learning at ITP is learning from each other. So share your work an
    * Lillian -- [Blog](https://wp.nyu.edu/lillianritchie/2018/11/05/icm-week-8-external-media/), [Magic Mirror](https://editor.p5js.org/lillianr/full/Hkq840p3m)
    * Winnie -- [Blog](http://www.winnieyoe.com/icm/week-8-racist-webcam), [Racist Webcam(Pixelation Test)](https://editor.p5js.org/wwy203@nyu.edu/sketches/BJJNzxn37)
    * Topher -- [Sketch](https://editor.p5js.org/topherbb/full/BJSRavR3m),[Blog](https://www.topherblair.com/icm-blog/)
+   * Joy -- [Sketch](https://editor.p5js.org/joyantwi/sketches/HJg1b9RnQ, [Blog] (https://joyantwi.com/blog/)
 
 ## Week 7
 0. IN-CLASS
