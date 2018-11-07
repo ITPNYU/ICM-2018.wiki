@@ -45,7 +45,7 @@ A big part of learning at ITP is learning from each other. So share your work an
       * Hunter Thompson
       * Joseph Baker
       * Your name here
-      * Your name here
+      * Yuanyuan Wang
       * Your name here
       * Jacky Chen
 
