@@ -37,7 +37,8 @@ Creative Applications:
       * Emily Lin
 
    * Next Next Week:
-      * Your name here
+      * Anna Gudnason
+
 
 ## Week 8
 #### EXAMPLES FROM CLASS:
