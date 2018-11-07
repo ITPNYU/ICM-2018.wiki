@@ -36,7 +36,7 @@ A big part of learning at ITP is learning from each other. So share your work an
       * Veronica
       * Suzanne
       * Gilad
-      * Your name here
+      * Khensu-Ra
       * Your name here
       * Your name here
 
