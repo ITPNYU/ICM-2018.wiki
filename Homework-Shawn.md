@@ -44,7 +44,7 @@ A big part of learning at ITP is learning from each other. So share your work an
       * Manu
       * Yuguang (YG) Zhang
       * Jasper Wang
-      * Your name here
+      * Ellie / SJ
       * Your name here
       * Your name here
       * Your name here
