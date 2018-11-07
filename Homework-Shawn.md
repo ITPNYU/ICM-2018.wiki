@@ -35,13 +35,12 @@ A big part of learning at ITP is learning from each other. So share your work an
       * Shiyu 
       * Veronica
       * Suzanne
-      * Your name here
+      * Gilad
       * Your name here
       * Your name here
       * Your name here
 
    * Next Next Week:
-      * Gilad
       * Manu
       * Yuguang (YG) Zhang
       * Your name here
