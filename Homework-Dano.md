@@ -39,14 +39,15 @@ A big part of learning at ITP is learning from each other. So share your work an
       * Billy
       * Tianyi Xie
       * Dan Sendas
+      * Your Name Here
 
    * Next Next Week:
       * MaryAnn Talavera
       * Hunter Thompson
       * Joseph Baker
-      * Your name here
+      * Alizarin
       * Yuanyuan Wang
-      * Your name here
+      * Tanic
       * Jacky Chen
 
 #### Links to Your Machine Learning Attempts
