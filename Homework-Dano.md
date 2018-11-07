@@ -38,7 +38,6 @@ A big part of learning at ITP is learning from each other. So share your work an
       * Stefan
       * Billy
       * Tianyi Xie
-      * Jacky Chen
       * Dan Sendas
 
    * Next Next Week:
@@ -48,7 +47,7 @@ A big part of learning at ITP is learning from each other. So share your work an
       * Your name here
       * Your name here
       * Your name here
-      * Your name here
+      * Jacky Chen
 
 #### Links to Your Machine Learning Attempts
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
