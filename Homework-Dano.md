@@ -54,6 +54,7 @@ A big part of learning at ITP is learning from each other. So share your work an
    * Timothy -- [sketch](https://editor.p5js.org/Luxone/sketches/ByY6x4F3X),[blog](https://wp.nyu.edu/tlobiak/2018/11/06/week-9-10-machine-learning-brainstorming-for-finals/)
    * Elvin -- [blog](https://www.elvinou.info/blog/concept-development-for-final-project)
    * Jacky,TianYi -- [sketch](https://editor.p5js.org/Jackycqm/sketches/r12o5b9nQ)
+   * JB -- [blog](https://joesintergalacticshoestore.blogspot.com/2018/11/well-rested.html), [sketch](https://editor.p5js.org/jbakeroats/sketches/HkrZv-527) --doesn't work =[
 
 ## Week 9  10 -- ICM Madness Workshop -- All sections meet Friday, Nov 2, 11am-2pm!
 #### Eat Dumplings
