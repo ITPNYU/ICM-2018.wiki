@@ -39,13 +39,13 @@ A big part of learning at ITP is learning from each other. So share your work an
       * Billy
       * Tianyi Xie
       * Dan Sendas
-      * Your Name Here
+      * Alizarin
 
    * Next Next Week:
       * MaryAnn Talavera
       * Hunter Thompson
       * Joseph Baker
-      * Alizarin
+      *
       * Yuanyuan Wang
       * Tanic
       * Jacky Chen
