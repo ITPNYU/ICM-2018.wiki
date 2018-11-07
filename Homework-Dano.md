@@ -38,7 +38,7 @@ A big part of learning at ITP is learning from each other. So share your work an
       * Stefan
       * Billy
       * Tianyi Xie
-      * Dan Sendas
+      * Dan Sendas [presentation](https://docs.google.com/presentation/d/1RgNypVMiWU5M6JLoiI6sDlMk5-BsqAJig0iPCdr_1FA/edit?usp=sharing)
       * Alizarin
 
    * Next Next Week:
