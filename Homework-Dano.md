@@ -39,7 +39,7 @@ A big part of learning at ITP is learning from each other. So share your work an
       * Billy
       * Tianyi Xie
       * Jacky Chen
-      * Your name here
+      * Dan Sendas
 
    * Next Next Week:
       * MaryAnn Talavera
