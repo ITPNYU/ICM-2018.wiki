@@ -34,7 +34,7 @@ A big part of learning at ITP is learning from each other. So share your work an
       * Dylan
       * Shiyu 
       * Veronica
-      * Your name here
+      * Suzanne
       * Your name here
       * Your name here
       * Your name here
