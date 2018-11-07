@@ -30,7 +30,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 
 #### Sign-up to present:
    * Next Week:
-      * Julia
+      * Julia (https://www.stefanskripak.com/blog/2018/11/6/physical-computing-week-9-final-project)
       * Dylan
       * Shiyu 
       * Veronica
