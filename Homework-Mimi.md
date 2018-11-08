@@ -95,6 +95,7 @@ A big part of learning at ITP is learning from each other. So share your work an
    * Nun -- [Blog Post](),[Sketch](https://editor.p5js.org/nt1475@nyu.edu/sketches/ByywnRB3X)
    * Helen -- [Blog Post](http://helentang.hosting.nyu.edu/intro-to-comp-media/icm-08-video-and-sound/),[Sketch](https://editor.p5js.org/yt1559@nyu.edu/sketches/B1fToKSnX)
   * SU HE -- [Blog Post](https://medium.com/@sh5304/icm-week-9-cd83f50e4f06),[Sketch](https://editor.p5js.org/sh5304@nyu.edu/sketches/BJweozTiQ)
+  * Abi -- [Blog Post](https://abimunozr.tumblr.com/post/179881112312/icm-week-8-p5js-sketch),[Sketch](https://editor.p5js.org/abimunoz/sketches/BJKLtZd27)
 
 
 ## Week 7
