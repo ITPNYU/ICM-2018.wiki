@@ -564,7 +564,7 @@ Create a sketch that includes (all of these):
 * Olivia Kung -- [my blog](https://oliviakung.com/blog/icm1), [my sketch](https://editor.p5js.org/ok550@nyu.edu/sketches/SkVkQONOX)
 * Nianqi Zhang -- [my blog](https://wp.nyu.edu/nianqi/category/2018/computational-media-2018/), [my sketch](https://editor.p5js.org/Nianqi0802/sketches/HkODa0bOm)
 * Bora Aydintug -- [my blog](https://github.com/aydintugbora/itp_icm_blog/wiki/what-computation-can-add-to-my-art-practice-and-my-life) , [my sketch](https://editor.p5js.org/bora.aydintug@gmail.com/sketches/rk3LqvNO7)
-* Abi Muñoz -- [my blog](https://abimunozr.tumblr.com/post/179877928412/icm-week-1-self-portrait-p5js-sketch), [my sketch](https://editor.p5js.org/abimunoz/sketches/B1Nh0a4uQ)
+* Abi Muñoz -- [my blog](https://abimunozr.tumblr.com/post/179877928412/icm-week-1-p5js-sketch), [my sketch](https://editor.p5js.org/abimunoz/sketches/B1Nh0a4uQ)
 * Zhe Wang -- [my blog](https://wp.nyu.edu/zw2043/2018/09/10/how-computation-applies-to-your-interests/), [my sketch](https://editor.p5js.org/zw2043/sketches/SJzvYU7uQ)
 * Noah Pivnick -- [my blog](http://127.0.0.1:4000/categories/icm/), [my sketch](https://editor.p5js.org/nopivnick/sketches/S1hqLOEum)
 * SU HE -- [my blog](https://medium.com/@sh5304/icm-week-1-homework-5aeae7cf805d), [my sketch](https://editor.p5js.org/sh5304@nyu.edu/sketches/HJc1l5XuX)
