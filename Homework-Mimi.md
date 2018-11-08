@@ -330,7 +330,7 @@ function draw() {
    * Jenny -- [Blog Post](https://www.jenny-lin.com/blog-1/communication-between-diamonds), [Sketch](https://editor.p5js.org/wcl341@nyu.edu/sketches/SJYC5rOqm)
    * Ashley -- [Blog Post](https://ashleyjanelewis.com/2018/10/09/a-virus/), [Sketch](https://editor.p5js.org/ajl774@nyu.edu/sketches/H1XN06Fcm)
    * Su -- [Blog Post](https://medium.com/@sh5304/icm-week-5-5621a8e7c3f8), [Sketch](https://editor.p5js.org/sh5304@nyu.edu/sketches/rkFIzED57)
-   * Abi -- [Blog Post](https://abimunozr.tumblr.com/post/178875064032/2001-a-space-odyssey-film-screenshots), [Sketch](https://editor.p5js.org/abimunoz/sketches/Sys4CqYq7)
+   * Abi -- [Blog Post](https://abimunozr.tumblr.com/post/178875064032/icm-week-5-p5js-sketch), [Sketch](https://editor.p5js.org/abimunoz/sketches/Sys4CqYq7)
    * Wenjing -- [Blog Post](https://jingdezign.wordpress.com/2018/10/09/wk5-countless-bugs/), [Sketch](https://editor.p5js.org/Wenjingliu/sketches/BkDo2gqcQ)
    * Helen -- [Blog Post](http://helentang.hosting.nyu.edu/uncategorized/week-05-icm/), [Sketch](https://editor.p5js.org/Wenjingliu/sketches/BkDo2gqcQ)
 
