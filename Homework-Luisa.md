@@ -35,6 +35,7 @@ Creative Applications:
       * Lydia Jessup
       * Eva Philips
       * Emily Lin
+      * Winnie Yoe
 
    * Next Next Week:
       * Anna Gudnason
