@@ -36,6 +36,7 @@ Creative Applications:
       * Eva Philips
       * Emily Lin
       * Winnie Yoe
+      * Marcela Mancino
 
    * Next Next Week:
       * Anna Gudnason
