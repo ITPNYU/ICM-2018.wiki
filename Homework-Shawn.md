@@ -13,6 +13,12 @@ A big part of learning at ITP is learning from each other. So share your work an
 2. Contribute a question.
 3. Post documentation in the form of a blog post.  Ideally something visual, some written thoughts, and code.  If you are struggling with your sketch and can't get things to work, you should feel free to put your energy into writing about what didn't work (and vent any frustrations!).
 
+## Week 10
+#### Examples from Class
+   * [Speaking Image Classifier](https://editor.p5js.org/shawn/sketches/rkaxrKxTX)
+   * [Speaking Speech](https://editor.p5js.org/shawn/sketches/HkNB6hgpm)
+
+
 ## Week 9
 #### Examples from Class
    * [Color Tracking](https://editor.p5js.org/shawn/sketches/BkwJ6vP2m)
