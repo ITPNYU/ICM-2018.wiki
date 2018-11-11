@@ -37,6 +37,7 @@ Creative Applications:
       * Emily Lin
       * Winnie Yoe
       * Marcela Mancino
+      * Hannah Tardie
 
    * Next Next Week:
       * Anna Gudnason
