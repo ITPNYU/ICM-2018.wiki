@@ -43,6 +43,7 @@ Creative Applications:
    * Next Next Week:
       * Anna Gudnason
       * Joy Antwi
+      * Lillian Ritchie
 
 
 ## Week 8
