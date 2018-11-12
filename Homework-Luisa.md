@@ -38,6 +38,7 @@ Creative Applications:
       * Winnie Yoe
       * Marcela Mancino
       * Hannah Tardie
+      * Carol Jingjie Chen
 
    * Next Next Week:
       * Anna Gudnason
