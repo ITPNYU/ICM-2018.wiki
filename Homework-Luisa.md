@@ -39,6 +39,7 @@ Creative Applications:
       * Marcela Mancino
       * Hannah Tardie
       * Carol Jingjie Chen
+      * Sid Chou
 
    * Next Next Week:
       * Anna Gudnason
