@@ -50,7 +50,7 @@ A big part of learning at ITP is learning from each other. So share your work an
       * [Bora](https://github.com/aydintugbora/itp_icm_blog/wiki/Final-Project-Idea-2:-Interactive-Phyllotaxis-Drawing-Sketch-(ongoing))
       * [Jenny](https://www.jenny-lin.com/blog-1/collective-emotions-live-data-visualization)
       * [Nianqi](https://wp.nyu.edu/nianqi/2018/11/10/final-project-proposal-space-for-news/)
-      * Your name here
+      * [Clareese] (https://clareesehillnyuitp.tumblr.com/)
       * Your name here
       * Your name here
 
@@ -580,5 +580,4 @@ Create a sketch that includes (all of these):
 
 ***
 ***
-
 
