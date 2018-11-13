@@ -47,6 +47,7 @@ Creative Applications:
       * Topher Blair
       * Carol Jingjie Chen
       * Dana Elkis
+      * Ada Jiang
 
 
 
