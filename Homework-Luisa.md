@@ -45,6 +45,8 @@ Creative Applications:
       * Anna Gudnason
       * Joy Antwi
       * Lillian Ritchie
+      * Topher Blair
+
 
 
 ## Week 8
