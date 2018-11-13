@@ -45,7 +45,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 
    * Next Next Week:
       * Noah Pivnick
-      * [Abi](https://abimunozr.tumblr.com/post/179834374447/week-10-collect-source-material-drawings)
+      * [Abi1](https://abimunozr.tumblr.com/post/179834374447/icm-week-10-robot-animate-source-material-a) + [Abi2](https://abimunozr.tumblr.com/post/180048743512/icm-week-11-p5js-sketch)
       * SU HE
       * Bora
       * Jenny
