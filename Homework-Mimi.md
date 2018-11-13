@@ -46,7 +46,7 @@ A big part of learning at ITP is learning from each other. So share your work an
    * Next Next Week:
       * [Noah Pivnick](https://docs.google.com/presentation/d/1ULXiEYmA9tcI2TzPHP9jcHfSYsnuIXZ4OPa6pKkGTZQ/edit?usp=sharing)
       * [Abi1](https://abimunozr.tumblr.com/post/179834374447/icm-week-10-robot-animate-source-material-a) + [Abi2](https://abimunozr.tumblr.com/post/180048743512/icm-week-11-p5js-sketch)
-      * SU HE
+      * SU HE(https://medium.com/@sh5304/icm-final-concept-9954883595e0))
       * [Bora](https://github.com/aydintugbora/itp_icm_blog/wiki/Final-Project-Idea-2:-Interactive-Phyllotaxis-Drawing-Sketch-(ongoing))
       * [Jenny](https://www.jenny-lin.com/blog-1/collective-emotions-live-data-visualization)
       * [Nianqi](https://wp.nyu.edu/nianqi/2018/11/10/final-project-proposal-space-for-news/)
