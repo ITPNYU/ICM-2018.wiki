@@ -48,7 +48,7 @@ A big part of learning at ITP is learning from each other. So share your work an
       * [Abi1](https://abimunozr.tumblr.com/post/179834374447/icm-week-10-robot-animate-source-material-a) + [Abi2](https://abimunozr.tumblr.com/post/180048743512/icm-week-11-p5js-sketch)
       * SU HE
       * Bora
-      * Jenny
+      * [Jenny] (https://www.jenny-lin.com/blog-1/collective-emotions-live-data-visualization)
       * Your name here
       * Your name here
       * Your name here
