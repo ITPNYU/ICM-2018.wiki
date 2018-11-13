@@ -49,7 +49,7 @@ A big part of learning at ITP is learning from each other. So share your work an
       * SU HE
       * Bora
       * [Jenny](https://www.jenny-lin.com/blog-1/collective-emotions-live-data-visualization)
-      * Your name here
+      * Nianqi(https://wp.nyu.edu/nianqi/2018/11/10/final-project-proposal-space-for-news/)
       * Your name here
       * Your name here
       * Your name here
