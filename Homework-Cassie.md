@@ -368,6 +368,12 @@ function draw() {
       - If YouTube bothers you, ask Daniel Shiffman for a link to videos on Google Drive.
    - If you prefer books, Chapters 1-3 of [Getting Started with p5.js](http://amzn.to/2ckixCW) cover the same material. Log into the NYU network [to read it for free](https://ebookcentral.proquest.com/lib/nyulibrary-ebooks/detail.action?docID=4333728).
 ***
-## Week 11
+## Week 12
 * RESOURCES FROM CLASS
-    - TBA
+    - [Awesome Creative Coding](https://github.com/terkelg/awesome-creative-coding)
+    - [JavaScript Ecosystem Overview](https://medium.com/@Imaginary_Cloud/javascript-ecosystem-overview-2018-fa9f776ddf74), the audience here is assumed to be a professional web developer and includes a ton of stuff we haven't touched upon
+    - [WebAPIs](https://developer.mozilla.org/en-US/docs/Web/API)
+* WebGL
+    - [Material vs Texture](https://stackoverflow.com/questions/4262503/whats-the-difference-between-material-and-texture)
+    - [TurboSquid](https://www.turbosquid.com/)
+    - [Frustum](https://en.wikipedia.org/wiki/Viewing_frustum)
