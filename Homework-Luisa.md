@@ -38,7 +38,6 @@ Creative Applications:
       * Winnie Yoe
       * Marcela Mancino
       * Hannah Tardie
-      * Carol Jingjie Chen
       * Sid Chou
 
    * Next Next Week:
@@ -46,6 +45,7 @@ Creative Applications:
       * Joy Antwi
       * Lillian Ritchie
       * Topher Blair
+      * Carol Jingjie Chen
 
 
 
