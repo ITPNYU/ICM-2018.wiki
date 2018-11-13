@@ -36,7 +36,7 @@ Creative Applications:
       * Eva Philips
       * Emily Lin
       * Winnie Yoe
-      * Marcela Mancino
+      * Marcela Mancino[https://docs.google.com/presentation/d/1eHOHUNJ_1QpbCHGzBK3npcoTQFiGxpNJ7Tm9VEGfWY0/edit?usp=sharing]
       * Hannah Tardie
       * Sid Chou
 
