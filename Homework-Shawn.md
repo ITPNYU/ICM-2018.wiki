@@ -48,11 +48,11 @@ A big part of learning at ITP is learning from each other. So share your work an
 
    * Next Next Week:
       * Manu [Blog] (https://wp.nyu.edu/manu/2018/11/14/final-concept-icm-pcomp/)
-      * Yuguang (YG) Zhang
+      * Bilal Sehgol bit.ly/twitter-arcade
       * Jasper Wang [Blog] (https://medium.com/rui-wang/phubbing-96e2f037e3ff)
       * Ellie / SJ (https://www.s-j-zhang.com/islands-of-sound)
       * Casey —— [Blog](https://wp.nyu.edu/cconch/2018/11/14/icm-final-project-proposal/)
-      * Your name here
+      * YugaungYG
       * Your name here
       * Your name here
 
