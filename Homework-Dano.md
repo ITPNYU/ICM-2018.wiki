@@ -45,7 +45,7 @@ A big part of learning at ITP is learning from each other. So share your work an
       * MaryAnn Talavera
       * Hunter Thompson
       * Joseph Baker
-      * Tushar Goyal [presentation(https://docs.google.com/presentation/d/1Vc45GTcuvhK4fIZCGRyUeK4RYfmnWXUzd5m6Sk8WDuw/edit?usp=sharing)
+      * Tushar Goyal [presentation](https://docs.google.com/presentation/d/1Vc45GTcuvhK4fIZCGRyUeK4RYfmnWXUzd5m6Sk8WDuw/edit?usp=sharing)
       * Yuanyuan Wang
       * Tanic
       * Jacky Chen
