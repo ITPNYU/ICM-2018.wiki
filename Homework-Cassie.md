@@ -13,6 +13,18 @@ Assignments are due _before class_ each week. Even if you don't think it's finis
 
 [Homework Responses](https://docs.google.com/spreadsheets/d/1-_vrmrtfE49JQFXoiYOEa2F-0zz_J8Z53fKfYICuW3M/edit?usp=sharing)
 ***
+## Week 12
+* RESOURCES FROM CLASS
+    - [Awesome Creative Coding](https://github.com/terkelg/awesome-creative-coding)
+    - [JavaScript Ecosystem Overview](https://medium.com/@Imaginary_Cloud/javascript-ecosystem-overview-2018-fa9f776ddf74), the audience here is assumed to be a professional web developer and includes a ton of stuff we haven't touched upon
+    - [WebAPIs](https://developer.mozilla.org/en-US/docs/Web/API)
+* WebGL
+    - [Webcam on 3D Objects](https://editor.p5js.org/cassie/sketches/H1QZ1RtTm)
+    - [Material vs Texture](https://stackoverflow.com/questions/4262503/whats-the-difference-between-material-and-texture)
+    - [TurboSquid](https://www.turbosquid.com/)
+    - [Frustum](https://en.wikipedia.org/wiki/Viewing_frustum)
+    - [Teapot obj](https://www.dropbox.com/s/h9xoj3bxwtid97p/teapot.obj?dl=0)
+***
 ## Week 9
 #### Resources from Class
    * [Enhance.computer](https://www.enhance.computer/)
@@ -367,14 +379,3 @@ function draw() {
    - *Watch before homework:* [Videos 1 - 7](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA) | *Watch after homework:* [Videos 2.1 - 2.3](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA) 
       - If YouTube bothers you, ask Daniel Shiffman for a link to videos on Google Drive.
    - If you prefer books, Chapters 1-3 of [Getting Started with p5.js](http://amzn.to/2ckixCW) cover the same material. Log into the NYU network [to read it for free](https://ebookcentral.proquest.com/lib/nyulibrary-ebooks/detail.action?docID=4333728).
-***
-## Week 12
-* RESOURCES FROM CLASS
-    - [Awesome Creative Coding](https://github.com/terkelg/awesome-creative-coding)
-    - [JavaScript Ecosystem Overview](https://medium.com/@Imaginary_Cloud/javascript-ecosystem-overview-2018-fa9f776ddf74), the audience here is assumed to be a professional web developer and includes a ton of stuff we haven't touched upon
-    - [WebAPIs](https://developer.mozilla.org/en-US/docs/Web/API)
-* WebGL
-    - [Material vs Texture](https://stackoverflow.com/questions/4262503/whats-the-difference-between-material-and-texture)
-    - [TurboSquid](https://www.turbosquid.com/)
-    - [Frustum](https://en.wikipedia.org/wiki/Viewing_frustum)
-    - [Teapot obj](https://www.dropbox.com/s/h9xoj3bxwtid97p/teapot.obj?dl=0)
