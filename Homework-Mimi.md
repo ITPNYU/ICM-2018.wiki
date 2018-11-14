@@ -49,7 +49,7 @@ Use paper, glue, sound, play-doh to quickly mock-up things that would take too l
    * Next Week:
       * [Ashley](https://ashleyjanelewis.com/2018/11/07/icm-final-choose-your-own-adventure/) 
       * [Morgan](https://www.morganmueller.com/itp-blog/2018/11/5/computational-media-project-proposals)
-      * Maya
+      * [Maya](https://www.mayapruitt.com/icm/2018/11/14/final-project-proposal)
       * [Nun](https://hellonun.blog/2018/11/06/275/)
       * [Olivia](https://oliviakung.com/blog/icm9)
       * [Wenjing](https://jingdezign.wordpress.com/2018/11/06/icm-final-project-idea/)
