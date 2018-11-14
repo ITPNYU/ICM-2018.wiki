@@ -377,3 +377,4 @@ function draw() {
     - [Material vs Texture](https://stackoverflow.com/questions/4262503/whats-the-difference-between-material-and-texture)
     - [TurboSquid](https://www.turbosquid.com/)
     - [Frustum](https://en.wikipedia.org/wiki/Viewing_frustum)
+    - [Teapot obj](https://www.dropbox.com/s/h9xoj3bxwtid97p/teapot.obj?dl=0)
