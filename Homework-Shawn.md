@@ -49,7 +49,7 @@ A big part of learning at ITP is learning from each other. So share your work an
    * Next Next Week:
       * Manu
       * Yuguang (YG) Zhang
-      * Jasper Wang
+      * Jasper Wang [Blog] (https://medium.com/rui-wang/phubbing-96e2f037e3ff)
       * Ellie / SJ
       * Casey —— [Blog](https://wp.nyu.edu/cconch/2018/11/14/icm-final-project-proposal/)
       * Your name here
