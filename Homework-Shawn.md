@@ -51,7 +51,7 @@ A big part of learning at ITP is learning from each other. So share your work an
       * Yuguang (YG) Zhang
       * Jasper Wang
       * Ellie / SJ
-      * Casey —— [Blog] (https://wp.nyu.edu/cconch/2018/11/14/icm-final-project-proposal/)
+      * Casey —— [Blog](https://wp.nyu.edu/cconch/2018/11/14/icm-final-project-proposal/)
       * Your name here
       * Your name here
       * Your name here
