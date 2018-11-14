@@ -7,9 +7,11 @@ A big part of learning at ITP is learning from each other. So share your work an
 
 ## Week 12
 #### Resources from Class
+   * [Atom Editor](https://atom.io/)
    * [Set-up Git](https://help.github.com/articles/set-up-git/)
    * [Adding repository to Github](https://help.github.com/articles/adding-an-existing-project-to-github-using-the-command-line/)
-   * [How machines learn](https://www.youtube.com/watch?v=IHZwWFHWa-w)
+   * ML Videos: [But, what IS a Neural Network?](https://www.youtube.com/watch?v=aircAruvnKk&t=421s) | 
+[How machines learn](https://www.youtube.com/watch?v=IHZwWFHWa-w)
 
 ## Week 11
 #### Resources from Class
