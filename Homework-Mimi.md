@@ -13,6 +13,12 @@ A big part of learning at ITP is learning from each other. So share your work an
    * ML Videos: [But, what IS a Neural Network?](https://www.youtube.com/watch?v=aircAruvnKk&t=421s) | 
 [How machines learn](https://www.youtube.com/watch?v=IHZwWFHWa-w)
 
+#### Prepare a prototype of your project to user-test in class next week.
+   * Show as much as possible. You won't be allowed to "explain" your concept during the user test.
+   * What questions do you have about your project? Build your prototypes so you can answer those questions by observing how users respond to your prototype.
+   * Working code is always good. But prioritize getting across your concept.
+Use paper, glue, sound, play-doh to quickly mock-up things that would take too long in code.
+
 ## Week 11
 #### Resources from Class
    * [Image Classifier](https://editor.p5js.org/mimi/sketches/HyayVqV2m)
