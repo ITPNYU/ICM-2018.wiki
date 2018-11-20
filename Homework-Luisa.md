@@ -45,7 +45,7 @@ Creative Applications:
       * Joy Antwi
       * Lillian Ritchie
       * Topher Blair
-      * Carol Jingjie Chen
+      * [Carol Jingjie Chen](https://docs.google.com/presentation/d/1EVzIkFbq6VNTtskWmgHXd-SpbtvGQPy_posrpHg1M7E/edit#slide=id.g47f19c6423_0_30)
       * Dana Elkis
       * Ada Jiang
 
