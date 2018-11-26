@@ -7,15 +7,11 @@ A big part of learning at ITP is learning from each other. So share your work an
 
 ## User testing, Part I
 To see which project you are going to be testing at each time slot, check this table. For example, Anna is going to test Lydia's project at 9am, Eva's at 9:10, and so on. 
-| **Testers**            | **9:00**        | **9:10**        | **9:20**        | **9:30**        | **9:40**        | **9:50**        | **10:00**       |
-| ---------------------- | --------------- | --------------- | --------------- | --------------- | --------------- | --------------- | --------------- |
-| **Anna Gudnason**      | Lydia Jessup    | Eva Philips     | Emily Lin       | Winnie Yoe      | Marcela Mancino | Hannah Tardie   | Sid Chou        |
-| **Joy Antwi**          | Sid Chou        | Lydia Jessup    | Eva Philips     | Emily Lin       | Winnie Yoe      | Marcela Mancino | Hannah Tardie   |
-| **Lillian Ritchie**    | Hannah Tardie   | Sid Chou        | Lydia Jessup    | Eva Philips     | Emily Lin       | Winnie Yoe      | Marcela Mancino |
-| **Topher Blair**       | Marcela Mancino | Hannah Tardie   | Sid Chou        | Lydia Jessup    | Eva Philips     | Emily Lin       | Winnie Yoe      |
-| **Carol Jingjie Chen** | Winnie Yoe      | Marcela Mancino | Hannah Tardie   | Sid Chou        | Lydia Jessup    | Eva Philips     | Emily Lin       |
-| **Dana Elkis**         | Emily Lin       | Winnie Yoe      | Marcela Mancino | Hannah Tardie   | Sid Chou        | Lydia Jessup    | Eva Philips     |
-| **Ada Jiang**          | Eva Philips     | Emily Lin       | Winnie Yoe      | Marcela Mancino | Hannah Tardie   | Sid Chou        | Lydia Jessup    |
+| Tables        | Are           | Cool  |
+| ------------- |:-------------:| -----:|
+| col 3 is      | right-aligned | $1600 |
+| col 2 is      | centered      |   $12 |
+| zebra stripes | are neat      |    $1 |
 
 ## Week 9
 #### Resources from Class
