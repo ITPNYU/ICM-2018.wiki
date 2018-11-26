@@ -7,21 +7,21 @@ A big part of learning at ITP is learning from each other. So share your work an
 
 ## User testing, Part I
 - Group testing their projects:
-      - Lydia Jessup
-      - Eva Philips
-      - Emily Lin
-      - Winnie Yoe
-      - Marcela Mancino
-      - Hannah Tardie
-      - Sid Chou 
+    - Lydia Jessup
+    - Eva Philips
+    - Emily Lin
+    - Winnie Yoe
+    - Marcela Mancino
+    - Hannah Tardie
+    - Sid Chou 
 - Testers: 
-      - Anna Gudnason
-      - Joy Antwi
-      - Lillian Ritchie
-      - Topher Blair
-      - Carol Jingjie Chen
-      - Dana Elkis
-      - Ada Jiang
+    - Anna Gudnason
+    - Joy Antwi
+    - Lillian Ritchie
+    - Topher Blair
+    - Carol Jingjie Chen
+    - Dana Elkis
+    - Ada Jiang
 
 ## Week 9
 #### Resources from Class
