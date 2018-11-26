@@ -24,6 +24,11 @@ Assignments are due _before class_ each week. Even if you don't think it's finis
     - [TurboSquid](https://www.turbosquid.com/)
     - [Frustum](https://en.wikipedia.org/wiki/Viewing_frustum)
     - [Teapot obj](https://www.dropbox.com/s/h9xoj3bxwtid97p/teapot.obj?dl=0)
+* #### Prepare a prototype of your project to user-test in class next week.
+   * Show as much as possible. You won't be allowed to "explain" your concept during the user test.
+   * What questions do you have about your project? Build your prototypes so you can answer those questions by observing how users respond to your prototype.
+   * Working code is always good. But prioritize getting across your concept.
+Use paper, glue, sound, play-doh to quickly mock-up things that would take too long in code.
 ***
 ## Week 9
 #### Resources from Class
