@@ -6,22 +6,22 @@ A big part of learning at ITP is learning from each other. So share your work an
 3. Post documentation in the form of a blog post.  Ideally something visual, some written thoughts, and code.  If you are struggling with your sketch and can't get things to work, you should feel free to put your energy into writing about what didn't work (and vent any frustrations!).
 
 ## User testing, Part I
-* Group testing their projects:
-      * Lydia Jessup
-      * Eva Philips
-      * Emily Lin
-      * Winnie Yoe
-      * Marcela Mancino
-      * Hannah Tardie
-      * Sid Chou 
-* Testers: 
-      * Anna Gudnason
-      * Joy Antwi
-      * Lillian Ritchie
-      * Topher Blair
-      * Carol Jingjie Chen
-      * Dana Elkis
-      * Ada Jiang
+- Group testing their projects:
+      - Lydia Jessup
+      - Eva Philips
+      - Emily Lin
+      - Winnie Yoe
+      - Marcela Mancino
+      - Hannah Tardie
+      - Sid Chou 
+- Testers: 
+      - Anna Gudnason
+      - Joy Antwi
+      - Lillian Ritchie
+      - Topher Blair
+      - Carol Jingjie Chen
+      - Dana Elkis
+      - Ada Jiang
 
 ## Week 9
 #### Resources from Class
