@@ -34,14 +34,11 @@ It's up to you to design your "user testing".  It can mean something different f
 
 If you are not sure how to design your testing, e-mail me or come and see me and we'll discuss.
 
-### Group A Presenters: 9:00 - 10:00
+### Group A Presenters: 9:05 - 10:05
 Yves, Madison, Jaekook, Cara, Xiaotong, Sachiko, Arnab
 
-### Group B Presenters: 10:15 - 11:15
+### Group B Presenters: 10:20 - 11:20
 Aaron, Son, Patil, Chenhe, Shuju, Rachel, Fenfen
-
-### 11:15 - 11:30
-* Course evaluations
 
 ## Week 12
 * RESOURCES FROM CLASS
