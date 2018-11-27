@@ -13,6 +13,35 @@ Assignments are due _before class_ each week. Even if you don't think it's finis
 
 [Homework Responses](https://docs.google.com/spreadsheets/d/1-_vrmrtfE49JQFXoiYOEa2F-0zz_J8Z53fKfYICuW3M/edit?usp=sharing)
 ***
+## Final Project Documentation
+* Final project presentations are **Wednesday, December 5th**. In class presentations will be approximately 7 minutes each, I will be strict about the time.
+* Please post your final project documentation to a web page (blog post is fine) and submit through the above homework form. This is due **Friday, December 14** (at midnight).
+* It's up to you to figure out how to best document your project, here are some loose guidelines if you aren't sure what to include.
+    * Title
+    * Brief written description
+    * Visual Documentation: sketch running online, images, video, etc.
+    * References: links to related projects, code samples, etc.
+    * Source code (please cite your sources in the code comments)
+
+### Presentation Schedule
+
+## User Testing Week
+
+The testing will follow a speed "round robin" format. The class will be divided into two groups and we'll do two rounds. For each round half the students will set up on a laptop in the class room and the other half will "view" or "interact with" or "listen to" your project for ~5-7 minutes. We'll rotate so that all "testers" will try each project and provide feedback.
+
+It's up to you to design your "user testing".  It can mean something different for each project. For a game, it's pretty obvious what to do.  For a physical installation or performance or sound piece, this will be more difficult. The "rule" that we will try to adhere to is no explaining of the project until after the user has viewed/interacted.
+
+If you are not sure how to design your testing, e-mail me or come and see me and we'll discuss.
+
+### Group A Presenters: 9:00 - 10:00
+Yves, Madison, Jaekook, Cara, Xiaotong, Sachiko, Arnab
+
+### Group B Presenters: 10:15 - 11:15
+Aaron, Son, Patil, Chenhe, Shuju, Rachel, Fenfen
+
+### 11:15 - 11:30
+* Course evaluations
+
 ## Week 12
 * RESOURCES FROM CLASS
     - [Awesome Creative Coding](https://github.com/terkelg/awesome-creative-coding)
