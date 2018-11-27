@@ -24,6 +24,7 @@ Assignments are due _before class_ each week. Even if you don't think it's finis
     * Source code (please cite your sources in the code comments)
 
 ### Presentation Schedule
+TBD
 
 ## User Testing Week
 
