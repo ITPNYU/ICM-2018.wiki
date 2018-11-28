@@ -16,6 +16,20 @@ A big part of learning at ITP is learning from each other. So share your work an
 
 ## [Randomizer](http://shiffman.github.io/randomizer/)
 
+## Week 12
+#### Resources from Class
+   * [Atom Editor](https://atom.io/)
+   * [Set-up Git](https://help.github.com/articles/set-up-git/)
+   * [Adding repository to Github](https://help.github.com/articles/adding-an-existing-project-to-github-using-the-command-line/)
+   * ML Videos: [But, what IS a Neural Network?](https://www.youtube.com/watch?v=aircAruvnKk&t=421s) | 
+[How machines learn](https://www.youtube.com/watch?v=IHZwWFHWa-w)
+
+#### Prepare a prototype of your project to user-test in class next week.
+   * Show as much as possible. You won't be allowed to "explain" your concept during the user test.
+   * What questions do you have about your project? Build your prototypes so you can answer those questions by observing how users respond to your prototype.
+   * Working code is always good. But prioritize getting across your concept.
+Use paper, glue, sound, play-doh to quickly mock-up things that would take too long in code.
+
 ## Week 10  Wed Nov 7
 #### Resources from Class
    * [Dog Dropper](https://editor.p5js.org/dano/sketches/H1IUhcv2X)
