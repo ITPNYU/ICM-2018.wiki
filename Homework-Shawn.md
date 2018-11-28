@@ -20,10 +20,10 @@ The testing will follow a speed "round robin" format. The class will be divided 
 It's up to you to design your "user testing".  It can mean something different for each project. The "rule" that we will try to adhere to is no explaining of the project until after the user has viewed/interacted.
 
 ### Group A Presenters: 12:15 - 1:20
-
+Manu, Julia, Jasper, Veronica, YG, Suzanne, Khensu-Ra
 
 ### Group B Presenters: 1:35 - 2:40
-
+Antonio, Dylan, Gilad, Ellie/SJ, Casey, Shiyu, Bilal
 
 ## Week 12
 #### Examples from Class
