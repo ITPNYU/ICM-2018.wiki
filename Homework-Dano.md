@@ -32,7 +32,7 @@ Source code (please cite your sources in the code comments)
 * Joseph Baker 
 * MaryAnn Talavera
 * Jacky Chen 
-* Stefan Skripak [
+* Stefan Skripak 
 * Tanic Nakpresha 
 * Tianyi Xie 
 * Tsimafei Lobiak 
