@@ -17,8 +17,8 @@ A big part of learning at ITP is learning from each other. So share your work an
 ## [Randomizer](http://shiffman.github.io/randomizer/)
 
 ## Week 14 Final Presentations
-Final project presentations are Wednesday, December 5th. In class presentations will be approximately 7 minutes each, I will be strict about the time.
-Please post your final project documentation to a web page (blog post is fine) and submit through the above homework form. This is due Friday, December 14 (at midnight).
+Final project presentations are Wednesday, December 5th. In class presentations will be approximately 8 minutes each.
+Please post your final project documentation to a web page (blog post is fine) and put the link below on this blog. This is due Friday, December 14 (at midnight).
 It's up to you to figure out how to best document your project, here are some loose guidelines if you aren't sure what to include.
 Title
 Brief written description
