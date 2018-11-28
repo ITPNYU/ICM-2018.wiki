@@ -16,6 +16,10 @@ A big part of learning at ITP is learning from each other. So share your work an
 
 ## [Randomizer](http://shiffman.github.io/randomizer/)
 
+## Week 14 Final Presentations
+
+## Week 13  -- One on One User Testing
+
 ## Week 12
 #### Resources from Class
    * [Atom Editor](https://atom.io/)
@@ -29,6 +33,12 @@ A big part of learning at ITP is learning from each other. So share your work an
    * What questions do you have about your project? Build your prototypes so you can answer those questions by observing how users respond to your prototype.
    * Working code is always good. But prioritize getting across your concept.
 Use paper, glue, sound, play-doh to quickly mock-up things that would take too long in code.
+
+
+
+## Week 11
+#### Present Projects
+#### Using Atom
 
 ## Week 10  Wed Nov 7
 #### Resources from Class
