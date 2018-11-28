@@ -13,6 +13,18 @@ A big part of learning at ITP is learning from each other. So share your work an
 2. Contribute a question.
 3. Post documentation in the form of a blog post.  Ideally something visual, some written thoughts, and code.  If you are struggling with your sketch and can't get things to work, you should feel free to put your energy into writing about what didn't work (and vent any frustrations!).
 
+## User Testing Week
+
+The testing will follow a speed "round robin" format. The class will be divided into two groups and we'll do two rounds. For each round half the students will set up on a laptop in the class room and the other half will "view" or "interact with" or "listen to" your project for ~5-7 minutes. We'll rotate so that all "testers" will try each project and provide feedback.
+
+It's up to you to design your "user testing".  It can mean something different for each project. The "rule" that we will try to adhere to is no explaining of the project until after the user has viewed/interacted.
+
+### Group A Presenters: 12:15 - 1:20
+
+
+### Group B Presenters: 1:35 - 2:40
+
+
 ## Week 12
 #### Examples from Class
    * [Switching State](https://editor.p5js.org/shawn/sketches/S1lHKQx5aQ)
