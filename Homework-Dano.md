@@ -41,7 +41,7 @@ Source code (please cite your sources in the code comments)
 * Elvin Xingyu Ou 
 * Yuanyuan Wang 
 
-## Week 13  -- One on One User Testing
+## Week 13 November 28 -- One on One User Testing
 
 ## Week 12
 #### Resources from Class
