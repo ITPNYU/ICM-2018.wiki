@@ -17,6 +17,20 @@ A big part of learning at ITP is learning from each other. So share your work an
 ## [Randomizer](http://shiffman.github.io/randomizer/)
 
 ## Week 14 Final Presentations
+* NAME -- [my blog](http://blank), [my sketch](http://alpha.editor.p5js.org/projects/Hywk0Ews)
+* Alizarin Waissberg 
+* Daniel Sendas 
+* Joseph Baker 
+* MaryAnn Talavera
+* Jacky Chen 
+* Stefan Skripak [
+* Tanic Nakpresha 
+* Tianyi Xie 
+* Tsimafei Lobiak 
+* Tushar Goyal 
+* Billy Bennett 
+* Elvin Xingyu Ou 
+* Yuanyuan Wang 
 
 ## Week 13  -- One on One User Testing
 
