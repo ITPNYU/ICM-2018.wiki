@@ -50,7 +50,7 @@ Creative Applications:
 
 #### Sign-up to present:
    * Next Week:
-      * Lydia Jessup
+      * [Lydia Jessup] (https://lydiapjessup.tumblr.com/post/180299704300/icm-week-9-10-final-project-proposal-and-update)
       * Eva Philips
       * Emily Lin
       * Winnie Yoe
