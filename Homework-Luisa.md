@@ -7,7 +7,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 
 ## User testing, Part I
 - Group testing their projects:
-    - Lydia Jessup
+    - Lydia Jessup - [Preparation](https://lydiapjessup.tumblr.com/post/180608084875/icm-week-11-final-design-and-coding) and [reflections](https://lydiapjessup.tumblr.com/post/180609474705/icm-week-12-playtesting)
     - Eva Philips
     - Emily Lin
     - Winnie Yoe
