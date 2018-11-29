@@ -452,9 +452,9 @@ Notes TK.
 
 ## Final Project Documentation
 
-* Final project presentations are date TK. In class presentations will be approximately 7 minutes each, I will be strict about the time.
-* Please post your final project documentation to a web page (blog post is fine) and link next to your name below. This is due date TK.
-* It's up to you to figure out how to best document your project, here are some loose guidelines if you aren't sure what to include.
+* Final project presentations are December 6th, 2018. In class presentations will be approximately 7 minutes each, I will be strict about the time.
+* Please post your final project documentation to your blog and turn it in using the homework submission form. This is due December 13th, 2018. (But sooner is better!)
+* It's up to you to figure out how to best document your project, here are some guidelines if you aren't sure what to include.
     * Title
     * Brief written description
     * Visual Documentation: sketch running online, images, video, etc.
