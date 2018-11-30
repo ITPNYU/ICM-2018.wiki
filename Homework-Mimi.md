@@ -7,7 +7,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 
 ## Week 14 Final Presentations
    * If your piece is intended to be interactive, someone else will demo your project
-   * Prepare 3 open-ended questions. e.g. What's clear? What's confusing? (As opposed to yes-no questions like: Was that confusing?)
+   * Prepare 3 open-ended questions. e.g. What's clear? What's confusing? How does that make you feel? (As opposed to yes-no questions like: Was that confusing?)
 
 ### Please post your blog post and link to code.
    * Abi
