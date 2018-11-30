@@ -5,6 +5,28 @@ A big part of learning at ITP is learning from each other. So share your work an
 2. Contribute a question.
 3. Post documentation in the form of a blog post.  Ideally something visual, some written thoughts, and code.  If you are struggling with your sketch and can't get things to work, you should feel free to put your energy into writing about what didn't work (and vent any frustrations!).
 
+## Week 14 Final Presentations
+   * If your piece is intended to be interactive, someone else will demo your project
+   * Prepare 3 open-ended questions. e.g. What's clear? What's confusing? (As opposed to yes-no questions like: Was that confusing?)
+
+### Please post your blog post and link to code.
+   * Abi
+   * Clareese
+   * Chenyu
+   * Wenjing
+   * Morgan
+   * Su + Helen
+   * Noah
+   * Nun
+   * Jenny
+   * Zhe
+   * Nianqi
+   * Bora
+   * Yunze
+   * Ashley
+   * Morgan
+   * Olivia
+
 ## Week 12
 #### Resources from Class
    * [Atom Editor](https://atom.io/)
