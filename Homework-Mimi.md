@@ -25,7 +25,7 @@ A big part of learning at ITP is learning from each other. So share your work an
    * Yunze [final project](http://wp.nyu.edu/yunze/2018/12/04/icm-final/)
    * Ashley
    * Morgan
-   * Olivia
+   * Olivia [blog post](https://oliviakung.com/blog/icm12)
 
 ## Week 12
 #### Resources from Class
@@ -616,4 +616,3 @@ Create a sketch that includes (all of these):
 
 ***
 ***
-
