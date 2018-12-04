@@ -11,7 +11,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 
 ### Please post your blog post and link to code.
    * Abi
-   * Clareese
+   * Clareese [Final project](https://editor.p5js.org/cgh219@nyu.edu/sketches/HkN6jKQkE)
    * Chenyu
    * Wenjing
    * Morgan [Final Project](https://www.morganmueller.com/itp-blog/2018/12/3/icm-final-project-seasonal-location-data-across-nyc), [Github Repository](https://github.com/morganbm123/ICM-Final-Project)
