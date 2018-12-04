@@ -17,7 +17,7 @@ A big part of learning at ITP is learning from each other. So share your work an
    * Morgan [Final Project](https://www.morganmueller.com/itp-blog/2018/12/3/icm-final-project-seasonal-location-data-across-nyc), [Github Repository](https://github.com/morganbm123/ICM-Final-Project)
    * Su + Helen
    * Noah
-   * Nun [1](https://editor.p5js.org/nt1475@nyu.edu/sketches/SJ26mMm1N) [2](https://editor.p5js.org/nt1475@nyu.edu/sketches/H1jwXGm14) [3](https://editor.p5js.org/nt1475@nyu.edu/sketches/S1FmQzm1N) [4](https://editor.p5js.org/nt1475@nyu.edu/sketches/SygB7zXJE) [5](https://editor.p5js.org/nt1475@nyu.edu/sketches/SJUPGMQ1E) [6](https://editor.p5js.org/nt1475@nyu.edu/sketches/rkJOMzmyE)
+   * Nun [blog post](hellonun.blog/2018/12/04/sound-frankenstein-final/)[1](https://editor.p5js.org/nt1475@nyu.edu/sketches/SJ26mMm1N) [2](https://editor.p5js.org/nt1475@nyu.edu/sketches/H1jwXGm14) [3](https://editor.p5js.org/nt1475@nyu.edu/sketches/S1FmQzm1N) [4](https://editor.p5js.org/nt1475@nyu.edu/sketches/SygB7zXJE) [5](https://editor.p5js.org/nt1475@nyu.edu/sketches/SJUPGMQ1E) [6](https://editor.p5js.org/nt1475@nyu.edu/sketches/rkJOMzmyE)
    * Jenny
    * Zhe
    * Nianqi [sketch](https://editor.p5js.org/Nianqi0802/sketches/HyzYZRQ1V)
