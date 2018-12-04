@@ -25,7 +25,7 @@ A big part of learning at ITP is learning from each other. So share your work an
    * Yunze [final project](http://wp.nyu.edu/yunze/2018/12/04/icm-final/)
    * Ashley
    * Morgan
-   * Olivia [blog post](https://oliviakung.com/blog/icm12) [Github](https://github.com/okung2/ICM-Final-Project.git)
+   * Olivia [Blog Post](https://oliviakung.com/blog/icm12), [Github](https://github.com/okung2/ICM-Final-Project.git)
 
 ## Week 12
 #### Resources from Class
