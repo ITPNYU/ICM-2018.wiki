@@ -15,7 +15,7 @@ A big part of learning at ITP is learning from each other. So share your work an
    * Chenyu
    * Wenjing
    * Morgan [Final Project](https://www.morganmueller.com/itp-blog/2018/12/3/icm-final-project-seasonal-location-data-across-nyc), [Github Repository](https://github.com/morganbm123/ICM-Final-Project)
-   * Su + Helen
+   * Su + Helen [final project](https://docs.google.com/presentation/d/1k4jOuLYrqvQFom5yT9xi8tPsxyHj1DcP1-9NbsZAo7Q/edit#slide=id.g499ce373a5_0_118)
    * Noah
    * Nun blog post: [sound frankenstein](https://hellonun.blog/2018/12/04/sound-frankenstein-final/) sketches: [1](https://editor.p5js.org/nt1475@nyu.edu/sketches/SJ26mMm1N) [2](https://editor.p5js.org/nt1475@nyu.edu/sketches/H1jwXGm14) [3](https://editor.p5js.org/nt1475@nyu.edu/sketches/S1FmQzm1N) [4](https://editor.p5js.org/nt1475@nyu.edu/sketches/SygB7zXJE) [5](https://editor.p5js.org/nt1475@nyu.edu/sketches/SJUPGMQ1E) [6](https://editor.p5js.org/nt1475@nyu.edu/sketches/rkJOMzmyE)
    * Jenny
