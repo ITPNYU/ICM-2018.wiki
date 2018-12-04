@@ -21,7 +21,7 @@ A big part of learning at ITP is learning from each other. So share your work an
    * Jenny
    * Zhe
    * Nianqi
-   * Bora [Growth Simulator](https://editor.p5js.org/bora.aydintug@gmail.com/full/Bk9ToYX14)
+   * Bora [final project](https://editor.p5js.org/bora.aydintug@gmail.com/full/Bk9ToYX14)
    * Yunze
    * Ashley
    * Morgan
