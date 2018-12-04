@@ -20,7 +20,7 @@ A big part of learning at ITP is learning from each other. So share your work an
    * Nun [1](https://editor.p5js.org/nt1475@nyu.edu/sketches/SJ26mMm1N) [2](https://editor.p5js.org/nt1475@nyu.edu/sketches/H1jwXGm14) [3](https://editor.p5js.org/nt1475@nyu.edu/sketches/S1FmQzm1N) [4](https://editor.p5js.org/nt1475@nyu.edu/sketches/SygB7zXJE) [5](https://editor.p5js.org/nt1475@nyu.edu/sketches/SJUPGMQ1E) [6](https://editor.p5js.org/nt1475@nyu.edu/sketches/rkJOMzmyE)
    * Jenny
    * Zhe
-   * Nianqi
+   * Nianqi [sketch](https://editor.p5js.org/Nianqi0802/sketches/HyzYZRQ1V)
    * Bora [blog post](https://github.com/aydintugbora/itp_icm_blog/wiki/Final-Project---Growth-Simulator), [final project](https://editor.p5js.org/bora.aydintug@gmail.com/full/Bk9ToYX14)
    * Yunze [final project](http://wp.nyu.edu/yunze/2018/12/04/icm-final/)
    * Ashley
