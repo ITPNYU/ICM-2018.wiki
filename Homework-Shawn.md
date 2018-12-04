@@ -26,7 +26,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 ### Schedule and links
 * If you are presenting outside of the classroom, please indicate below.
 * Your Name - [Documentation](URL)
-* Your Name - [Documentation](URL) 
+* SJ & Ellie - [Documentation](https://www.s-j-zhang.com/islands-of-sound) 
 * Your Name - [Documentation](URL)
 * Your Name - [Documentation](URL)
 * Your Name - [Documentation](URL)
