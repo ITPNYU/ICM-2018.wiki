@@ -36,7 +36,7 @@ Source code (please cite your sources in the code comments)
 * Tanic Nakpresha 
 * Tianyi Xie 
 * Tsimafei Lobiak 
-* Tushar Goyal 
+* Tushar Goyal -- [Vo-5ynth](https://docs.google.com/presentation/d/1Vc45GTcuvhK4fIZCGRyUeK4RYfmnWXUzd5m6Sk8WDuw/edit?usp=sharing)
 * Billy Bennett 
 * Elvin Xingyu Ou 
 * Yuanyuan Wang
