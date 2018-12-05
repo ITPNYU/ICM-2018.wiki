@@ -39,7 +39,8 @@ Source code (please cite your sources in the code comments)
 * Tushar Goyal 
 * Billy Bennett 
 * Elvin Xingyu Ou 
-* Yuanyuan Wang 
+* Yuanyuan Wang
+* Hunter Thompson
 
 ## Week 13 November 28 -- One on One User Testing
 ####[DAIJ](http://www.twistedtextiles.com/2007/03/15/how-to-critique-artwork-like-a-pro/)
