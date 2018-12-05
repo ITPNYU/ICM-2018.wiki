@@ -27,7 +27,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * If you are presenting outside of the classroom, please indicate below.
 * Khensu-Ra Love El - [Documentation](URL)
 * SJ & Ellie - [Documentation](https://www.s-j-zhang.com/islands-of-sound) 
-* Your Name - [Documentation](URL)
+* Dylan - [Documentation](URL)
 * Your Name - [Documentation](URL)
 * Your Name - [Documentation](URL)
 * Your Name - [Documentation](URL)
