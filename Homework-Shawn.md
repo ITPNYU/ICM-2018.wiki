@@ -29,7 +29,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Antonio - [Documentation](URL)
 * SJ & Ellie - [Documentation](https://www.s-j-zhang.com/islands-of-sound) 
 * Dylan - [Documentation](https://docs.google.com/presentation/d/1bVyAvYzDZeGBPlrYYwAjCjsuTv93X5jp3KWBfsgikYg/edit?usp=sharing)
-* Jasper - [Documentation](URL)
+* Jasper - [Documentation](https://youtu.be/0bEL_MM0L3w)
 * Veronica - [Documentation](https://drive.google.com/file/d/1fk7xkOvYRrmwvkFjy9LmlPQyRdgP9n1v/view?usp=sharing)
 * Shiyu - [Documentation](URL)
 * BREAK
