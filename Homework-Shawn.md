@@ -33,7 +33,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Your Name - [Documentation](URL)
 * Your Name - [Documentation](URL)
 * BREAK
-* Your Name - [Documentation](URL)
+* YG - [Documentation](URL)
 * Your Name - [Documentation](URL)
 * Your Name - [Documentation](URL)
 * Your Name - [Documentation](URL)
