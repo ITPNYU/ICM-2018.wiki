@@ -38,7 +38,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Julia - [Documentation](URL)
 * Suzanne - [Documentation](https://drive.google.com/open?id=1owVT3md360YFTeUWOzTvnnXAaOTOiVHY)
 * Manu - [Documentation](https://wp.nyu.edu/manu/2018/12/05/bhangra-box/)
-* Your Name - [Documentation](URL)
+* Gilad - [Documentation](https://docs.google.com/presentation/d/1zwBfVCF2RgJCzx6Pyqt7FvHNbjCkMG1H0nB4Jcmd8NY/edit#slide=id.g46367eb573_0_8)
 * Your Name - [Documentation](URL)
 * Your Name - [Documentation](URL)
 
