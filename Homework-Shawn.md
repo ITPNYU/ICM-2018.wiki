@@ -30,7 +30,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Dylan - [Documentation](https://docs.google.com/presentation/d/1bVyAvYzDZeGBPlrYYwAjCjsuTv93X5jp3KWBfsgikYg/edit?usp=sharing)
 * Jasper - [Documentation](URL)
 * Veronica - [Documentation](https://drive.google.com/file/d/1fk7xkOvYRrmwvkFjy9LmlPQyRdgP9n1v/view?usp=sharing)
-* Your Name - [Documentation](URL)
+* Shiyu - [Documentation](URL)
 * Your Name - [Documentation](URL)
 * BREAK
 * YG - [Documentation](URL)
