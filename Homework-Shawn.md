@@ -36,7 +36,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * YG - [Documentation](URL)
 * Julia - [Documentation](URL)
 * Your Name - [Documentation](URL)
-* Your Name - [Documentation](URL)
+* Manu - [Documentation](URL)
 * Your Name - [Documentation](URL)
 * Your Name - [Documentation](URL)
 * Your Name - [Documentation](URL)
