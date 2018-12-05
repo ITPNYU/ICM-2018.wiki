@@ -24,7 +24,20 @@ Assignments are due _before class_ each week. Even if you don't think it's finis
     * Source code (please cite your sources in the code comments)
 
 ### Presentation Schedule
-TBD
+1. Son
+2. Sachiko
+3. Rachel
+4. Patil
+5. Shuju
+6. Jaekook
+7. Madison
+8. Aaron
+9. Fenfen
+10. Yves
+11. Arnab
+12. Cara
+13. Xiaotong
+14. Chenhe
 
 ## User Testing Week
 
