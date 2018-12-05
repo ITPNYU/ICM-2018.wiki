@@ -12,7 +12,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 ### Please post your blog post and link to code.
    * Abi
    * Clareese [Final project](https://editor.p5js.org/cgh219@nyu.edu/sketches/HkN6jKQkE)
-   * Chenyu[Final project](https://www.chenyusun.com/skylantern-the-wish)
+   * Chenyu [Final project](https://www.chenyusun.com/skylantern-the-wish) [github] (https://github.com/dreamysun/SkyLantern)
    * Wenjing
    * Morgan [Final Project](https://www.morganmueller.com/itp-blog/2018/12/3/icm-final-project-seasonal-location-data-across-nyc), [Github Repository](https://github.com/morganbm123/ICM-Final-Project)
    * Su + Helen [final project](https://docs.google.com/presentation/d/1k4jOuLYrqvQFom5yT9xi8tPsxyHj1DcP1-9NbsZAo7Q/edit#slide=id.g499ce373a5_0_118)
