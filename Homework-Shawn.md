@@ -28,7 +28,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Khensu-Ra Love El - [Documentation](URL)
 * SJ & Ellie - [Documentation](https://www.s-j-zhang.com/islands-of-sound) 
 * Dylan - [Documentation](URL)
-* Your Name - [Documentation](URL)
+* Jasper - [Documentation](URL)
 * Your Name - [Documentation](URL)
 * Your Name - [Documentation](URL)
 * Your Name - [Documentation](URL)
