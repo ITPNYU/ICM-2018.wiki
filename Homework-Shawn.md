@@ -33,7 +33,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Veronica - [Documentation](https://drive.google.com/file/d/1fk7xkOvYRrmwvkFjy9LmlPQyRdgP9n1v/view?usp=sharing)
 * Shiyu - [Documentation](URL)
 * BREAK
-* Casey - [Documentation](https://docs.google.com/document/d/1ObvwQvMvZR-Sp0rtL7Uz4Mqtj3BErk5Fopo-XFcKeBM/edit)
+* Casey - [Documentation](https://docs.google.com/document/d/1ObvwQvMvZR-Sp0rtL7Uz4Mqtj3BErk5Fopo-XFcKeBM/edit) < will update
 * YG - [Documentation](URL)
 * Julia - [Documentation](URL)
 * Suzanne - [Documentation](https://drive.google.com/open?id=1owVT3md360YFTeUWOzTvnnXAaOTOiVHY)
