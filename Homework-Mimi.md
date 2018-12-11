@@ -19,7 +19,7 @@ A big part of learning at ITP is learning from each other. So share your work an
    * Noah
    * Nun blog post: [sound frankenstein](https://hellonun.blog/2018/12/04/sound-frankenstein-final/) sketches: [1](https://editor.p5js.org/nt1475@nyu.edu/sketches/SJ26mMm1N) [2](https://editor.p5js.org/nt1475@nyu.edu/sketches/H1jwXGm14) [3](https://editor.p5js.org/nt1475@nyu.edu/sketches/S1FmQzm1N) [4](https://editor.p5js.org/nt1475@nyu.edu/sketches/SygB7zXJE) [5](https://editor.p5js.org/nt1475@nyu.edu/sketches/SJUPGMQ1E) [6](https://editor.p5js.org/nt1475@nyu.edu/sketches/rkJOMzmyE)
    * Jenny
-   * Zhe [final project](https://editor.p5js.org/zw2043/full/By9U7OmyE)
+   * Zhe [final project](https://editor.p5js.org/zw2043/full/By9U7OmyE) [Blog post](https://wp.nyu.edu/zw2043/2018/12/11/icm-final-project-hotpot-js/)
    * Maya [Blog](https://www.mayapruitt.com/icm/2018/12/4/final-project-the-tldr-thesis) [Sketch](https://editor.p5js.org/mpruitt/sketches/S1Qzy371N)
    * Nianqi [sketch](https://editor.p5js.org/Nianqi0802/sketches/HyzYZRQ1V)
    * Bora [blog post](https://github.com/aydintugbora/itp_icm_blog/wiki/Final-Project---Growth-Simulator), [final project](https://editor.p5js.org/bora.aydintug@gmail.com/full/Bk9ToYX14)
