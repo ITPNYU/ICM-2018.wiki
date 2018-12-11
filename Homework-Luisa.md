@@ -8,6 +8,8 @@ A big part of learning at ITP is learning from each other. So share your work an
 --presentation
 - Sid [game of life](https://editor.p5js.org/sidchou/sketches/S1ZamDukE)
 - Anna [Generated Fairy Tales](https://www.annagudnason.com/text-generated-fairy-tales)
+- Lillian [Inexact Science Horoscopes](https://editor.p5js.org/lillianr/full/SJMW5QhyN)
+
 ## User testing, Part II
 - Group testing their projects:
     - Anna Gudnason
