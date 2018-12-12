@@ -10,7 +10,7 @@ A big part of learning at ITP is learning from each other. So share your work an
    * Prepare 3 open-ended questions. e.g. What's clear? What's confusing? How does that make you feel? (As opposed to yes-no questions like: Was that confusing?)
 
 ### Please post your blog post and link to code.
-   * Abi Final project](https://drive.google.com/file/d/12L9aXbyOJ2LTo24TWlkNIZjfaO_5MxPl/view?usp=sharing), [blog](https://abimunozr.tumblr.com/post/181052122243/16mm-film-machine-learning-video)
+   * Abi [Final project](https://drive.google.com/file/d/12L9aXbyOJ2LTo24TWlkNIZjfaO_5MxPl/view?usp=sharing), [blog](https://abimunozr.tumblr.com/post/181052122243/16mm-film-machine-learning-video)
    * Clareese [Final project](https://editor.p5js.org/cgh219@nyu.edu/sketches/HkN6jKQkE), [blog](https://clareesehillnyuitp.tumblr.com/post/181018392489/icm-final-project)
    * Chenyu [Final project](https://www.chenyusun.com/skylantern-the-wish) 
    * Wenjing
