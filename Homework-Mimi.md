@@ -25,7 +25,7 @@ A big part of learning at ITP is learning from each other. So share your work an
    * Bora [blog post](https://github.com/aydintugbora/itp_icm_blog/wiki/Final-Project---Growth-Simulator), [final project](https://editor.p5js.org/bora.aydintug@gmail.com/full/Bk9ToYX14)
    * Yunze [final project](http://wp.nyu.edu/yunze/2018/12/04/icm-final/)
    * Ashley [blog post, ](https://ashleyjanelewis.com/2018/12/05/final-project/)[project](https://editor.p5js.org/ajl774@nyu.edu/full/SJ1MT9Wk4)
-   * Morgan [Blog Post] (https://www.morganmueller.com/itp-blog?category=Computational%20Media), [Github] (https://github.com/morganbm123/ICM-Final-Project)
+   * Morgan [Blog Post](https://www.morganmueller.com/itp-blog?category=Computational%20Media), [Github)(https://github.com/morganbm123/ICM-Final-Project)
    * Olivia [Blog Post](https://oliviakung.com/blog/icm12), [Github](https://github.com/okung2/ICM-Final-Project.git)
 
 
