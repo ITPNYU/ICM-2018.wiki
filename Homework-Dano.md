@@ -32,7 +32,7 @@ Source code (please cite your sources in the code comments)
 * Joseph Baker 
 * MaryAnn Talavera
 * Jacky Chen 
-* Stefan Skripak 
+* Stefan Skripak -- [Sci-Fi Movie Generator](https://www.stefanskripak.com/blog/2018/12/5/icm-final-project-science-fiction-movie-generator)
 * Tanic Nakpresha 
 * Tianyi Xie 
 * Tsimafei Lobiak 
