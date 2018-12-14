@@ -25,7 +25,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 
 ### Schedule and links
 * If you are presenting outside of the classroom, please indicate below.
-* Khensu-Ra Love El - [Documentation](URL)
+* Khensu-Ra Love El - [Documentation](itpkloveel.wordpress.com/category/itp/icm/)
 * Antonio - [Documentation](URL)
 * SJ & Ellie - [Presentation](https://www.s-j-zhang.com/islands-of-sound) 
 [Documentation](https://ellielin.com/blog/2018/11/28/islands-of-sound/) 
