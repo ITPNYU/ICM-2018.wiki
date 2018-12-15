@@ -37,7 +37,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Casey - [Documentation](https://docs.google.com/document/d/1ObvwQvMvZR-Sp0rtL7Uz4Mqtj3BErk5Fopo-XFcKeBM/edit) < will update
 * YG - [Documentation](URL)
 * Julia - [Documentation](URL)
-* Suzanne - [Documentation](https://drive.google.com/open?id=1owVT3md360YFTeUWOzTvnnXAaOTOiVHY)
+* Suzanne - [Documentation] (https://medium.com/suzanne-blog/icm-final-emotion-machine-b01da7f178bd), [Presentation](https://drive.google.com/open?id=1owVT3md360YFTeUWOzTvnnXAaOTOiVHY)
 * Manu - [Documentation](https://wp.nyu.edu/manu/2018/12/05/bhangra-box/) < will update
 * Gilad - [Documentation](https://docs.google.com/presentation/d/1zwBfVCF2RgJCzx6Pyqt7FvHNbjCkMG1H0nB4Jcmd8NY/edit?usp=sharing)
 * Bilal - [Documentation](https://docs.google.com/presentation/d/1tA5bzEm_Z1L-AdRNr-yMVI9kfunUgTkSvXXABzTbEug/edit#slide=id.g4636147ff9_3_0)
