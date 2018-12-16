@@ -131,6 +131,7 @@ Julia, Dylan, Casey, Shiyu, Bilal, YG, Khensu-Ra
 * Suzanne Li -- [Keynote](https://drive.google.com/file/d/13yKOetg10FTrx0xK2TzKS_LGsMwMX4Qd/view?usp=sharing), [Blog](https://medium.com/suzanne-blog/prose-for-icm-week-8-be6cc00bc4fe), [Sketch](https://editor.p5js.org/sl7211/sketches/B1iB71S3m)
 * Julia - (https://juliarichdotcom.tumblr.com/post/179594798257/icm-sound-and-video) + (https://juliarichdotcom.tumblr.com/post/179594846802/icm-sound-and-video-part-two)
 * Casey Conchinha - [Sketch](https://editor.p5js.org/kcconch/sketches/SywkvSIiQ)
+* Manu - [Sketch](https://editor.p5js.org/ManuJain/sketches/S1ketOXeV)
 * Shiyu Chen - [Sketch](https://editor.p5js.org/shiiiiiyu_chen/sketches/Hy_JZNL27) 
 * Gilad - [sketch](https://editor.p5js.org/gdor/sketches/BysZ4HD2m)
 
