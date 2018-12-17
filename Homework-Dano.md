@@ -28,7 +28,7 @@ Source code (please cite your sources in the code comments)
 
 * NAME -- [my blog](http://blank), [my sketch](http://alpha.editor.p5js.org/projects/Hywk0Ews)
 * Alizarin Waissberg 
-* Daniel Sendas 
+* Daniel Sendas [my blog](https://wp.nyu.edu/danielsendas/2018/12/17/icm-final-make-america-gay-again/)
 * Joseph Baker [my blog](https://joesintergalacticshoestore.blogspot.com/2018/12/a-reflection.html), [my sketch](https://editor.p5js.org/jbakeroats/sketches/H1U-OobeN) clean version without serial comm
 * MaryAnn Talavera
 * Jacky Chen 
