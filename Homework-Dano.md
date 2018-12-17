@@ -38,7 +38,7 @@ Source code (please cite your sources in the code comments)
 * Tsimafei Lobiak 
 * Tushar Goyal -- [Vo-5ynth](https://docs.google.com/presentation/d/1Vc45GTcuvhK4fIZCGRyUeK4RYfmnWXUzd5m6Sk8WDuw/edit?usp=sharing)
 * Billy Bennett - [Final Sketch](https://editor.p5js.org/billythemusical/sketches/HyuFubCJE), [Walker, Texas Gamer](https://billybennett.tv/icm)
-* Elvin Xingyu Ou 
+* Elvin Xingyu Ou  --[My blog, click the title to open each blog](https://www.elvinou.info/blog/categories/computational-media)
 * Yuanyuan Wang
 * Hunter Thompson -- [Ruby](https://eek5.itch.io/gwywp)
 
