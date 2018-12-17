@@ -10,6 +10,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 - Anna [Generated Fairy Tales](https://www.annagudnason.com/text-generated-fairy-tales)
 - Lillian [Inexact Science Horoscopes](https://editor.p5js.org/lillianr/full/SJMW5QhyN)
 - Marcela [IMERSA](https://editor.p5js.org/mardefronteira/full/HkgiL0YkE)
+- Winnie [Code to Racist Technologies](https://www.winnieyoe.com/icm/code-to-racist-technologies-final)
 
 ## User testing, Part II
 - Group testing their projects:
