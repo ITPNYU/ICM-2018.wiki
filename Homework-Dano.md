@@ -37,7 +37,7 @@ Source code (please cite your sources in the code comments)
 * Tianyi Xie -- [My blog](http://tianyix.hosting.nyu.edu/blog/icm/icm-final-weather-in-a-jar/),[Weather in a Jar](https://editor.p5js.org/Skylarkroam/sketches/HkE5f5SJ4),
 * Tsimafei Lobiak 
 * Tushar Goyal -- [Vo-5ynth](https://docs.google.com/presentation/d/1Vc45GTcuvhK4fIZCGRyUeK4RYfmnWXUzd5m6Sk8WDuw/edit?usp=sharing)
-* Billy Bennett - [Final Sketch](https://editor.p5js.org/billythemusical/sketches/HyuFubCJE), [Blog](https://billybennett.tv/icm)
+* Billy Bennett - [Final Sketch](https://editor.p5js.org/billythemusical/sketches/HyuFubCJE), [Walker, Texas Gamer](https://billybennett.tv/icm)
 * Elvin Xingyu Ou 
 * Yuanyuan Wang
 * Hunter Thompson -- [Ruby](https://eek5.itch.io/gwywp)
