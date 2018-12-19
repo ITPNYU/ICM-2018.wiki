@@ -87,7 +87,7 @@ Use paper, glue, sound, play-doh to quickly mock-up things that would take too l
       * Alizarin
 
    * Next Next Week:
-      * MaryAnn Talavera
+      * MaryAnn Talavera [presentation] (https://docs.google.com/presentation/d/1psIBlCPWC0CwACkb5CvN81MOU37tTaA2RQw6r1DORtQ/edit?usp=sharing)
       * Hunter Thompson
       * Joseph Baker
       * Tushar Goyal [presentation](https://docs.google.com/presentation/d/1Vc45GTcuvhK4fIZCGRyUeK4RYfmnWXUzd5m6Sk8WDuw/edit?usp=sharing)
