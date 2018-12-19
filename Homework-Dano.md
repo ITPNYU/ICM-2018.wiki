@@ -39,7 +39,7 @@ Source code (please cite your sources in the code comments)
 * Tushar Goyal -- [Vo-5ynth](https://docs.google.com/presentation/d/1Vc45GTcuvhK4fIZCGRyUeK4RYfmnWXUzd5m6Sk8WDuw/edit?usp=sharing)
 * Billy Bennett - [Final Sketch](https://editor.p5js.org/billythemusical/sketches/HyuFubCJE), [Walker, Texas Gamer](https://billybennett.tv/icm)
 * Elvin Xingyu Ou  --[My blog, click the title to open each blog](https://www.elvinou.info/blog/categories/computational-media)
-* Yuanyuan Wang [My blog](http://wp.nyu.edu/yuanyuanwang/2018/12/19/final-project-the-reporter/)
+* Yuanyuan Wang [My blog](http://wp.nyu.edu/yuanyuanwang/2018/12/19/final-project-the-reporter/)[THE REPORTER](https://editor.p5js.org/YuanyuanWang2/sketches/HJb0QzdeN)
 * Hunter Thompson -- [Ruby](https://eek5.itch.io/gwywp)
 
 
