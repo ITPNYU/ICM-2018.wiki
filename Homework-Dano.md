@@ -30,7 +30,7 @@ Source code (please cite your sources in the code comments)
 * Alizarin Waissberg [my blog](http://zroob.com/peace-bomb/), [Peace Bomb](https://editor.p5js.org/AlizarinZ/full/r1tkQ0XxE) 
 * Daniel Sendas [my blog](https://wp.nyu.edu/danielsendas/2018/12/17/icm-final-make-america-gay-again/)
 * Joseph Baker [my blog](https://joesintergalacticshoestore.blogspot.com/2018/12/a-reflection.html), [my sketch](https://editor.p5js.org/jbakeroats/sketches/H1U-OobeN) clean version without serial comm
-* MaryAnn Talavera [my blog](https://wp.me/pa3V54-2Z)  [Land of the Free?](https://editor.p5js.org/maryannt/sketches/HkO6jvSgE)
+* MaryAnn Talavera [my blog](https://wp.me/pa3V54-2Z),  [Land of the Free?](https://editor.p5js.org/maryannt/sketches/HkO6jvSgE)
 * Jacky Chen 
 * Stefan Skripak -- [Sci-Fi Movie Generator](https://www.stefanskripak.com/blog/2018/12/5/icm-final-project-science-fiction-movie-generator)
 * Tanic Nakpresha 
