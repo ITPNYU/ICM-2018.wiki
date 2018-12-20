@@ -12,6 +12,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 - Marcela [IMERSA](https://editor.p5js.org/mardefronteira/full/HkgiL0YkE)
 - Winnie [Code to Racist Technologies](https://www.winnieyoe.com/icm/code-to-racist-technologies-final)
 - Eva [Tracking the Vote](https://www.evaphilips.com/intro-to-computational-media/2018/12/14/icm-final-project-documentation-tracking-the-vote)
+- Carol [Memory Monster](https://wp.nyu.edu/jingjiechen/2018/12/20/302/)
 
 ## User testing, Part II
 - Group testing their projects:
