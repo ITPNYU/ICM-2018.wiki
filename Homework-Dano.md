@@ -277,7 +277,7 @@ void loop()
    * Billy Bennett - [My Blog](https://billybennett.tv/icm), [My Sketch](https://editor.p5js.org/billythemusical/sketches/Hy6xVlBjm) 
    * Daniel Otero 
    * Joseph Baker [My Sketch](https://editor.p5js.org/jbakeroats/sketches/ryENXOfim)
-   * MaryAnn Talavera [My Blog](https://wordpress.com/post/maryanntalavera.wordpress.com/249) ,  [My Sketch](https://editor.p5js.org/maryannt/sketches/BJpfDQR9Q)
+   * MaryAnn Talavera [My Blog](https://maryanntalavera.wordpress.com/2018/12/20/icm-in-the-forest/) ,  [My Sketch](https://editor.p5js.org/maryannt/sketches/BJpfDQR9Q)
    * Jacky Chen 
    * Stefan Skripak --[Blog Post](https://www.stefanskripak.com/blog/2018/10/16/icm-week-6-failure-numero-uno), [My Sketch](https://editor.p5js.org/sskripak/sketches/SJvZ5UpqQ)
    * Tanic Nakpresha [My Sketch] https://editor.p5js.org/nicktanic/sketches/HJgeuC1257
