@@ -33,7 +33,7 @@ Source code (please cite your sources in the code comments)
 * MaryAnn Talavera [my blog](https://wp.me/pa3V54-2Z),  [Land of the Free?](https://editor.p5js.org/maryannt/sketches/HkO6jvSgE)
 * Jacky Chen 
 * Stefan Skripak -- [Sci-Fi Movie Generator](https://www.stefanskripak.com/blog/2018/12/5/icm-final-project-science-fiction-movie-generator)
-* Tanic Nakpresha  [The invisible bird ] (https://www.nicktanic.com/blog/2018/12/22/the-invisible-bird) , [my sketch](https://editor.p5js.org/nicktanic/sketches/BkB3Vh5g4)
+* Tanic Nakpresha  [The invisible bird](https://www.nicktanic.com/blog/2018/12/22/the-invisible-bird) , [my sketch](https://editor.p5js.org/nicktanic/sketches/BkB3Vh5g4)
 * Tianyi Xie -- [My blog](http://tianyix.hosting.nyu.edu/blog/icm/icm-final-weather-in-a-jar/),[Weather in a Jar](https://editor.p5js.org/Skylarkroam/sketches/HkE5f5SJ4),
 * Tsimafei Lobiak [my blog](https://wp.nyu.edu/tlobiak/2018/12/12/week-13-unblue/), [UnBlue](https://editor.p5js.org/Luxone/sketches/Hk1riG03m)
 * Tushar Goyal -- [Vo-5ynth](https://docs.google.com/presentation/d/1Vc45GTcuvhK4fIZCGRyUeK4RYfmnWXUzd5m6Sk8WDuw/edit?usp=sharing)
