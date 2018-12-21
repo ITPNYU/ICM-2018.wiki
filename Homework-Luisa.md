@@ -14,6 +14,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 - Eva [Tracking the Vote](https://www.evaphilips.com/intro-to-computational-media/2018/12/14/icm-final-project-documentation-tracking-the-vote)
 - Carol [Memory Monster](https://wp.nyu.edu/jingjiechen/2018/12/20/302/)
 - Hannah [hypertext](http://www.hannahtardie.com/itp/icmblog/2018/12/20/final-project)
+- Emily [Power Your Day With Sunlight](https://emilylinprocess.blog/2018/12/21/icm-pcm-final-overview/)
 
 ## User testing, Part II
 - Group testing their projects:
