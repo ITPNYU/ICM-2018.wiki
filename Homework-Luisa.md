@@ -16,7 +16,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 - Hannah [hypertext](http://www.hannahtardie.com/itp/icmblog/2018/12/20/final-project)
 - Emily [Power Your Day With Sunlight](https://emilylinprocess.blog/2018/12/21/icm-pcm-final-overview/)
 - Topher [Quadropus](https://www.topherblair.com/icm-blog/)
-- Lydia [Data Structures](https://lydia-jessup.squarespace.com/data-structures/)
+- Lydia [Data Structures](https://www.lydiajessup.me/data-structures/)
 
 ## User testing, Part II
 - Group testing their projects:
