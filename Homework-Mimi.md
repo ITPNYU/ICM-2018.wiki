@@ -18,7 +18,7 @@ A big part of learning at ITP is learning from each other. So share your work an
    * Su + Helen [final project](https://docs.google.com/presentation/d/1k4jOuLYrqvQFom5yT9xi8tPsxyHj1DcP1-9NbsZAo7Q/edit#slide=id.g499ce373a5_0_118)
    * Noah [Blog post](https://itp.nopivnick.com/icm/physcomp/final-project-completed/), [Sketch](https://editor.p5js.org/nopivnick/sketches/r146uFpkE)
    * Nun blog post: [sound frankenstein](https://hellonun.blog/2018/12/04/sound-frankenstein-final/) sketches: [1](https://editor.p5js.org/nt1475@nyu.edu/sketches/SJ26mMm1N) [2](https://editor.p5js.org/nt1475@nyu.edu/sketches/H1jwXGm14) [3](https://editor.p5js.org/nt1475@nyu.edu/sketches/S1FmQzm1N) [4](https://editor.p5js.org/nt1475@nyu.edu/sketches/SygB7zXJE) [5](https://editor.p5js.org/nt1475@nyu.edu/sketches/SJUPGMQ1E) [6](https://editor.p5js.org/nt1475@nyu.edu/sketches/rkJOMzmyE)
-   * Jenny
+   * Jenny [final project](https://editor.p5js.org/wcl341@nyu.edu/sketches/r1m_8I6Am) [Blog post](https://www.jenny-lin.com/blog-1/collective-emotions-live-data-visualization-presented)
    * Zhe [final project](https://editor.p5js.org/zw2043/full/By9U7OmyE) [Blog post](https://wp.nyu.edu/zw2043/2018/12/11/icm-final-project-hotpot-js/)
    * Maya [Blog](https://www.mayapruitt.com/icm/2018/12/4/final-project-the-tldr-thesis) [Sketch](https://editor.p5js.org/mpruitt/sketches/S1Qzy371N)
    * Nianqi [sketch](https://editor.p5js.org/Nianqi0802/sketches/HyzYZRQ1V)
